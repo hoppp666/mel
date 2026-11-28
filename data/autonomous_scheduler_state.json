@@ -731,12 +731,29 @@
   ],
   "nextScheduledResearchAt": "2026-11-28T20:43:22.907Z",
   "publishedTodayDate": "2026-11-28",
-  "publishedTodayCount": 2,
+  "publishedTodayCount": 3,
   "totalDiscoveredMaterials": 247,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 44,
-  "totalPublishedToTelegram": 23,
+  "totalPublishedToTelegram": 24,
   "runHistory": [
+    {
+      "runId": "RUN-MX0ZET9Y",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-11-28T22:28:22.404Z",
+      "finishedAt": "2026-11-28T22:28:24.879Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-R-000012 (message_id=38). ВК: Дублировано на стену ВК (post_id=27). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MX0N33JD",
       "kind": "publish",
@@ -1402,29 +1419,12 @@
       "publishedToTelegram": 0,
       "summary": "Обработано сюжетов: 3, создано публикаций: 1.",
       "error": "Ошибка Gemini API: Unexpected non-whitespace character after JSON at position 821 (line 1 column 822)"
-    },
-    {
-      "runId": "RUN-MWX45VUZ",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-11-26T05:29:47.976Z",
-      "finishedAt": "2026-11-26T05:30:21.703Z",
-      "ok": true,
-      "discovered": 18,
-      "uniqueAdded": 4,
-      "duplicates": 14,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0019 (debate): найдено 18, новых 4, дубликатов 14, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-11-28T16:43:22.898Z",
   "lastProductionRunAt": "2026-11-28T16:43:22.912Z",
-  "lastPublishRunAt": "2026-11-28T16:43:22.921Z",
-  "nextScheduledPublishAt": "2026-11-28T18:00:06.476Z",
-  "lastSuccessfulTelegramAt": "2026-11-28T16:00:06.476Z"
+  "lastPublishRunAt": "2026-11-28T22:28:24.879Z",
+  "nextScheduledPublishAt": "2026-11-29T00:28:24.879Z",
+  "lastSuccessfulTelegramAt": "2026-11-28T22:28:24.879Z"
 }

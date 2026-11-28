@@ -537,11 +537,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-12T07:00:00.000Z",
     "contentFingerprint": "ужин|пуст|пол|завершен|трудн|ремонт|спонтанн|шаг|вопрек|усталост|торжеств|общ|труд|внешн|лоск|момент|сам|сложн|позад|оба|осознал|выросл|команд|год",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0022",
-    "updatedAt": "2026-11-27T02:46:40.420Z",
+    "updatedAt": "2026-11-28T22:28:24.879Z",
     "contentId": "ML-P-R-000022",
-    "publicationId": "PUB-R-000012"
+    "publicationId": "PUB-R-000012",
+    "telegramMessageId": 38
   },
   {
     "id": "REG-000264",
