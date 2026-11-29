@@ -782,6 +782,23 @@
   "totalPublishedToTelegram": 25,
   "runHistory": [
     {
+      "runId": "RUN-MX2BAM37",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-11-29T20:48:50.514Z",
+      "finishedAt": "2026-11-29T20:48:50.515Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MX1UQAHD",
       "kind": "publish",
       "mode": "github_actions",
@@ -1443,29 +1460,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Партия RBATCH-0022 (romantic): найдено 12, новых 4, дубликатов 8, проанализировано 4, в базу сюжетов 0."
-    },
-    {
-      "runId": "RUN-MWXPR4BS",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-11-26T15:34:44.391Z",
-      "finishedAt": "2026-11-26T15:34:44.392Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-11-29T13:05:08.471Z",
   "lastProductionRunAt": "2026-11-29T13:05:08.486Z",
-  "lastPublishRunAt": "2026-11-29T13:05:08.497Z",
+  "lastPublishRunAt": "2026-11-29T20:48:50.515Z",
   "nextScheduledPublishAt": "2026-11-29T03:09:01.127Z",
   "lastSuccessfulTelegramAt": "2026-11-29T01:09:01.127Z"
 }
