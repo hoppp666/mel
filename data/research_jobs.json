@@ -1,5 +1,30 @@
 [
   {
+    "id": "JOB-AUTO-MX1UOS8H",
+    "collection": "debate",
+    "sourceIds": [
+      "SRC-PSYTODAY-REL",
+      "SRC-HUFFPOST-REL",
+      "SRC-YOURTANGO"
+    ],
+    "categoryFocus": "balanced",
+    "sourceLanguage": "en",
+    "requestedCount": 4,
+    "analysisDepth": "standard",
+    "transformMode": "analyze_and_generate",
+    "status": "completed",
+    "methodUsed": "direct_public_feed",
+    "processedCount": 8,
+    "foundCount": 4,
+    "failedCount": 0,
+    "startedAt": "2026-11-29T13:03:57.619Z",
+    "logs": [
+      "[2026-11-29T13:03:57.619Z] Автозапуск github_actions (RBATCH-0031, debate)",
+      "[2026-11-29T13:05:08.471Z] Новых: 4, дубликатов: 4, проанализировано: 4, в базу: 0."
+    ],
+    "finishedAt": "2026-11-29T13:05:08.471Z"
+  },
+  {
     "id": "JOB-AUTO-MX15153D",
     "collection": "romantic",
     "sourceIds": [
