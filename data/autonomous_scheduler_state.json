@@ -758,6 +758,23 @@
   "totalPublishedToTelegram": 25,
   "runHistory": [
     {
+      "runId": "RUN-MX1TABP6",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-11-29T12:24:43.961Z",
+      "finishedAt": "2026-11-29T12:24:43.962Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MX19JZGJ",
       "kind": "publish",
       "mode": "github_actions",
@@ -1420,29 +1437,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
-    },
-    {
-      "runId": "RUN-MWXDTZQE",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-11-26T10:01:03.014Z",
-      "finishedAt": "2026-11-26T10:01:03.014Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-11-29T01:08:58.548Z",
   "lastProductionRunAt": "2026-11-29T01:08:58.562Z",
-  "lastPublishRunAt": "2026-11-29T03:12:22.339Z",
+  "lastPublishRunAt": "2026-11-29T12:24:43.962Z",
   "nextScheduledPublishAt": "2026-11-29T03:09:01.127Z",
   "lastSuccessfulTelegramAt": "2026-11-29T01:09:01.127Z"
 }
