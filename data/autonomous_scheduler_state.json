@@ -794,13 +794,30 @@
     }
   ],
   "nextScheduledResearchAt": "2026-11-30T02:36:38.363Z",
-  "publishedTodayDate": "2026-11-29",
-  "publishedTodayCount": 1,
+  "publishedTodayDate": "2026-11-30",
+  "publishedTodayCount": 0,
   "totalDiscoveredMaterials": 263,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 44,
   "totalPublishedToTelegram": 25,
   "runHistory": [
+    {
+      "runId": "RUN-MX2NJZHK",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-11-30T02:32:03.174Z",
+      "finishedAt": "2026-11-30T02:32:03.176Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
     {
       "runId": "RUN-MX2F58Q1",
       "kind": "publish",
@@ -1463,29 +1480,12 @@
       "publicationsCreated": 3,
       "publishedToTelegram": 0,
       "summary": "Обработано сюжетов: 3, создано публикаций: 3."
-    },
-    {
-      "runId": "RUN-MWXRD9CB",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-11-26T16:18:26.939Z",
-      "finishedAt": "2026-11-26T16:19:56.929Z",
-      "ok": true,
-      "discovered": 16,
-      "uniqueAdded": 4,
-      "duplicates": 12,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0023 (debate): найдено 16, новых 4, дубликатов 12, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-11-29T22:36:38.354Z",
   "lastProductionRunAt": "2026-11-29T22:36:38.368Z",
-  "lastPublishRunAt": "2026-11-29T22:36:38.377Z",
+  "lastPublishRunAt": "2026-11-30T02:32:03.176Z",
   "nextScheduledPublishAt": "2026-11-29T03:09:01.127Z",
   "lastSuccessfulTelegramAt": "2026-11-29T01:09:01.127Z"
 }
