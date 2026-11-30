@@ -8,9 +8,12 @@
     "language": "en",
     "enabled": true,
     "isSystem": true,
-    "status": "unchecked",
-    "robotsAllowed": null,
-    "foundCount": 0
+    "status": "restricted",
+    "robotsAllowed": false,
+    "foundCount": 0,
+    "lastHttpStatus": null,
+    "lastError": "robots.txt запрещает автоматический обход данного пути; доступен только поиск через Google Search Grounding.",
+    "lastCheckedAt": "2026-11-30T07:02:00.536Z"
   },
   {
     "id": "SRC-REDDIT-GTAV",
@@ -37,9 +40,12 @@
     "language": "en",
     "enabled": true,
     "isSystem": true,
-    "status": "unchecked",
-    "robotsAllowed": null,
-    "foundCount": 0
+    "status": "restricted",
+    "robotsAllowed": false,
+    "foundCount": 0,
+    "lastHttpStatus": null,
+    "lastError": "robots.txt запрещает автоматический обход данного пути; доступен только поиск через Google Search Grounding.",
+    "lastCheckedAt": "2026-11-30T07:02:00.662Z"
   },
   {
     "id": "SRC-REDDIT-GAMES",
@@ -66,9 +72,12 @@
     "language": "en",
     "enabled": true,
     "isSystem": true,
-    "status": "unchecked",
-    "robotsAllowed": null,
-    "foundCount": 0
+    "status": "restricted",
+    "robotsAllowed": false,
+    "foundCount": 0,
+    "lastHttpStatus": null,
+    "lastError": "robots.txt запрещает автоматический обход данного пути; доступен только поиск через Google Search Grounding.",
+    "lastCheckedAt": "2026-11-30T07:02:00.698Z"
   },
   {
     "id": "SRC-GTAFORUMS",
@@ -126,9 +135,11 @@
     "language": "en",
     "enabled": true,
     "isSystem": true,
-    "status": "unchecked",
-    "robotsAllowed": null,
-    "foundCount": 0
+    "status": "available",
+    "robotsAllowed": true,
+    "foundCount": 0,
+    "lastHttpStatus": 200,
+    "lastCheckedAt": "2026-11-30T07:02:00.706Z"
   },
   {
     "id": "SRC-EUROGAMER-GTA6",
