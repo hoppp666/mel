@@ -10,7 +10,7 @@ async function main() {
 
   if (dryRunOverride) {
     console.log(
-      'MELO_LOVE publishing scheduler: TELEGRAM_AUTO_SEND_ENABLED is "false". Running in safe dry-run mode (no real Telegram messages sent).'
+      'GTA6_DEBATES publishing scheduler: TELEGRAM_AUTO_SEND_ENABLED is "false". Running in safe dry-run mode (no real Telegram messages sent).'
     );
   }
 

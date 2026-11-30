@@ -336,7 +336,7 @@ export interface ResearchStatistics {
 }
 
 // ============================================================================
-// ЭТАП 3: STORY GENERATOR + MELO_LOVE VOICE ENGINE
+// ЭТАП 3: STORY GENERATOR + GTA6_DEBATES VOICE ENGINE
 // ============================================================================
 
 export type NarrativeStartStyle =

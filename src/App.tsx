@@ -68,8 +68,8 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { id: 'overview', label: 'Обзор базы', icon: Database, group: 'База сюжетов' },
-  { id: 'debate', label: 'Споры и мнения', icon: MessageSquare, group: 'База сюжетов' },
-  { id: 'romantic', label: 'Романтические истории', icon: Heart, group: 'База сюжетов' },
+  { id: 'debate', label: 'Споры о ГТА 6', icon: MessageSquare, group: 'База сюжетов' },
+  { id: 'romantic', label: 'Тёплые истории фанатов', icon: Heart, group: 'База сюжетов' },
   { id: 'categories', label: 'Категории и подтемы', icon: Layers, group: 'База сюжетов' },
   { id: 'sources', label: 'Источники идей', icon: BookOpen, group: 'База сюжетов' },
   { id: 'uniqueness', label: 'Проверка уникальности', icon: ShieldCheck, group: 'Контроль' },
@@ -128,10 +128,10 @@ export default function App() {
         <div className="space-y-6 px-3 py-5">
           <div className="px-3">
             <div className="font-display text-lg font-bold tracking-tight text-zinc-900">
-              MELO_LOVE
+              GTA6_DEBATES
             </div>
             <div className="mt-0.5 text-xs text-zinc-500">
-              Редакционная студия сюжетов
+              Фабрика споров о ГТА 6
             </div>
           </div>
 
@@ -177,7 +177,7 @@ export default function App() {
               </span>
             </div>
             <div className="flex justify-between font-mono tabular-nums">
-              <span>Споры / Романт.:</span>
+              <span>Споры / Истории:</span>
               <span>
                 {snapshot.stats.debateCount} / {snapshot.stats.romanticCount}
               </span>
@@ -271,7 +271,7 @@ export default function App() {
 
           {loading || !snapshot ? (
             <div className="py-16 text-center text-sm text-zinc-500">
-              Загружаем базу сюжетных основ MELO_LOVE...
+              Загружаем базу сюжетных основ GTA6_DEBATES...
             </div>
           ) : (
             <>

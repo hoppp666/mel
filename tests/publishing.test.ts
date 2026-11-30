@@ -49,12 +49,12 @@ function makePublication(overrides: Partial<PublicationItem> = {}): PublicationI
     collection: 'debate',
     category: story.category,
     subcategory: story.subcategory,
-    title: 'Общий бюджет оказался проверкой доверия',
+    title: 'Цена GTA 6 оказалась проверкой терпения',
     alternativeTitles: [],
-    teaser: 'Спор о первом совместном отпуске и скрытом счёте.',
-    body: 'Анна заметила, что партнёр перевёл премию на отдельный счёт без предупреждения.\n\nНа прямой вопрос он ответил, что каждый имеет право на финансовую подушку.',
-    closingQuestion: 'А вы бы восприняли это как осторожность или недоверие?',
-    hashtags: ['#отношения', '#семейный_бюджет', '#кто_здесь_прав'],
+    teaser: 'Спор о цене релиза и скрытой доплате за издание.',
+    body: 'Костя заметил, что друг оформил предзаказ Ultimate без предупреждения.\n\nНа прямой вопрос он ответил, что каждый имеет право на свой порядок ожидания релиза.',
+    closingQuestion: 'А вы бы восприняли это как азарт или лишнюю трату?',
+    hashtags: ['#гта6', '#gta6_цена', '#кто_прав_в_споре'],
     hasImageAttachment: false,
     totalChars: 0,
     remainingChars: TELEGRAM_SAFE_CHAR_LIMIT,
@@ -112,13 +112,13 @@ test('formatPublicationForTelegram & measurePublicationLength enforce Dzen 140-c
     title: 'Короткий заголовок для Дзена',
     body: 'Первый абзац истории.\n\nВторой абзац истории.',
     closingQuestion: 'Кто прав в этой ситуации?',
-    hashtags: ['#любовь', '#психология_отношений', '#спор_в_паре'],
+    hashtags: ['#гта6', '#gta6_споры', '#rockstar'],
   });
 
   assert.equal(measured.firstSentence, 'Короткий заголовок для Дзена.');
   assert.ok(measured.firstSentenceLength <= DZEN_HEADLINE_MAX_CHARS);
   assert.equal(measured.headlineExceeds140, false);
-  assert.ok(measured.formattedText.includes('#психология_отношений'));
+  assert.ok(measured.formattedText.includes('#gta6_споры'));
   assert.equal(measured.totalChars, measured.formattedText.length);
   assert.equal(measured.exceedsSafeLimit, false);
 
@@ -131,17 +131,17 @@ test('formatPublicationForTelegram & measurePublicationLength enforce Dzen 140-c
 });
 
 test('validateHashtags enforces 3-5 unique non-generic tags', () => {
-  const ok = validateHashtags(['Отношения', '#семейный бюджет', 'доверие_в_паре']);
+  const ok = validateHashtags(['ГТА6', '#gta6 релиз', 'rockstar']);
   assert.equal(ok.valid, true);
-  assert.deepEqual(ok.normalized, ['#отношения', '#семейный_бюджет', '#доверие_в_паре']);
+  assert.deepEqual(ok.normalized, ['#гта6', '#gta6_релиз', '#rockstar']);
 
-  const tooFew = validateHashtags(['#отношения', '#любовь']);
+  const tooFew = validateHashtags(['#гта6', '#rockstar']);
   assert.equal(tooFew.valid, false);
 
   const tooMany = validateHashtags(['#раз', '#два', '#три', '#четыре', '#пять', '#шесть']);
   assert.equal(tooMany.valid, false);
 
-  const dup = validateHashtags(['#отношения', '#отношения', '#брак', '#конфликт']);
+  const dup = validateHashtags(['#гта6', '#гта6', '#rockstar', '#gta6_цена']);
   assert.equal(dup.valid, false);
 
   const genericOnly = validateHashtags(['#история', '#жизнь', '#люди']);
@@ -544,7 +544,7 @@ test('Z.ai (GLM) automatic fallback: cascade tier 2 and direct Gemini-rotation c
             {
               message: {
                 content:
-                  '<think>рассуждения модели</think>```json\n{"hashtags":["#отношения","#доверие","#семейный_бюджет"]}\n```',
+                  '<think>рассуждения модели</think>```json\n{"hashtags":["#гта6","#rockstar","#gta6_релиз"]}\n```',
               },
             },
           ],

@@ -1,4 +1,4 @@
--- Полная схема MELO_LOVE (Этапы 1–4) для миграции в Supabase (PostgreSQL)
+-- Полная схема GTA6_DEBATES (Этапы 1–4) для миграции в Supabase (PostgreSQL)
 
 create table if not exists public.melo_story_plots (
   id text primary key,

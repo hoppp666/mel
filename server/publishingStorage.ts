@@ -57,7 +57,7 @@ export function loadPublishingSettings(): PublishingSettings {
     autoSendEnabled: process.env.TELEGRAM_AUTO_SEND_ENABLED === 'true',
     dryRunMode: process.env.TELEGRAM_AUTO_SEND_ENABLED !== 'true',
     telegramChannelRef: '',
-    dzenChannelName: 'MELO_LOVE',
+    dzenChannelName: 'GTA6_DEBATES',
     dzenSyncMode: 'automatic',
     utmSource: 'telegram',
     safeTelegramCharLimit: TELEGRAM_SAFE_CHAR_LIMIT,

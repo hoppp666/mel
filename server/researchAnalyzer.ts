@@ -45,19 +45,19 @@ export async function analyzeAndTransformResearchItem(params: {
   const { item, depth, generateIdea, signal } = params;
   const categories = getCategoriesForCollection(item.collection);
 
-  const systemInstruction = `Ты — исследователь зарубежного контента и сценарист базы MELO_LOVE.
+  const systemInstruction = `Ты — исследователь зарубежного игрового контента и сценарист базы GTA6_DEBATES.
 Отвечай строго валидным JSON-объектом. Не выдумывай факты исходного материала, даты, авторов или цитаты.
 Пиши живым русским языком, без канцелярита и без длинных тире (—/–) в сюжетных описаниях.`;
 
-  const prompt = `Проанализируй найденный материал строго на основе приведённых фактов.
+  const prompt = `Проанализируй найденный игровой материал строго на основе приведённых фактов.
 Разделяй:
 1) Фактический пересказ материала (sourceSummary, mainSituation, participants, relationshipType, mainConflict, positionsOfParticipants).
 2) Аналитические выводы (emotionalMechanism, hiddenExpectation, unexpectedDetail, possibleTwist, readerReactionPotential, storyMechanic, originalityAssessment, researchNotes).
 ${
   generateIdea
     ? `3) Создай самостоятельную русскую сюжетную заготовку (generatedPlot) для коллекции "${
-        item.collection === 'debate' ? 'Кто здесь прав?' : 'Романтические истории'
-      }", переосмыслив механику в новых российских бытовых обстоятельствах (без перевода и без копирования текста).
+        item.collection === 'debate' ? 'Кто прав в споре о ГТА 6?' : 'Тёплые истории фанатов'
+      }", переосмыслив механику в новых российских игровых и бытовых обстоятельствах (без перевода и без копирования текста).
 Допустимые категории: ${categories.slice(0, 25).join(', ')}.
 Допустимые механики: ${PLOT_MECHANICS.join(', ')}.`
     : 'Поле generatedPlot верни как null.'
@@ -177,7 +177,7 @@ ${
         sourceSummary: parsed.sourceSummary || item.sourceExcerpt,
         mainSituation: parsed.mainSituation || item.sourceTitle,
         participants: parsed.participants || 'unknown',
-        relationshipType: parsed.relationshipType || 'couple',
+        relationshipType: parsed.relationshipType || 'fan_community',
         mainConflict: parsed.mainConflict || '',
         positionsOfParticipants: parsed.positionsOfParticipants || '',
         emotionalMechanism: parsed.emotionalMechanism || '',

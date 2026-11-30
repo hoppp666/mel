@@ -46,7 +46,7 @@ const EMPTY_FORM = (collection: CollectionType): Partial<StoryPlot> => ({
   mainTriggerQuestion: '',
   additionalQuestions: [],
   keywords: [],
-  ideaSource: 'Редактор MELO_LOVE',
+  ideaSource: 'Редактор GTA6_DEBATES',
   sourceUrl: '',
   originType: 'original',
   verificationStatus: 'pending',
@@ -188,7 +188,7 @@ export const StoryModal: React.FC<StoryModalProps> = ({
               </span>
               <span>·</span>
               <span>
-                {activeCollection === 'debate' ? 'Споры и мнения' : 'Романтическая история'}
+                {activeCollection === 'debate' ? 'Споры о ГТА 6' : 'История фаната'}
               </span>
               {!isCreate && story?.quality && (
                 <>
@@ -292,8 +292,8 @@ export const StoryModal: React.FC<StoryModalProps> = ({
                 }}
                 className="mt-1 w-full rounded-md border border-stone-200 bg-white px-3 py-2 text-sm text-zinc-900 disabled:bg-stone-50"
               >
-                <option value="debate">Споры и мнения</option>
-                <option value="romantic">Романтические истории</option>
+                <option value="debate">Споры о ГТА 6</option>
+                <option value="romantic">Тёплые истории фанатов</option>
               </select>
             </label>
 

@@ -749,7 +749,7 @@ export const ContentStudioSection: React.FC<ContentStudioSectionProps> = ({
                         type="text"
                         value={editTagsText}
                         onChange={(e) => setEditTagsText(e.target.value)}
-                        placeholder="#отношения_в_паре #личные_границы #разговор_начистоту"
+                        placeholder="#гта6 #gta6 #rockstar"
                         className="w-full rounded border border-stone-200 px-3 py-1.5 font-mono text-xs text-zinc-800"
                       />
                     </div>
@@ -875,7 +875,7 @@ export const ContentStudioSection: React.FC<ContentStudioSectionProps> = ({
                           Повторы: {activePub.editorialChecks.noRepetitionOk ? 'OK' : 'найдены'}
                         </span>
                         <span className={activePub.editorialChecks.meloStyleOk ? 'text-teal-800' : 'text-rose-700'}>
-                          Стиль MELO_LOVE: {activePub.editorialChecks.meloStyleOk ? 'OK' : 'клише'}
+                          Стиль GTA6_DEBATES: {activePub.editorialChecks.meloStyleOk ? 'OK' : 'клише'}
                         </span>
                         <span className={activePub.editorialChecks.hashtagsOk ? 'text-teal-800' : 'text-rose-700'}>
                           Хештеги (3–5): {activePub.editorialChecks.hashtagsOk ? 'OK' : 'проверить'}
@@ -1574,7 +1574,7 @@ export const ContentStudioSection: React.FC<ContentStudioSectionProps> = ({
           </div>
 
           <div className="rounded-lg border border-stone-200 bg-white p-5 text-xs text-zinc-600">
-            Аналитика отражает только фактически зафиксированные операции внутри MELO_LOVE и
+            Аналитика отражает только фактически зафиксированные операции внутри GTA6_DEBATES и
             внесённые владельцем показатели Дзен Студии. Сторонняя статистика никогда не
             симулируется.
           </div>

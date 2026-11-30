@@ -140,8 +140,8 @@ export const StoryListView: React.FC<StoryListViewProps> = ({
         <div>
           <h2 className="text-xl font-semibold tracking-tight text-zinc-900">
             {collection === 'debate'
-              ? 'Раздел 1 · Споры и мнения'
-              : 'Раздел 2 · Романтические и трогательные истории'}
+              ? 'Раздел 1 · Споры о ГТА 6'
+              : 'Раздел 2 · Тёплые истории фанатов'}
           </h2>
           <p className="mt-1 text-sm text-zinc-600">
             {collection === 'debate'

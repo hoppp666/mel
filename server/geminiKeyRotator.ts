@@ -56,7 +56,7 @@ export function rotateToNextApiKey(): boolean {
   if (keys.length <= 1) return false;
   currentKeyIndex = (currentKeyIndex + 1) % keys.length;
   console.log(
-    `[MELO_LOVE KEY ROTATOR] Исчерпана квота/ошибка ключа. Переключение на запасной API ключ #${currentKeyIndex + 1} из ${keys.length}.`
+    `[GTA6_DEBATES KEY ROTATOR] Исчерпана квота/ошибка ключа. Переключение на запасной API ключ #${currentKeyIndex + 1} из ${keys.length}.`
   );
   return true;
 }

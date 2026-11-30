@@ -386,7 +386,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
       {/* Header */}
       <div className="border-b border-stone-200 pb-4">
         <h2 className="text-xl font-semibold text-zinc-900">
-          Story Generator · MELO_LOVE Voice Engine
+          Story Generator · GTA6_DEBATES Voice Engine
         </h2>
         <p className="mt-1 text-sm text-zinc-600">
           Превращение утверждённых и свободных сюжетных основ в живые редакционные публикации с
@@ -471,7 +471,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
             ['drafts', `Черновики (${workDrafts.length})`],
             ['ready', `Готовые публикации (${readyDrafts.length})`],
             ['history', 'История версий'],
-            ['voice', 'MELO_LOVE VOICE ENGINE'],
+            ['voice', 'GTA6_DEBATES VOICE ENGINE'],
             ['phrasebook', `Словарь выражений (${phrasebook.length})`],
             ['quality_settings', 'Настройки качества'],
           ] as Array<[GeneratorTab, string]>
@@ -507,7 +507,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
               >
                 <option value="all">Все разделы</option>
                 <option value="debate">Споры</option>
-                <option value="romantic">Романтика</option>
+                <option value="romantic">Истории фанатов</option>
               </select>
             </div>
             <div className="max-h-[460px] divide-y divide-stone-200 overflow-y-auto">
@@ -530,7 +530,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
                       <div className="flex items-center justify-between text-xs text-zinc-500">
                         <span className="font-mono font-semibold text-zinc-800">{s.id}</span>
                         <span>
-                          {s.collection === 'debate' ? 'Споры' : 'Романтика'} · {s.category}
+                          {s.collection === 'debate' ? 'Споры' : 'Истории фанатов'} · {s.category}
                         </span>
                       </div>
                       <div className="mt-0.5 text-sm font-semibold text-zinc-900">{s.title}</div>
@@ -661,7 +661,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
                   </label>
 
                   <label className="block text-xs font-medium text-zinc-700">
-                    Профиль MELO_LOVE Voice
+                    Профиль GTA6_DEBATES Voice
                     <select
                       value={voicePresetId}
                       onChange={(e) => setVoicePresetId(e.target.value)}
@@ -688,7 +688,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
                     ) : (
                       <Sparkles className="h-4 w-4" />
                     )}
-                    {genBusy ? 'Генерируем публикацию...' : 'Сгенерировать в голосе MELO_LOVE'}
+                    {genBusy ? 'Генерируем публикацию...' : 'Сгенерировать в голосе GTA6_DEBATES'}
                   </button>
 
                   {(genBusy || isGenerating) && (
@@ -1063,7 +1063,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
                 <h3 className="text-sm font-semibold text-zinc-900">
                   {mode === 'debate'
                     ? 'Тональность · Режим A (Споры и дискуссии)'
-                    : 'Тональность · Режим B (Тёплая романтика)'}
+                    : 'Тональность · Режим B (Тёплые истории фанатов)'}
                 </h3>
                 <div className="space-y-3">
                   {VOICE_SLIDER_LABELS.map(({ key, label }) => {
@@ -1144,7 +1144,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
                   romantic: voiceConfig.romantic,
                 });
                 setVoiceConfig(res.voiceConfig);
-                setNoticeMsg('Настройки MELO_LOVE Voice Engine сохранены');
+                setNoticeMsg('Настройки GTA6_DEBATES Voice Engine сохранены');
               }}
               className="rounded-md bg-zinc-900 px-4 py-2 text-xs font-medium text-white hover:bg-zinc-800 cursor-pointer"
             >
@@ -1205,7 +1205,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
               >
                 <option value="both">Оба</option>
                 <option value="debate">Споры</option>
-                <option value="romantic">Романтика</option>
+                <option value="romantic">Истории фанатов</option>
               </select>
             </label>
             <label className="block text-xs font-medium text-zinc-700 md:col-span-1">

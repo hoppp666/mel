@@ -25,7 +25,7 @@ async function main() {
         : process.env.TELEGRAM_AUTO_SEND_ENABLED === 'false';
 
   console.log(
-    `MELO_LOVE Autonomous Runner: mode=${modeEnv}, collection=${collectionOverride || 'auto'}, dryRunPublish=${dryRunPublish}`
+    `GTA6_DEBATES Autonomous Runner: mode=${modeEnv}, collection=${collectionOverride || 'auto'}, dryRunPublish=${dryRunPublish}`
   );
   console.log(
     `AI-провайдеры: Gemini=${isGeminiConfigured() ? 'настроен' : '—'}, резервный Z.ai (GLM)=${

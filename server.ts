@@ -422,7 +422,7 @@ async function bootstrap() {
       filtered = filtered.filter((s) => s.verificationStatus === status);
     }
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
-    res.setHeader('Content-Disposition', 'attachment; filename="melo_love_stories.json"');
+    res.setHeader('Content-Disposition', 'attachment; filename="gta6_stories.json"');
     res.send(JSON.stringify({ exportedAt: new Date().toISOString(), count: filtered.length, stories: filtered }, null, 2));
   });
 
@@ -439,14 +439,14 @@ async function bootstrap() {
     }
     const csv = storiesToCsv(filtered);
     res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-    res.setHeader('Content-Disposition', 'attachment; filename="melo_love_stories.csv"');
+    res.setHeader('Content-Disposition', 'attachment; filename="gta6_stories.csv"');
     res.send(csv);
   });
 
   app.get('/api/export/archive', (_req, res) => {
     const { buffer } = buildProjectZipBuffer();
     res.setHeader('Content-Type', 'application/zip');
-    res.setHeader('Content-Disposition', 'attachment; filename="melo_love_project.zip"');
+    res.setHeader('Content-Disposition', 'attachment; filename="gta6_project.zip"');
     res.send(buffer);
   });
 
@@ -651,14 +651,14 @@ async function bootstrap() {
   app.get('/api/research/export/json', (_req, res) => {
     const results = loadResearchResults();
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
-    res.setHeader('Content-Disposition', 'attachment; filename="melo_love_research.json"');
+    res.setHeader('Content-Disposition', 'attachment; filename="gta6_research.json"');
     res.send(JSON.stringify({ exportedAt: new Date().toISOString(), count: results.length, results }, null, 2));
   });
 
   app.get('/api/research/export/csv', (_req, res) => {
     const csv = researchResultsToCsv(loadResearchResults());
     res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-    res.setHeader('Content-Disposition', 'attachment; filename="melo_love_research.csv"');
+    res.setHeader('Content-Disposition', 'attachment; filename="gta6_research.csv"');
     res.send(csv);
   });
 
@@ -668,7 +668,7 @@ async function bootstrap() {
   });
 
   // ============================================================================
-  // ЭТАП 3: STORY GENERATOR + MELO_LOVE VOICE ENGINE API
+  // ЭТАП 3: STORY GENERATOR + GTA6_DEBATES VOICE ENGINE API
   // ============================================================================
   app.use('/api/content', createContentRouter());
 
@@ -704,11 +704,11 @@ async function bootstrap() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`MELO_LOVE server running at http://localhost:${PORT}`);
+    console.log(`GTA6_DEBATES server running at http://localhost:${PORT}`);
   });
 }
 
 bootstrap().catch((err) => {
-  console.error('Failed to start MELO_LOVE server:', err);
+  console.error('Failed to start GTA6_DEBATES server:', err);
   process.exit(1);
 });

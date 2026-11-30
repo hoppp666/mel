@@ -27,6 +27,9 @@ const STOP_WORDS = new Set([
   'такой', 'им', 'более', 'всегда', 'конечно', 'всю', 'между', 'очень', 'просто',
   'история', 'сюжет', 'ситуация', 'отношения', 'отношение', 'партнер', 'партнёр',
   'человек', 'пара', 'мужчина', 'женщина', 'парень', 'девушка', 'муж', 'жена',
+  // Общие слова игровой тематики, бесполезные для различения сюжетов
+  'игра', 'игры', 'игрок', 'игроки', 'геймер', 'геймеры', 'гта', 'rockstar',
+  'фанат', 'фанаты', 'релиз', 'прохождение', 'консоль', 'миссия', 'миссии',
   // English stop words for bilingual research matching
   'the', 'and', 'for', 'that', 'with', 'this', 'from', 'have', 'was', 'were',
   'are', 'but', 'not', 'you', 'your', 'they', 'their', 'she', 'her', 'his',
@@ -37,6 +40,8 @@ const STOP_WORDS = new Set([
   'made', 'does', 'did', 'has', 'had', 'will', 'can', 'one', 'two',
   'relationship', 'relationships', 'partner', 'partners', 'couple', 'couples',
   'story', 'stories', 'article', 'people', 'someone', 'thing', 'things',
+  'game', 'games', 'gamer', 'gamers', 'gta', 'rockstar', 'release', 'player',
+  'players', 'console', 'mission', 'missions', 'fan', 'fans',
 ]);
 
 export function stemRussianWord(word: string): string {
@@ -355,7 +360,7 @@ export function storiesToCsv(stories: StoryPlot[]): string {
   return '\uFEFF' + [headers.join(','), ...rows].join('\r\n');
 }
 
-export const SUPABASE_SQL_SCHEMA = `-- Схема для миграции базы сюжетов MELO_LOVE в Supabase (PostgreSQL)
+export const SUPABASE_SQL_SCHEMA = `-- Схема для миграции базы сюжетов GTA6_DEBATES в Supabase (PostgreSQL)
 create table if not exists public.melo_story_plots (
   id text primary key,
   collection text not null check (collection in ('debate', 'romantic')),

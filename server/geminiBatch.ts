@@ -109,10 +109,10 @@ export async function generateStoryBatch(params: {
 
   const collectionGuide =
     collection === 'debate'
-      ? `Коллекция A «Кто здесь прав?» — неоднозначные жизненные ситуации, где аргументы есть у обеих сторон (не создавай очевидного злодея и идеальную жертву).`
-      : `Коллекция B «Романтические истории» — конкретные живые сцены, маленькие поступки заботы и узнаваемые бытовые детали (без шаблонных цитат и приторности).`;
+      ? `Коллекция A «Кто прав в споре о ГТА 6?» — неоднозначные споры и дилеммы вокруг Grand Theft Auto VI и фанатов Rockstar, где аргументы есть у обеих сторон (не создавай очевидного злодея и идеальную жертву).`
+      : `Коллекция B «Тёплые истории фанатов» — конкретные живые сцены вокруг релиза, ожидания и игровых вечеров: маленькие поступки поддержки и узнаваемые детали (без шаблонных цитат и приторности).`;
 
-  const promptText = `Ты — старший редактор базы сюжетных основ MELO_LOVE для Яндекс Дзена.
+  const promptText = `Ты — старший редактор базы сюжетных основ GTA6_DEBATES для Яндекс Дзена.
 Задача: сгенерировать ровно ${count} уникальных сюжетных основ (НЕ готовых статей) на русском языке, без канцелярита и без длинных тире (—/–).
 ${collectionGuide}
 
@@ -124,8 +124,8 @@ ${existingSummary}
 
 ${
   searchMode === 'web_search'
-    ? 'Опирайся на характерные реальные дилеммы из зарубежных обсуждений отношений (Reddit AITA/relationship_advice, колонки о психологии пары) и переосмысли найденные жизненные механики в самостоятельные русские сюжеты без копирования текста и без выдумывания фейковых URL.'
-    : 'Генерируй оригинальные жизненные ситуации с конкретными бытовыми деталями, возрастами участников и скрытой психологической мотивацией.'
+    ? 'Опирайся на характерные реальные споры и события из зарубежных игровых сообществ (Reddit r/GTA6, GTAForums, колонки IGN и PC Gamer о Grand Theft Auto VI) и переосмысли найденные механики в самостоятельные русские сюжеты без копирования текста и без выдумывания фейковых URL.'
+    : 'Генерируй оригинальные споры и бытовые ситуации вокруг ГТА 6 с конкретными деталями, возрастами участников и скрытой мотивацией.'
 }
 
 Верни JSON-объект вида {"items": [...]}, где в массиве "items" ровно ${count} элементов со следующими полями у каждого элемента:
@@ -134,7 +134,7 @@ category, subcategory, title, shortDescription, fullPlot, participants, setting,
   try {
     const response = await callChatCompletionJson<{ items?: RawGeneratedItem[] } | RawGeneratedItem[]>({
       systemInstruction:
-        'Ты — старший редактор базы сюжетных основ MELO_LOVE. Возвращай строго валидный JSON вида {"items": [...]}.',
+        'Ты — старший редактор базы сюжетных основ GTA6_DEBATES. Возвращай строго валидный JSON вида {"items": [...]}.',
       userPrompt: promptText,
       temperature: 0.78,
       maxTokens: 4096,
@@ -157,13 +157,13 @@ category, subcategory, title, shortDescription, fullPlot, participants, setting,
         candidateId: `CAND-${batchNumber}-${idx + 1}-${Date.now().toString(36)}`,
         id: `STAGE-${batchNumber}-${idx + 1}`,
         collection,
-        category: item.category || targetCategories[idx % targetCategories.length] || 'Разные взгляды на жизнь',
-        subcategory: item.subcategory || 'Жизненная ситуация',
+        category: item.category || targetCategories[idx % targetCategories.length] || 'Цена игры и издания',
+        subcategory: item.subcategory || 'Игровая ситуация',
         title: sanitizeKramarovskyDashes(item.title || `Сюжет #${idx + 1}`),
         shortDescription: sanitizeKramarovskyDashes(item.shortDescription || ''),
         fullPlot: sanitizeKramarovskyDashes(item.fullPlot || ''),
-        participants: item.participants || 'Партнёры',
-        setting: item.setting || 'Домашняя обстановка',
+        participants: item.participants || 'Фанаты ГТА',
+        setting: item.setting || 'Игровая обстановка',
         coreConflictOrAction: sanitizeKramarovskyDashes(item.coreConflictOrAction || ''),
         sideAPosition: sanitizeKramarovskyDashes(item.sideAPosition || ''),
         sideBPosition: sanitizeKramarovskyDashes(item.sideBPosition || ''),
@@ -177,7 +177,7 @@ category, subcategory, title, shortDescription, fullPlot, participants, setting,
         ideaSource:
           searchMode === 'web_search'
             ? `Переосмысление зарубежной механики (Gemini / GigaChat, Партия #${batchNumber})`
-            : `Оригинальная генерация MELO_LOVE (Gemini / GigaChat, Партия #${batchNumber})`,
+            : `Оригинальная генерация GTA6_DEBATES (Gemini / GigaChat, Партия #${batchNumber})`,
         sourceUrl: '',
         originType: 'original',
         createdAt: now,

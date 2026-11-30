@@ -104,7 +104,7 @@ export const ResearchDetailModal: React.FC<ResearchDetailModalProps> = ({
               <span>·</span>
               <span>{result.sourceName}</span>
               <span>·</span>
-              <span>{result.collection === 'debate' ? 'Споры' : 'Романтика'}</span>
+              <span>{result.collection === 'debate' ? 'Споры' : 'Истории фанатов'}</span>
               <span>·</span>
               <span className="font-mono">{result.analysisStatus}</span>
               <span>·</span>
@@ -222,7 +222,7 @@ export const ResearchDetailModal: React.FC<ResearchDetailModalProps> = ({
           <div className="rounded-md border border-stone-200 bg-white p-4 space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-semibold uppercase tracking-wider text-zinc-500">
-                Блок 3 · Заготовка сюжетной основы для базы MELO_LOVE
+                Блок 3 · Заготовка сюжетной основы для базы GTA6_DEBATES
               </span>
               {!result.generatedPlot && (
                 <button

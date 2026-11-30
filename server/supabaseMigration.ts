@@ -15,7 +15,7 @@ import {
   savePublications,
 } from './publishingStorage.js';
 
-export const FULL_SUPABASE_SCHEMA_SQL = `-- Полная схема MELO_LOVE (Этапы 1–4) для миграции в Supabase (PostgreSQL)
+export const FULL_SUPABASE_SCHEMA_SQL = `-- Полная схема GTA6_DEBATES (Этапы 1–4) для миграции в Supabase (PostgreSQL)
 
 create table if not exists public.melo_story_plots (
   id text primary key,

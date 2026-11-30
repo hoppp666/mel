@@ -37,7 +37,7 @@ export async function publishPostToVk(params: {
       method: 'POST',
       headers: {
         Accept: 'application/json',
-        'User-Agent': 'MELO_LOVE_Publisher/1.0',
+        'User-Agent': 'GTA6_DEBATES_Publisher/1.0',
       },
       body: formData,
       signal: controller.signal,

@@ -146,7 +146,7 @@ export function createContentRouter(): Router {
       status: requestedStatus,
       quality,
       autoRefined: false,
-      completenessAuditNote: 'Создано вручную в редакторе MELO_LOVE',
+      completenessAuditNote: 'Создано вручную в редакторе GTA6_DEBATES',
       researchId: story.researchId,
       sourceUrl: story.sourceUrl || undefined,
       originType: story.originType,
@@ -362,7 +362,7 @@ export function createContentRouter(): Router {
     const preset: VoicePreset = {
       id: `custom-${Date.now().toString(36)}`,
       name: String(name).trim(),
-      description: String(description || 'Пользовательский профиль MELO_LOVE').trim(),
+      description: String(description || 'Пользовательский профиль GTA6_DEBATES').trim(),
       debate: debate || config.debate,
       romantic: romantic || config.romantic,
       isSystem: false,

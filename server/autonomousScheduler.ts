@@ -944,8 +944,8 @@ export async function runAutonomousProductionCycle(options?: {
       const pubId = nextPublicationId(pubs, story.collection);
       const fallbackTags = normalizeHashtagsList([
         ...story.keywords,
-        story.collection === 'debate' ? '#кто_здесь_прав' : '#романтика_рядом',
-        '#отношения_melo',
+        story.collection === 'debate' ? '#кто_прав_в_споре_о_гта6' : '#истории_фанатов_гта',
+        '#гта6',
       ]).slice(0, 5);
 
       let pubItem: PublicationItem = enrichPublicationMetrics(
@@ -963,13 +963,13 @@ export async function runAutonomousProductionCycle(options?: {
           teaser: draft.subtitle || story.shortDescription,
           body: draft.body,
           closingQuestion: draft.triggerQuestion || story.mainTriggerQuestion,
-          hashtags: fallbackTags.length >= 3 ? fallbackTags : ['#отношения', '#психология_пары', '#melo_love'],
+          hashtags: fallbackTags.length >= 3 ? fallbackTags : ['#гта6', '#gta6', '#rockstar'],
           hasImageAttachment: false,
           totalChars: 0,
           remainingChars: settings.safeTelegramCharLimit,
           exceedsTelegramLimit: false,
           firstSentenceLength: 0,
-          seoNotes: 'Подготовлено автономным планировщиком MELO_LOVE',
+          seoNotes: 'Подготовлено автономным планировщиком GTA6_DEBATES',
           seoKeywords: story.keywords.slice(0, 5),
           editorialChecks: {
             spellingOk: true,
@@ -1447,7 +1447,7 @@ export async function fetchRealGitHubWorkflowRuns(
   try {
     const headers: Record<string, string> = {
       Accept: 'application/vnd.github+json',
-      'User-Agent': 'MELO_LOVE-Monitor/1.0',
+      'User-Agent': 'GTA6_DEBATES-Monitor/1.0',
     };
     const token = process.env.GITHUB_TOKEN?.trim();
     if (token) headers.Authorization = `Bearer ${token}`;

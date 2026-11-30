@@ -297,7 +297,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
                 {stats.totalResults}
               </div>
               <div className="mt-1 text-xs text-zinc-500 font-mono tabular-nums">
-                Споры: {stats.debateResultsCount} · Романтика: {stats.romanticResultsCount}
+                Споры: {stats.debateResultsCount} · Истории: {stats.romanticResultsCount}
               </div>
             </div>
             <div className="rounded-lg border border-stone-200 bg-white p-4">
@@ -368,7 +368,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
                   <div key={j.id} className="px-5 py-3.5 text-xs space-y-1">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="font-mono font-semibold text-zinc-900">
-                        {j.id} · {j.collection === 'debate' ? 'Споры' : 'Романтика'} · статус:{' '}
+                        {j.id} · {j.collection === 'debate' ? 'Споры' : 'Истории фанатов'} · статус:{' '}
                         {j.status}
                       </span>
                       <span className="font-mono text-zinc-500 tabular-nums">
@@ -458,7 +458,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
               >
                 <option value="both">Оба раздела</option>
                 <option value="debate">Споры</option>
-                <option value="romantic">Романтика</option>
+                <option value="romantic">Истории фанатов</option>
               </select>
             </label>
             <div className="md:col-span-2">
@@ -568,8 +568,8 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
                 }}
                 className="mt-1 w-full rounded-md border border-stone-200 bg-white px-3 py-2 text-sm"
               >
-                <option value="debate">Раздел 1 · Споры и мнения</option>
-                <option value="romantic">Раздел 2 · Романтика и нежность</option>
+                <option value="debate">Раздел 1 · Споры о ГТА 6</option>
+                <option value="romantic">Раздел 2 · Истории фанатов</option>
               </select>
             </label>
 
@@ -684,7 +684,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
             >
               <option value="all">Все разделы</option>
               <option value="debate">Споры</option>
-              <option value="romantic">Романтика</option>
+              <option value="romantic">Истории фанатов</option>
             </select>
             <select
               value={resQueueFilter}
@@ -716,7 +716,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
                       <span>·</span>
                       <span>{r.sourceName}</span>
                       <span>·</span>
-                      <span>{r.collection === 'debate' ? 'Споры' : 'Романтика'}</span>
+                      <span>{r.collection === 'debate' ? 'Споры' : 'Истории фанатов'}</span>
                       <span>·</span>
                       <span className="font-mono">{r.queueStatus}</span>
                       {r.duplicateFlag && (

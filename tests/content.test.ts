@@ -28,11 +28,11 @@ test('countWords and opening/ending pattern extractors handle Russian punctuatio
 
 test('detectBannedOpenings and detectRomanticCliches catch AI slop templates', () => {
   const badDebate =
-    'Не понимаю современных мужчин, которые делят счёт до копейки. Потом он ушёл домой.';
+    'Не понимаю современных геймеров, которые торгуются за копейку. Потом он ушёл домой.';
   assert.equal(detectBannedOpenings(badDebate).length, 1);
 
   const badRomantic =
-    'Он заварил ей чай с мёдом. Ведь любовь — это не слова, а поступки, берегите друг друга.';
+    'Он заварил ей чай с мёдом. Ведь это самая ожидаемая игра в истории человечества, и Rockstar никогда не ошибается.';
   const cliches = detectRomanticCliches(badRomantic);
   assert.ok(cliches.length >= 2);
 });

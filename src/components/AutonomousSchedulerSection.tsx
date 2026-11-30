@@ -662,7 +662,7 @@ export const AutonomousSchedulerSection: React.FC<AutonomousSchedulerSectionProp
                       {b.batchId}
                     </td>
                     <td className="px-4 py-2.5 text-zinc-700">
-                      {b.collection === 'debate' ? 'Споры и мнения' : 'Романтика'}
+                      {b.collection === 'debate' ? 'Споры о ГТА 6' : 'Истории фанатов'}
                     </td>
                     <td className="px-4 py-2.5 font-mono text-zinc-800">{b.status}</td>
                     <td className="px-4 py-2.5 font-mono text-zinc-700 tabular-nums">
@@ -769,9 +769,9 @@ export const AutonomousSchedulerSection: React.FC<AutonomousSchedulerSectionProp
                 }
                 className="mt-1 w-full rounded border border-stone-200 bg-white px-3 py-2 text-xs"
               >
-                <option value="alternate">Чередовать (Споры / Романтика)</option>
-                <option value="debate">Только «Кто здесь прав?»</option>
-                <option value="romantic">Только «Романтические истории»</option>
+                <option value="alternate">Чередовать (Споры / Истории фанатов)</option>
+                <option value="debate">Только «Кто прав в споре о ГТА 6?»</option>
+                <option value="romantic">Только «Тёплые истории фанатов»</option>
               </select>
             </label>
           </div>

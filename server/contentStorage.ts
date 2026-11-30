@@ -18,8 +18,8 @@ export const CONTENT_BACKUPS_DIR = path.join(DATA_DIR, 'content_backups');
 export const SYSTEM_VOICE_PRESETS: VoicePreset[] = [
   {
     id: 'melo-standard',
-    name: 'Стандартный MELO_LOVE',
-    description: 'Наблюдательный живой голос: баланс эмпатии, жизненной детали и ясного ритма без менторства.',
+    name: 'Стандартный голос GTA6_DEBATES',
+    description: 'Наблюдательный живой голос: баланс иронии, живой детали и ясного ритма без менторства.',
     isSystem: true,
     debate: {
       irony: 45,
@@ -43,7 +43,7 @@ export const SYSTEM_VOICE_PRESETS: VoicePreset[] = [
   {
     id: 'melo-ironic',
     name: 'Более ироничный',
-    description: 'Острее подсвечивает противоречия между словами и поступками, сохраняя уважение к героям.',
+    description: 'Острее подсвечивает противоречия между заявками и поступками фанатов, сохраняя уважение к спорщикам.',
     isSystem: true,
     debate: {
       irony: 75,
@@ -142,7 +142,7 @@ const DEFAULT_PHRASEBOOK: PhrasebookEntry[] = [
   {
     id: 'PHR-0001',
     phrase: 'на словах всё звучало складно',
-    meaningNote: 'Мягкий контраст между декларацией и бытовой реальностью',
+    meaningNote: 'Мягкий контраст между заявками и реальными поступками фанатов или студии',
     collectionScope: 'debate',
     toneTag: 'наблюдение',
     weight: 8,
@@ -194,7 +194,7 @@ const DEFAULT_PHRASEBOOK: PhrasebookEntry[] = [
   {
     id: 'PHR-0005',
     phrase: 'без громких обещаний и лишних свидетелей',
-    meaningNote: 'Характеристика тихой взрослой заботы',
+    meaningNote: 'Характеристика тихой взрослой поддержки фанатов',
     collectionScope: 'romantic',
     toneTag: 'теплота',
     weight: 9,
@@ -220,7 +220,7 @@ const DEFAULT_PHRASEBOOK: PhrasebookEntry[] = [
   {
     id: 'PHR-0007',
     phrase: 'в такие вечера дом проверяется на прочность',
-    meaningNote: 'Наблюдение про совместный быт и поддержку',
+    meaningNote: 'Наблюдение про быт, ожидание релиза и поддержку близких',
     collectionScope: 'both',
     toneTag: 'атмосфера',
     weight: 8,

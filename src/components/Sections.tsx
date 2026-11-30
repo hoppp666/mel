@@ -78,7 +78,7 @@ export const OverviewSection: React.FC<{
             </div>
             <p className="mt-0.5 text-sm text-amber-950">
               {pendingBatch.candidates.length} кандидатов в буфере ·{' '}
-              {pendingBatch.collection === 'debate' ? 'Споры и мнения' : 'Романтика'}
+              {pendingBatch.collection === 'debate' ? 'Споры о ГТА 6' : 'Истории фанатов'}
             </p>
           </div>
           <button
@@ -112,7 +112,7 @@ export const OverviewSection: React.FC<{
         </div>
 
         <div className="rounded-lg border border-stone-200 bg-white p-5">
-          <div className="text-xs font-medium text-zinc-500">Споры / Романтика</div>
+          <div className="text-xs font-medium text-zinc-500">Споры / Истории фанатов</div>
           <div className="mt-2 font-mono text-2xl font-semibold tracking-tight text-zinc-900 tabular-nums">
             {stats.debateCount} / {stats.romanticCount}
           </div>
@@ -162,7 +162,7 @@ export const OverviewSection: React.FC<{
               Генератор партий (10–50 сюжетов)
             </h3>
             <p className="mt-1 text-xs leading-relaxed text-zinc-600">
-              Сбалансированное наполнение категорий споров и романтики с автоматической проверкой
+              Сбалансированное наполнение категорий споров и историй фанатов с автоматической проверкой
               дублей и очередью приёмки.
             </p>
           </div>
@@ -278,7 +278,7 @@ export const OverviewSection: React.FC<{
                     <div className="flex items-center justify-between">
                       <span className="font-mono font-semibold text-zinc-900 tabular-nums">
                         Партия #{b.batchNumber} ·{' '}
-                        {b.collection === 'debate' ? 'Споры' : 'Романтика'}
+                        {b.collection === 'debate' ? 'Споры' : 'Истории фанатов'}
                       </span>
                       <span className="font-mono text-zinc-500 tabular-nums">
                         +{b.approvedCount} одобр. / {b.generatedCount} всего
@@ -379,7 +379,7 @@ export const CategoriesSection: React.FC<{
         <h2 className="text-xl font-semibold text-zinc-900">Категории и подтемы</h2>
         <p className="mt-1 text-sm text-zinc-600">
           Покрытие {DEBATE_CATEGORIES.length} тем раздела споров, {ROMANTIC_CATEGORIES.length} тем
-          романтики и {PLOT_MECHANICS.length} сюжетных механик.
+          историй фанатов и {PLOT_MECHANICS.length} сюжетных механик.
         </p>
       </div>
 
@@ -395,8 +395,8 @@ export const CategoriesSection: React.FC<{
             onChange={(e) => setCollection(e.target.value as CollectionType)}
             className="mt-1 w-full rounded-md border border-stone-200 bg-white px-3 py-2 text-sm"
           >
-            <option value="debate">Споры и мнения</option>
-            <option value="romantic">Романтические истории</option>
+            <option value="debate">Споры о ГТА 6</option>
+            <option value="romantic">Тёплые истории фанатов</option>
           </select>
         </label>
         <label className="block text-xs font-medium text-zinc-700 md:col-span-4">
@@ -433,14 +433,14 @@ export const CategoriesSection: React.FC<{
 
       <div className="space-y-3">
         <h3 className="text-sm font-semibold text-zinc-900">
-          Споры и мнения ({DEBATE_CATEGORIES.length})
+          Споры о ГТА 6 ({DEBATE_CATEGORIES.length})
         </h3>
         {renderGrid('debate', DEBATE_CATEGORIES)}
       </div>
 
       <div className="space-y-3">
         <h3 className="text-sm font-semibold text-zinc-900">
-          Романтические и трогательные истории ({ROMANTIC_CATEGORIES.length})
+          Тёплые истории фанатов ({ROMANTIC_CATEGORIES.length})
         </h3>
         {renderGrid('romantic', ROMANTIC_CATEGORIES)}
       </div>
@@ -477,8 +477,8 @@ export const SourcesReferenceSection: React.FC<{
         <div>
           <h2 className="text-xl font-semibold text-zinc-900">Каталог источников идей</h2>
           <p className="mt-1 text-sm text-zinc-600">
-            Проверенные англоязычные площадки и медиа для поиска реальных жизненных конфликтов и
-            романтических наблюдений.
+            Проверенные англоязычные площадки и медиа для поиска реальных игровых споров и
+            тёплых фанатских моментов.
           </p>
         </div>
         <button
@@ -504,8 +504,8 @@ export const SourcesReferenceSection: React.FC<{
                   {src.focus === 'debate'
                     ? 'Споры'
                     : src.focus === 'romantic'
-                      ? 'Романтика'
-                      : 'Споры и романтика'}
+                      ? 'Истории фанатов'
+                      : 'Споры и истории'}
                 </span>
               </div>
               <div className="text-sm font-semibold text-zinc-900">{src.name}</div>
@@ -795,9 +795,9 @@ export const ExportSection: React.FC<{
               onChange={(e) => setExportCol(e.target.value)}
               className="mt-1 w-full rounded-md border border-stone-200 bg-white px-3 py-2 text-sm"
             >
-              <option value="all">Вся база (Споры + Романтика)</option>
-              <option value="debate">Только «Споры и мнения»</option>
-              <option value="romantic">Только «Романтические истории»</option>
+              <option value="all">Вся база (Споры + Истории фанатов)</option>
+              <option value="debate">Только «Споры о ГТА 6»</option>
+              <option value="romantic">Только «Тёплые истории фанатов»</option>
             </select>
           </label>
           <label className="block text-xs font-medium text-zinc-700">
@@ -1048,7 +1048,7 @@ export const SettingsSection: React.FC<{
             />
           </label>
           <label className="block text-xs font-medium text-zinc-700">
-            Цель · Романтика
+            Цель · Истории фанатов
             <input
               type="number"
               min={50}

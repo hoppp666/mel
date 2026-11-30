@@ -223,7 +223,7 @@ export async function runWithGeminiZaiFallback<T extends GeminiLikeTextResponse>
       signal: zaiParams.signal,
     });
     console.log(
-      '[MELO_LOVE] Ключи Gemini исчерпаны (429/503) или не настроены — выполнен автоматический откат на резервный провайдер Z.ai (GLM).'
+      '[GTA6_DEBATES] Ключи Gemini исчерпаны (429/503) или не настроены — выполнен автоматический откат на резервный провайдер Z.ai (GLM).'
     );
     return { text };
   } catch (zaiErr) {

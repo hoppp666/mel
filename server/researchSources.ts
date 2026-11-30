@@ -11,7 +11,7 @@ export interface DiscoveredPublicArticle {
 }
 
 const REQUEST_HEADERS = {
-  'User-Agent': 'MELO_LOVE_ResearchBot/1.0 (+respectful-editorial-reader)',
+  'User-Agent': 'GTA6_DEBATES_ResearchBot/1.0 (+respectful-editorial-reader)',
   Accept: 'text/html,application/xhtml+xml,application/xml,text/plain;q=0.9,*/*;q=0.8',
   'Accept-Language': 'en-US,en;q=0.9',
 };

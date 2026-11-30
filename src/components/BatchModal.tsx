@@ -130,7 +130,7 @@ export const BatchModal: React.FC<BatchModalProps> = ({
             <h3 className="mt-0.5 text-lg font-semibold text-zinc-900">
               {pendingBatch
                 ? `${
-                    pendingBatch.collection === 'debate' ? 'Споры и мнения' : 'Романтические истории'
+                    pendingBatch.collection === 'debate' ? 'Споры о ГТА 6' : 'Тёплые истории фанатов'
                   } · ${pendingBatch.candidates.length} кандидатов`
                 : 'Создать следующую партию сюжетов'}
             </h3>
@@ -177,8 +177,8 @@ export const BatchModal: React.FC<BatchModalProps> = ({
                     }}
                     className="mt-1.5 w-full rounded-md border border-stone-200 bg-white px-3 py-2 text-sm text-zinc-900"
                   >
-                    <option value="debate">Раздел 1 · Споры и мнения</option>
-                    <option value="romantic">Раздел 2 · Романтические истории</option>
+                    <option value="debate">Раздел 1 · Споры о ГТА 6</option>
+                    <option value="romantic">Раздел 2 · Тёплые истории фанатов</option>
                   </select>
                 </label>
 
