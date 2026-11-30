@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-30T05:32:25.485Z",
+  "updatedAt": "2026-11-30T06:06:39.493Z",
   "stories": [
     {
       "id": "ML-D-0001",
@@ -36,7 +36,7 @@
       "originType": "original",
       "createdAt": "2026-11-10T10:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "выбор|издан|наканун|релиз|общ|бюджет|неожиданн|конфликт|ценност|стандартным|издани|доллар|ultimate|edition|100|кирилл|ждал|марин|поддержит|практичн|разделит|азарт|щедр|особенн",
       "mainTheme": "Выбор издания GTA VI накануне релиза при общем бюджете",
       "plotMechanic": "Неожиданный конфликт ценностей",
@@ -96,7 +96,7 @@
       "originType": "original",
       "createdAt": "2026-11-10T11:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "отгул|релизн|ден|внутр|дедлайн|команд|конфликт|слов|действ|законным|интерес|период|дмитр|ждал|тимлид|сначал|поговорит|павел|предложит|сдвинут|дат|прошл|год|брал",
       "mainTheme": "Отгул на релизный день GTA VI внутри дедлайн-команды",
       "plotMechanic": "Конфликт между словами и действиями",
@@ -1536,7 +1536,7 @@
       "originType": "original",
       "createdAt": "2026-11-11T10:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "ряд|полноч|разблокировк|тих|забот|вмест|громких|слов|молчалив|участ|жен|релизн|ноч|муж|упрек|кост|боялс|ворч|анн|боялас|присутств|лишним|термос|обычн",
       "mainTheme": "Жена рядом в полночь разблокировки GTA VI",
       "plotMechanic": "Тихая забота вместо громких слов",
