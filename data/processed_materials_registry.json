@@ -206,11 +206,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-11T10:00:00.000Z",
     "contentFingerprint": "ряд|полноч|разблокировк|тих|забот|вмест|громких|слов|молчалив|участ|жен|релизн|ноч|муж|упрек|кост|боялс|ворч|анн|боялас|присутств|лишним|термос|обычн",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0001",
-    "updatedAt": "2026-11-30T06:05:13.169Z",
+    "updatedAt": "2026-11-30T13:05:43.806Z",
     "contentId": "ML-P-R-000001",
-    "publicationId": "PUB-R-000001"
+    "publicationId": "PUB-R-000001",
+    "telegramMessageId": 42
   },
   {
     "id": "REG-000005",
