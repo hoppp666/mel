@@ -14,6 +14,32 @@
   },
   "batches": [
     {
+      "batchId": "RBATCH-0004",
+      "collection": "debate",
+      "status": "completed",
+      "targetCount": 4,
+      "processedUrls": [
+        "gtaforums.com",
+        "gtaforums.com/forum/396-gta-vi",
+        "gtaforums.com/forum/523-gta-vi-spoilers-enter-at-your-own-risk",
+        "gtaforums.com/topic/1007867-no-spoilers-grand-theft-auto-vi-screenshots-gallery-ps5xbox-series-xs",
+        "gtaforums.com/topic/830045-the-vehicle-wishlist-and-speculation-topic",
+        "gtaforums.com/topic/1007199-monthly-event-september-2026-distill-your-best-swill-for-triple-rewards-in-red-dead-online",
+        "gtaforums.com/topic/994456-looking-for-active-gta-crews-groups-communities",
+        "gtaforums.com/topic/988353-looong-way-off-i-know-but-where-would-you-like-gta-vii-to-be-set",
+        "ign.com/articles/physical-legend-of-zelda-strategy-guides-are-buy-2-get-1-free-for-cyber-monday-2026",
+        "ign.com/articles/hideo-kojima-diapers-horror-game-od"
+      ],
+      "discoveredCount": 10,
+      "newUniqueCount": 4,
+      "duplicateCount": 6,
+      "analyzedCount": 4,
+      "pendingAnalysisCount": 0,
+      "failedCount": 0,
+      "startedAt": "2026-11-30T20:56:40.768Z",
+      "finishedAt": "2026-11-30T20:58:29.977Z"
+    },
+    {
       "batchId": "RBATCH-0003",
       "collection": "romantic",
       "status": "completed",
@@ -82,14 +108,65 @@
       "finishedAt": "2026-11-30T06:02:13.585Z"
     }
   ],
-  "nextScheduledResearchAt": "2026-11-30T18:45:43.061Z",
+  "nextScheduledResearchAt": "2026-12-01T00:58:29.979Z",
   "publishedTodayDate": "2026-11-30",
-  "publishedTodayCount": 2,
-  "totalDiscoveredMaterials": 20,
+  "publishedTodayCount": 3,
+  "totalDiscoveredMaterials": 30,
   "totalUniqueStoriesSaved": 0,
-  "totalPublicationsCreated": 8,
-  "totalPublishedToTelegram": 2,
+  "totalPublicationsCreated": 11,
+  "totalPublishedToTelegram": 3,
   "runHistory": [
+    {
+      "runId": "RUN-MX3R5VAQ",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-11-30T21:00:46.279Z",
+      "finishedAt": "2026-11-30T21:00:49.201Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000002 (message_id=4). ВК: Дублировано на стену ВК (post_id=43). Ожидает подтверждения Дзена."
+    },
+    {
+      "runId": "RUN-MX3R5T1H",
+      "kind": "production",
+      "mode": "github_actions",
+      "startedAt": "2026-11-30T20:58:29.979Z",
+      "finishedAt": "2026-11-30T21:00:46.277Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 3,
+      "publishedToTelegram": 0,
+      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
+    },
+    {
+      "runId": "RUN-MX3R2VVF",
+      "kind": "research",
+      "mode": "github_actions",
+      "startedAt": "2026-11-30T20:56:40.768Z",
+      "finishedAt": "2026-11-30T20:58:29.977Z",
+      "ok": true,
+      "discovered": 10,
+      "uniqueAdded": 4,
+      "duplicates": 6,
+      "analyzed": 4,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Партия RBATCH-0004 (debate): найдено 10, новых 4, дубликатов 6, проанализировано 4, в базу сюжетов 0."
+    },
     {
       "runId": "RUN-MX3E3F9K",
       "kind": "publish",
@@ -262,11 +339,10 @@
       "summary": "Партия RBATCH-0001 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
     }
   ],
-  "lastCollectionUsed": "romantic",
-  "lastResearchRunAt": "2026-11-30T14:45:43.060Z",
-  "lastProductionRunAt": "2026-11-30T14:55:00.102Z",
-  "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: Таймаут запроса к Z.ai (40с)",
-  "lastPublishRunAt": "2026-11-30T14:55:00.104Z",
-  "nextScheduledPublishAt": "2026-11-30T15:05:43.806Z",
-  "lastSuccessfulTelegramAt": "2026-11-30T13:05:43.806Z"
+  "lastCollectionUsed": "debate",
+  "lastResearchRunAt": "2026-11-30T20:58:29.977Z",
+  "lastProductionRunAt": "2026-11-30T21:00:46.277Z",
+  "lastPublishRunAt": "2026-11-30T21:00:49.201Z",
+  "nextScheduledPublishAt": "2026-11-30T23:00:49.201Z",
+  "lastSuccessfulTelegramAt": "2026-11-30T21:00:49.201Z"
 }

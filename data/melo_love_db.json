@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-30T14:51:42.787Z",
+  "updatedAt": "2026-11-30T21:00:41.769Z",
   "stories": [
     {
       "id": "ML-D-0001",
@@ -336,7 +336,7 @@
       "originType": "original",
       "createdAt": "2026-11-10T15:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "оценк|купленн|пользовательских|отзыв|противоречив|ожид|спор|законност|минимальн|человек|котор|игр|покупал|запускал|серг|ждал|признан|сво|позиц|трезв|валер|сосед|отличит|цен",
       "mainTheme": "Оценка не купленной игры в пользовательских отзывах",
       "plotMechanic": "Противоречивое ожидание",
@@ -396,7 +396,7 @@
       "originType": "original",
       "createdAt": "2026-11-10T16:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "игрок|симуляц|топлив|неожиданн|конфликт|ценност|спор|бензин|бытовых|мелоч|степан|ждал|друг|увидит|красот|детал|ринат|приятел|признает|прав|игр|скор|ненавидящ|работ",
       "mainTheme": "Отношение игроков к симуляции топлива в GTA VI",
       "plotMechanic": "Неожиданный конфликт ценностей",
@@ -1719,7 +1719,7 @@
       "originType": "original",
       "createdAt": "2026-11-11T13:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "тайн|предзаказ|ultimate|годовщин|тих|забот|вмест|громких|слов|годов|подготовк|подарк|релиз|главн|год|олег|догадывалс|сумм|хотел|тратилас|свет|вклад|заметил|подсчет",
       "mainTheme": "Тайный предзаказ Ultimate к годовщине",
       "plotMechanic": "Тихая забота вместо громких слов",
