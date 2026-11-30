@@ -14,6 +14,30 @@
   },
   "batches": [
     {
+      "batchId": "RBATCH-0003",
+      "collection": "romantic",
+      "status": "completed",
+      "targetCount": 4,
+      "processedUrls": [
+        "gtaforums.com",
+        "gtaforums.com/forum/396-gta-vi",
+        "gtaforums.com/forum/523-gta-vi-spoilers-enter-at-your-own-risk",
+        "gtaforums.com/topic/1007199-monthly-event-september-2026-distill-your-best-swill-for-triple-rewards-in-red-dead-online",
+        "gtaforums.com/topic/994456-looking-for-active-gta-crews-groups-communities",
+        "gtaforums.com/topic/988353-looong-way-off-i-know-but-where-would-you-like-gta-vii-to-be-set",
+        "gtaforums.com/topic/594354-gtav-screenshots-snapmatics",
+        "gtaforums.com/topic/1008360-general-screensky-flickering-bug-with-retail-versions"
+      ],
+      "discoveredCount": 8,
+      "newUniqueCount": 4,
+      "duplicateCount": 4,
+      "analyzedCount": 4,
+      "pendingAnalysisCount": 0,
+      "failedCount": 0,
+      "startedAt": "2026-11-30T14:43:46.567Z",
+      "finishedAt": "2026-11-30T14:45:43.060Z"
+    },
+    {
       "batchId": "RBATCH-0002",
       "collection": "debate",
       "status": "completed",
@@ -58,14 +82,66 @@
       "finishedAt": "2026-11-30T06:02:13.585Z"
     }
   ],
-  "nextScheduledResearchAt": "2026-11-30T11:03:22.982Z",
+  "nextScheduledResearchAt": "2026-11-30T18:45:43.061Z",
   "publishedTodayDate": "2026-11-30",
   "publishedTodayCount": 2,
-  "totalDiscoveredMaterials": 12,
+  "totalDiscoveredMaterials": 20,
   "totalUniqueStoriesSaved": 0,
-  "totalPublicationsCreated": 6,
+  "totalPublicationsCreated": 8,
   "totalPublishedToTelegram": 2,
   "runHistory": [
+    {
+      "runId": "RUN-MX3E3F9K",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-11-30T14:55:00.104Z",
+      "finishedAt": "2026-11-30T14:55:00.104Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-11-30T15:05:43.806Z."
+    },
+    {
+      "runId": "RUN-MX3E3F9I",
+      "kind": "production",
+      "mode": "github_actions",
+      "startedAt": "2026-11-30T14:45:43.062Z",
+      "finishedAt": "2026-11-30T14:55:00.102Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 2,
+      "publishedToTelegram": 0,
+      "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
+      "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: Таймаут запроса к Z.ai (40с)"
+    },
+    {
+      "runId": "RUN-MX3DRHG5",
+      "kind": "research",
+      "mode": "github_actions",
+      "startedAt": "2026-11-30T14:43:46.567Z",
+      "finishedAt": "2026-11-30T14:45:43.060Z",
+      "ok": true,
+      "discovered": 8,
+      "uniqueAdded": 4,
+      "duplicates": 4,
+      "analyzed": 4,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Партия RBATCH-0003 (romantic): найдено 8, новых 4, дубликатов 4, проанализировано 4, в базу сюжетов 0."
+    },
     {
       "runId": "RUN-MX3A6WE7",
       "kind": "publish",
@@ -186,10 +262,11 @@
       "summary": "Партия RBATCH-0001 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
     }
   ],
-  "lastCollectionUsed": "debate",
-  "lastResearchRunAt": "2026-11-30T07:03:22.981Z",
-  "lastProductionRunAt": "2026-11-30T07:06:16.780Z",
-  "lastPublishRunAt": "2026-11-30T13:05:43.806Z",
+  "lastCollectionUsed": "romantic",
+  "lastResearchRunAt": "2026-11-30T14:45:43.060Z",
+  "lastProductionRunAt": "2026-11-30T14:55:00.102Z",
+  "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: Таймаут запроса к Z.ai (40с)",
+  "lastPublishRunAt": "2026-11-30T14:55:00.104Z",
   "nextScheduledPublishAt": "2026-11-30T15:05:43.806Z",
   "lastSuccessfulTelegramAt": "2026-11-30T13:05:43.806Z"
 }
