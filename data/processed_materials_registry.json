@@ -420,11 +420,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-10T12:00:00.000Z",
     "contentFingerprint": "противостоян|рекордн|оценк|критик|волн|пользовательских|отзыв|разделен|читател|лагер|спор|чья|ближ|правд|балл|разгневанных|игрок|полин|ждал|разделенн|восторг|общ|событ|арт",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0003",
-    "updatedAt": "2026-11-30T07:04:32.037Z",
+    "updatedAt": "2026-12-01T04:05:37.405Z",
     "contentId": "ML-P-D-000003",
-    "publicationId": "PUB-D-000003"
+    "publicationId": "PUB-D-000003",
+    "telegramMessageId": 5
   },
   {
     "id": "REG-000015",
