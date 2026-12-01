@@ -137,12 +137,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-01T19:05:23.757Z",
   "publishedTodayDate": "2026-12-01",
-  "publishedTodayCount": 2,
+  "publishedTodayCount": 3,
   "totalDiscoveredMaterials": 40,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 14,
-  "totalPublishedToTelegram": 5,
+  "totalPublishedToTelegram": 6,
   "runHistory": [
+    {
+      "runId": "RUN-MX5ATH4H",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-01T22:58:46.717Z",
+      "finishedAt": "2026-12-01T22:58:49.455Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 2,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000004 (message_id=7). ВК: Дублировано на стену ВК (post_id=46). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MX4U2EWY",
       "kind": "publish",
@@ -439,7 +456,7 @@
   "lastResearchRunAt": "2026-12-01T15:05:23.755Z",
   "lastResearchError": "Ошибка Gemini API: Превышен таймаут ответа AI-сервера. Повторите запрос.",
   "lastProductionRunAt": "2026-12-01T15:09:49.864Z",
-  "lastPublishRunAt": "2026-12-01T15:09:53.025Z",
-  "nextScheduledPublishAt": "2026-12-01T17:09:53.025Z",
-  "lastSuccessfulTelegramAt": "2026-12-01T15:09:53.025Z"
+  "lastPublishRunAt": "2026-12-01T22:58:49.455Z",
+  "nextScheduledPublishAt": "2026-12-02T00:58:49.455Z",
+  "lastSuccessfulTelegramAt": "2026-12-01T22:58:49.455Z"
 }
