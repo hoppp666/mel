@@ -14,6 +14,33 @@
   },
   "batches": [
     {
+      "batchId": "RBATCH-0005",
+      "collection": "romantic",
+      "status": "completed",
+      "targetCount": 4,
+      "processedUrls": [
+        "gtaforums.com",
+        "gtaforums.com/forum/396-gta-vi",
+        "gtaforums.com/forum/523-gta-vi-spoilers-enter-at-your-own-risk",
+        "gtaforums.com/topic/1006006-gta-vi-btch-moan-thread-2026-edition",
+        "gtaforums.com/topic/830045-the-vehicle-wishlist-and-speculation-topic",
+        "gtaforums.com/topic/973687-rdo-speculation-general-chat-part-ii",
+        "gtaforums.com/topic/994456-looking-for-active-gta-crews-groups-communities",
+        "gtaforums.com/topic/970855-what-are-some-of-your-headcanons",
+        "ign.com/articles/gta-6-players-share-best-heists-getaways",
+        "ign.com/articles/hasbro-monopoly-minecraft-edition-board-game-announcement"
+      ],
+      "discoveredCount": 10,
+      "newUniqueCount": 4,
+      "duplicateCount": 6,
+      "analyzedCount": 2,
+      "pendingAnalysisCount": 2,
+      "failedCount": 2,
+      "startedAt": "2026-12-01T15:01:12.635Z",
+      "finishedAt": "2026-12-01T15:05:23.755Z",
+      "lastError": "Ошибка Gemini API: Превышен таймаут ответа AI-сервера. Повторите запрос."
+    },
+    {
       "batchId": "RBATCH-0004",
       "collection": "debate",
       "status": "completed",
@@ -108,14 +135,66 @@
       "finishedAt": "2026-11-30T06:02:13.585Z"
     }
   ],
-  "nextScheduledResearchAt": "2026-12-01T00:58:29.979Z",
+  "nextScheduledResearchAt": "2026-12-01T19:05:23.757Z",
   "publishedTodayDate": "2026-12-01",
-  "publishedTodayCount": 1,
-  "totalDiscoveredMaterials": 30,
+  "publishedTodayCount": 2,
+  "totalDiscoveredMaterials": 40,
   "totalUniqueStoriesSaved": 0,
-  "totalPublicationsCreated": 11,
-  "totalPublishedToTelegram": 4,
+  "totalPublicationsCreated": 14,
+  "totalPublishedToTelegram": 5,
   "runHistory": [
+    {
+      "runId": "RUN-MX4U2EWY",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-01T15:09:49.867Z",
+      "finishedAt": "2026-12-01T15:09:53.025Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 2,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-R-000002 (message_id=6). ВК: Дублировано на стену ВК (post_id=45). Ожидает подтверждения Дзена."
+    },
+    {
+      "runId": "RUN-MX4U2CH4",
+      "kind": "production",
+      "mode": "github_actions",
+      "startedAt": "2026-12-01T15:05:23.759Z",
+      "finishedAt": "2026-12-01T15:09:49.864Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 2,
+      "storiesApproved": 0,
+      "publicationsCreated": 3,
+      "publishedToTelegram": 0,
+      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
+    },
+    {
+      "runId": "RUN-MX4TWN59",
+      "kind": "research",
+      "mode": "github_actions",
+      "startedAt": "2026-12-01T15:01:12.635Z",
+      "finishedAt": "2026-12-01T15:05:23.755Z",
+      "ok": true,
+      "discovered": 10,
+      "uniqueAdded": 4,
+      "duplicates": 6,
+      "analyzed": 2,
+      "pendingAnalysis": 2,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Партия RBATCH-0005 (romantic): найдено 10, новых 4, дубликатов 6, проанализировано 2, в базу сюжетов 0.",
+      "error": "Ошибка Gemini API: Превышен таймаут ответа AI-сервера. Повторите запрос."
+    },
     {
       "runId": "RUN-MX46C64E",
       "kind": "publish",
@@ -356,10 +435,11 @@
       "summary": "Партия RBATCH-0001 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
     }
   ],
-  "lastCollectionUsed": "debate",
-  "lastResearchRunAt": "2026-11-30T20:58:29.977Z",
-  "lastProductionRunAt": "2026-11-30T21:00:46.277Z",
-  "lastPublishRunAt": "2026-12-01T04:05:37.405Z",
-  "nextScheduledPublishAt": "2026-12-01T06:05:37.405Z",
-  "lastSuccessfulTelegramAt": "2026-12-01T04:05:37.405Z"
+  "lastCollectionUsed": "romantic",
+  "lastResearchRunAt": "2026-12-01T15:05:23.755Z",
+  "lastResearchError": "Ошибка Gemini API: Превышен таймаут ответа AI-сервера. Повторите запрос.",
+  "lastProductionRunAt": "2026-12-01T15:09:49.864Z",
+  "lastPublishRunAt": "2026-12-01T15:09:53.025Z",
+  "nextScheduledPublishAt": "2026-12-01T17:09:53.025Z",
+  "lastSuccessfulTelegramAt": "2026-12-01T15:09:53.025Z"
 }

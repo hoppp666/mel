@@ -1,5 +1,33 @@
 [
   {
+    "id": "JOB-AUTO-MX4TRAZ6",
+    "collection": "romantic",
+    "sourceIds": [
+      "SRC-GTAFORUMS",
+      "SRC-IGN-GTA6",
+      "SRC-EUROGAMER-GTA6",
+      "SRC-VGC-GTA6",
+      "SRC-GAMESRADAR-GTA6",
+      "SRC-GAMESPOT-GTA6"
+    ],
+    "categoryFocus": "balanced",
+    "sourceLanguage": "en",
+    "requestedCount": 4,
+    "analysisDepth": "standard",
+    "transformMode": "analyze_and_generate",
+    "status": "completed",
+    "methodUsed": "direct_public_feed",
+    "processedCount": 10,
+    "foundCount": 4,
+    "failedCount": 2,
+    "startedAt": "2026-12-01T15:01:12.635Z",
+    "logs": [
+      "[2026-12-01T15:01:12.635Z] Автозапуск github_actions (RBATCH-0005, romantic)",
+      "[2026-12-01T15:05:23.755Z] Новых: 4, дубликатов: 6, проанализировано: 2, в базу: 0."
+    ],
+    "finishedAt": "2026-12-01T15:05:23.755Z"
+  },
+  {
     "id": "JOB-AUTO-MX3R0LFV",
     "collection": "debate",
     "sourceIds": [
