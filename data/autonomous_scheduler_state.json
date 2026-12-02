@@ -14,6 +14,30 @@
   },
   "batches": [
     {
+      "batchId": "RBATCH-0006",
+      "collection": "debate",
+      "status": "completed",
+      "targetCount": 4,
+      "processedUrls": [
+        "gtaforums.com",
+        "gtaforums.com/forum/396-gta-vi",
+        "gtaforums.com/forum/523-gta-vi-spoilers-enter-at-your-own-risk",
+        "gtaforums.com/topic/986445-gta-vi-pc-speculation-discussion",
+        "gtaforums.com/topic/1008403-monthly-event-dec-2026-the-search-for-the-missing-prairie-moon-camp-flag",
+        "gtaforums.com/topic/994456-looking-for-active-gta-crews-groups-communities",
+        "gtaforums.com/topic/1008442-who-is-canonically-the-best-car-thief-in-the-series",
+        "gtaforums.com/topic/983014-what-did-we-find-out-from-the-leaked-builds-of-gta-5"
+      ],
+      "discoveredCount": 8,
+      "newUniqueCount": 4,
+      "duplicateCount": 4,
+      "analyzedCount": 6,
+      "pendingAnalysisCount": 0,
+      "failedCount": 0,
+      "startedAt": "2026-12-02T13:41:00.845Z",
+      "finishedAt": "2026-12-02T13:46:44.093Z"
+    },
+    {
       "batchId": "RBATCH-0005",
       "collection": "romantic",
       "status": "completed",
@@ -135,14 +159,65 @@
       "finishedAt": "2026-11-30T06:02:13.585Z"
     }
   ],
-  "nextScheduledResearchAt": "2026-12-01T19:05:23.757Z",
-  "publishedTodayDate": "2026-12-01",
-  "publishedTodayCount": 3,
-  "totalDiscoveredMaterials": 40,
+  "nextScheduledResearchAt": "2026-12-02T17:46:44.096Z",
+  "publishedTodayDate": "2026-12-02",
+  "publishedTodayCount": 1,
+  "totalDiscoveredMaterials": 48,
   "totalUniqueStoriesSaved": 0,
-  "totalPublicationsCreated": 14,
-  "totalPublishedToTelegram": 6,
+  "totalPublicationsCreated": 17,
+  "totalPublishedToTelegram": 7,
   "runHistory": [
+    {
+      "runId": "RUN-MX66O3Q5",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-02T13:50:23.650Z",
+      "finishedAt": "2026-12-02T13:50:26.524Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000005 (message_id=8). ВК: Дублировано на стену ВК (post_id=47). Ожидает подтверждения Дзена."
+    },
+    {
+      "runId": "RUN-MX66O1I7",
+      "kind": "production",
+      "mode": "github_actions",
+      "startedAt": "2026-12-02T13:46:44.097Z",
+      "finishedAt": "2026-12-02T13:50:23.647Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 3,
+      "publishedToTelegram": 0,
+      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
+    },
+    {
+      "runId": "RUN-MX66JC3K",
+      "kind": "research",
+      "mode": "github_actions",
+      "startedAt": "2026-12-02T13:41:00.845Z",
+      "finishedAt": "2026-12-02T13:46:44.093Z",
+      "ok": true,
+      "discovered": 8,
+      "uniqueAdded": 4,
+      "duplicates": 4,
+      "analyzed": 6,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Партия RBATCH-0006 (debate): найдено 8, новых 4, дубликатов 4, проанализировано 6, в базу сюжетов 0."
+    },
     {
       "runId": "RUN-MX5ATH4H",
       "kind": "publish",
@@ -452,11 +527,10 @@
       "summary": "Партия RBATCH-0001 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
     }
   ],
-  "lastCollectionUsed": "romantic",
-  "lastResearchRunAt": "2026-12-01T15:05:23.755Z",
-  "lastResearchError": "Ошибка Gemini API: Превышен таймаут ответа AI-сервера. Повторите запрос.",
-  "lastProductionRunAt": "2026-12-01T15:09:49.864Z",
-  "lastPublishRunAt": "2026-12-01T22:58:49.455Z",
-  "nextScheduledPublishAt": "2026-12-02T00:58:49.455Z",
-  "lastSuccessfulTelegramAt": "2026-12-01T22:58:49.455Z"
+  "lastCollectionUsed": "debate",
+  "lastResearchRunAt": "2026-12-02T13:46:44.093Z",
+  "lastProductionRunAt": "2026-12-02T13:50:23.647Z",
+  "lastPublishRunAt": "2026-12-02T13:50:26.524Z",
+  "nextScheduledPublishAt": "2026-12-02T15:50:26.524Z",
+  "lastSuccessfulTelegramAt": "2026-12-02T13:50:26.524Z"
 }

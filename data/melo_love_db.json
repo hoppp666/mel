@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-01T15:09:20.055Z",
+  "updatedAt": "2026-12-02T13:50:20.694Z",
   "stories": [
     {
       "id": "ML-D-0001",
@@ -576,7 +576,7 @@
       "originType": "original",
       "createdAt": "2026-11-10T19:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "справедлив|закрыт|фестивал|festival|эмоциональн|парадокс|спор|справедливост|май|билет|лотер|злат|ждал|разделенн|восторг|побед|арт|подруг|признает|неудобств|неучаст|остальных|критикующ|лотере",
       "mainTheme": "Справедливость закрытого фестиваля GTA VI: The Festival",
       "plotMechanic": "Эмоциональный парадокс",
@@ -636,7 +636,7 @@
       "originType": "original",
       "createdAt": "2026-11-10T20:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "спор|вокруг|перв|героин|протагонист|сер|неочевидн|личн|границ|значен|истор|мурат|ждал|друз|признают|чутк|нов|тимоф|перестанут|записыв|скепсис|реакционн|привел|просмотр",
       "mainTheme": "Спор вокруг первой героини-протагониста в серии GTA",
       "plotMechanic": "Неочевидная личная граница",
@@ -1841,7 +1841,7 @@
       "originType": "original",
       "createdAt": "2026-11-11T15:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "бумажн|альб|игровых|закат|мам|пам|незначительн|детал|переписк|игров|мамин|тайн|коллекц|дим|думал|нравятс|картинк|ждал|сын|однажд|увидит|поймет|тишин|подпис",
       "mainTheme": "Бумажный альбом игровых закатов у мамы",
       "plotMechanic": "Память о незначительной детали",
