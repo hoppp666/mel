@@ -161,12 +161,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-02T17:46:44.096Z",
   "publishedTodayDate": "2026-12-02",
-  "publishedTodayCount": 1,
+  "publishedTodayCount": 2,
   "totalDiscoveredMaterials": 48,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 17,
-  "totalPublishedToTelegram": 7,
+  "totalPublishedToTelegram": 8,
   "runHistory": [
+    {
+      "runId": "RUN-MX6FVRLD",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-02T18:08:17.895Z",
+      "finishedAt": "2026-12-02T18:08:20.592Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-R-000003 (message_id=10). ВК: Дублировано на стену ВК (post_id=48). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MX66O3Q5",
       "kind": "publish",
@@ -530,7 +547,7 @@
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-02T13:46:44.093Z",
   "lastProductionRunAt": "2026-12-02T13:50:23.647Z",
-  "lastPublishRunAt": "2026-12-02T13:50:26.524Z",
-  "nextScheduledPublishAt": "2026-12-02T15:50:26.524Z",
-  "lastSuccessfulTelegramAt": "2026-12-02T13:50:26.524Z"
+  "lastPublishRunAt": "2026-12-02T18:08:20.592Z",
+  "nextScheduledPublishAt": "2026-12-02T20:08:20.592Z",
+  "lastSuccessfulTelegramAt": "2026-12-02T18:08:20.592Z"
 }

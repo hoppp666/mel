@@ -616,11 +616,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-11T12:00:00.000Z",
     "contentFingerprint": "школьн|обещ|исполненн|релизну|ноч|игров|ритуал|язык|уважен|школьных|времен|потеря|релиз|исполн|аня|боялас|год|вкус|разошлис|макс|боялс|дружб|ожидан|станет",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0003",
-    "updatedAt": "2026-11-30T14:51:51.925Z",
+    "updatedAt": "2026-12-02T18:08:20.592Z",
     "contentId": "ML-P-R-000003",
-    "publicationId": "PUB-R-000003"
+    "publicationId": "PUB-R-000003",
+    "telegramMessageId": 10
   },
   {
     "id": "REG-000027",
