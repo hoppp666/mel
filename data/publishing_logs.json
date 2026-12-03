@@ -1,5 +1,45 @@
 [
   {
+    "id": "PLOG-MX7V6DZH-LASJ",
+    "publicationId": "PUB-D-000006",
+    "action": "vk_sent",
+    "status": "vk_published",
+    "detail": "Дублировано на стену ВК (post_id=49).",
+    "createdAt": "2026-12-03T18:04:16.589Z"
+  },
+  {
+    "id": "PLOG-MX7V6CKR-OB32",
+    "publicationId": "PUB-D-000006",
+    "action": "telegram_sent",
+    "status": "zen_delivery_unconfirmed",
+    "detail": "Отправлено в Telegram (message_id=11). Ожидает фактического подтверждения выхода в Дзене.",
+    "createdAt": "2026-12-03T18:04:14.763Z"
+  },
+  {
+    "id": "PLOG-MX7V6C3U-J9XQ",
+    "publicationId": "PUB-D-000013",
+    "action": "autonomous_created",
+    "status": "ready",
+    "detail": "Создана публикация по сюжету ML-D-0013 (1259/3800 симв., качество 78/100, статус=ready).",
+    "createdAt": "2026-12-03T18:04:14.154Z"
+  },
+  {
+    "id": "PLOG-MX7V53ZA-DBLU",
+    "publicationId": "PUB-R-000007",
+    "action": "autonomous_created",
+    "status": "ready",
+    "detail": "Создана публикация по сюжету ML-R-0007 (1347/3800 симв., качество 72/100, статус=ready).",
+    "createdAt": "2026-12-03T18:03:16.966Z"
+  },
+  {
+    "id": "PLOG-MX7V4ACB-KF7C",
+    "publicationId": "PUB-D-000012",
+    "action": "autonomous_created",
+    "status": "ready",
+    "detail": "Создана публикация по сюжету ML-D-0012 (1287/3800 симв., качество 78/100, статус=ready).",
+    "createdAt": "2026-12-03T18:02:38.555Z"
+  },
+  {
     "id": "PLOG-MX6FVRLB-ZVHE",
     "publicationId": "PUB-R-000003",
     "action": "vk_sent",
