@@ -189,6 +189,23 @@
   "totalPublishedToTelegram": 9,
   "runHistory": [
     {
+      "runId": "RUN-MX7Z0GGD",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-03T19:51:38.317Z",
+      "finishedAt": "2026-12-03T19:51:38.317Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 2,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-03T20:04:16.590Z."
+    },
+    {
       "runId": "RUN-MX7V6DZJ",
       "kind": "publish",
       "mode": "github_actions",
@@ -621,7 +638,7 @@
   "lastResearchRunAt": "2026-12-03T18:01:39.771Z",
   "lastResearchError": "Ошибка Gemini API: Превышен таймаут ответа AI-сервера. Повторите запрос.",
   "lastProductionRunAt": "2026-12-03T18:04:14.156Z",
-  "lastPublishRunAt": "2026-12-03T18:04:16.590Z",
+  "lastPublishRunAt": "2026-12-03T19:51:38.317Z",
   "nextScheduledPublishAt": "2026-12-03T20:04:16.590Z",
   "lastSuccessfulTelegramAt": "2026-12-03T18:04:16.590Z"
 }
