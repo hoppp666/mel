@@ -640,11 +640,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-10T16:00:00.000Z",
     "contentFingerprint": "игрок|симуляц|топлив|неожиданн|конфликт|ценност|спор|бензин|бытовых|мелоч|степан|ждал|друг|увидит|красот|детал|ринат|приятел|признает|прав|игр|скор|ненавидящ|работ",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0007",
-    "updatedAt": "2026-11-30T21:00:46.277Z",
+    "updatedAt": "2026-12-04T19:22:12.381Z",
     "contentId": "ML-P-D-000007",
-    "publicationId": "PUB-D-000007"
+    "publicationId": "PUB-D-000007",
+    "telegramMessageId": 13
   },
   {
     "id": "REG-000040",
