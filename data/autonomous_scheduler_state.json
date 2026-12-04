@@ -14,6 +14,26 @@
   },
   "batches": [
     {
+      "batchId": "RBATCH-0008",
+      "collection": "debate",
+      "status": "completed",
+      "targetCount": 4,
+      "processedUrls": [
+        "ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
+        "ign.com/articles/attack-on-titan-3-review",
+        "ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
+        "ign.com/articles/best-grand-theft-auto-6-merchandise"
+      ],
+      "discoveredCount": 4,
+      "newUniqueCount": 4,
+      "duplicateCount": 0,
+      "analyzedCount": 6,
+      "pendingAnalysisCount": 0,
+      "failedCount": 0,
+      "startedAt": "2026-12-04T10:09:55.478Z",
+      "finishedAt": "2026-12-04T10:14:10.452Z"
+    },
+    {
       "batchId": "RBATCH-0007",
       "collection": "romantic",
       "status": "completed",
@@ -180,14 +200,65 @@
       "finishedAt": "2026-11-30T06:02:13.585Z"
     }
   ],
-  "nextScheduledResearchAt": "2026-12-03T22:01:39.774Z",
+  "nextScheduledResearchAt": "2026-12-04T14:14:10.456Z",
   "publishedTodayDate": "2026-12-04",
   "publishedTodayCount": 1,
-  "totalDiscoveredMaterials": 52,
+  "totalDiscoveredMaterials": 56,
   "totalUniqueStoriesSaved": 0,
-  "totalPublicationsCreated": 20,
+  "totalPublicationsCreated": 23,
   "totalPublishedToTelegram": 10,
   "runHistory": [
+    {
+      "runId": "RUN-MX8TVN2G",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-04T10:15:41.704Z",
+      "finishedAt": "2026-12-04T10:15:41.704Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-04T12:08:21.510Z."
+    },
+    {
+      "runId": "RUN-MX8TVN2B",
+      "kind": "production",
+      "mode": "github_actions",
+      "startedAt": "2026-12-04T10:14:10.457Z",
+      "finishedAt": "2026-12-04T10:15:41.699Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 3,
+      "publishedToTelegram": 0,
+      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
+    },
+    {
+      "runId": "RUN-MX8TTONS",
+      "kind": "research",
+      "mode": "github_actions",
+      "startedAt": "2026-12-04T10:09:55.478Z",
+      "finishedAt": "2026-12-04T10:14:10.452Z",
+      "ok": true,
+      "discovered": 4,
+      "uniqueAdded": 4,
+      "duplicates": 0,
+      "analyzed": 6,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Партия RBATCH-0008 (debate): найдено 4, новых 4, дубликатов 0, проанализировано 6, в базу сюжетов 0."
+    },
     {
       "runId": "RUN-MX8TM7EW",
       "kind": "publish",
@@ -651,11 +722,10 @@
       "summary": "Партия RBATCH-0001 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
     }
   ],
-  "lastCollectionUsed": "romantic",
-  "lastResearchRunAt": "2026-12-03T18:01:39.771Z",
-  "lastResearchError": "Ошибка Gemini API: Превышен таймаут ответа AI-сервера. Повторите запрос.",
-  "lastProductionRunAt": "2026-12-03T18:04:14.156Z",
-  "lastPublishRunAt": "2026-12-04T10:08:21.510Z",
+  "lastCollectionUsed": "debate",
+  "lastResearchRunAt": "2026-12-04T10:14:10.452Z",
+  "lastProductionRunAt": "2026-12-04T10:15:41.699Z",
+  "lastPublishRunAt": "2026-12-04T10:15:41.704Z",
   "nextScheduledPublishAt": "2026-12-04T12:08:21.510Z",
   "lastSuccessfulTelegramAt": "2026-12-04T10:08:21.510Z"
 }
