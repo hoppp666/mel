@@ -538,11 +538,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-11T13:00:00.000Z",
     "contentFingerprint": "тайн|предзаказ|ultimate|годовщин|тих|забот|вмест|громких|слов|годов|подготовк|подарк|релиз|главн|год|олег|догадывалс|сумм|хотел|тратилас|свет|вклад|заметил|подсчет",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0004",
-    "updatedAt": "2026-11-30T20:59:59.888Z",
+    "updatedAt": "2026-12-04T10:08:21.510Z",
     "contentId": "ML-P-R-000004",
-    "publicationId": "PUB-R-000004"
+    "publicationId": "PUB-R-000004",
+    "telegramMessageId": 12
   },
   {
     "id": "REG-000039",
