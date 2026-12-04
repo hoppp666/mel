@@ -14,6 +14,26 @@
   },
   "batches": [
     {
+      "batchId": "RBATCH-0009",
+      "collection": "romantic",
+      "status": "completed",
+      "targetCount": 4,
+      "processedUrls": [
+        "ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+        "ign.com/articles/gta-6-pc-release-date",
+        "ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
+        "ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more"
+      ],
+      "discoveredCount": 4,
+      "newUniqueCount": 4,
+      "duplicateCount": 0,
+      "analyzedCount": 4,
+      "pendingAnalysisCount": 0,
+      "failedCount": 0,
+      "startedAt": "2026-12-04T20:29:53.151Z",
+      "finishedAt": "2026-12-04T20:30:49.061Z"
+    },
+    {
       "batchId": "RBATCH-0008",
       "collection": "debate",
       "status": "completed",
@@ -200,14 +220,66 @@
       "finishedAt": "2026-11-30T06:02:13.585Z"
     }
   ],
-  "nextScheduledResearchAt": "2026-12-04T14:14:10.456Z",
+  "nextScheduledResearchAt": "2026-12-05T00:30:49.065Z",
   "publishedTodayDate": "2026-12-04",
   "publishedTodayCount": 2,
-  "totalDiscoveredMaterials": 56,
+  "totalDiscoveredMaterials": 60,
   "totalUniqueStoriesSaved": 0,
-  "totalPublicationsCreated": 23,
+  "totalPublicationsCreated": 24,
   "totalPublishedToTelegram": 11,
   "runHistory": [
+    {
+      "runId": "RUN-MX9FZGOM",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-04T20:34:31.606Z",
+      "finishedAt": "2026-12-04T20:34:31.606Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-04T21:22:12.381Z."
+    },
+    {
+      "runId": "RUN-MX9FZGOH",
+      "kind": "production",
+      "mode": "github_actions",
+      "startedAt": "2026-12-04T20:30:49.065Z",
+      "finishedAt": "2026-12-04T20:34:31.601Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 1,
+      "publishedToTelegram": 0,
+      "summary": "Обработано сюжетов: 3, создано публикаций: 1.",
+      "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)"
+    },
+    {
+      "runId": "RUN-MX9FUOYX",
+      "kind": "research",
+      "mode": "github_actions",
+      "startedAt": "2026-12-04T20:29:53.151Z",
+      "finishedAt": "2026-12-04T20:30:49.061Z",
+      "ok": true,
+      "discovered": 4,
+      "uniqueAdded": 4,
+      "duplicates": 0,
+      "analyzed": 4,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Партия RBATCH-0009 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
+    },
     {
       "runId": "RUN-MX9DEGIM",
       "kind": "publish",
@@ -739,10 +811,11 @@
       "summary": "Партия RBATCH-0001 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
     }
   ],
-  "lastCollectionUsed": "debate",
-  "lastResearchRunAt": "2026-12-04T10:14:10.452Z",
-  "lastProductionRunAt": "2026-12-04T10:15:41.699Z",
-  "lastPublishRunAt": "2026-12-04T19:22:12.381Z",
+  "lastCollectionUsed": "romantic",
+  "lastResearchRunAt": "2026-12-04T20:30:49.061Z",
+  "lastProductionRunAt": "2026-12-04T20:34:31.601Z",
+  "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)",
+  "lastPublishRunAt": "2026-12-04T20:34:31.606Z",
   "nextScheduledPublishAt": "2026-12-04T21:22:12.381Z",
   "lastSuccessfulTelegramAt": "2026-12-04T19:22:12.381Z"
 }

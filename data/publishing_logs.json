@@ -1,5 +1,13 @@
 [
   {
+    "id": "PLOG-MX9FW7NB-DK1U",
+    "publicationId": "PUB-D-000016",
+    "action": "autonomous_created",
+    "status": "ready",
+    "detail": "Создана публикация по сюжету ML-D-0016 (1546/3800 симв., качество 78/100, статус=ready).",
+    "createdAt": "2026-12-04T20:31:59.927Z"
+  },
+  {
     "id": "PLOG-MX9DEGIL-RXSV",
     "publicationId": "PUB-D-000007",
     "action": "vk_sent",
