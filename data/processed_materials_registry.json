@@ -633,11 +633,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-10T18:00:00.000Z",
     "contentFingerprint": "фанат|втор|перенос|релиз|моральн|дилемм|прост|ответ|спор|легитимност|паш|ждал|признан|терп|вознагражден|севаж|приятел|признает|прав|разочарованным|осужд|дважд|переносил|сдач",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0009",
-    "updatedAt": "2026-12-01T15:09:49.863Z",
+    "updatedAt": "2026-12-05T10:31:37.512Z",
     "contentId": "ML-P-D-000009",
-    "publicationId": "PUB-D-000009"
+    "publicationId": "PUB-D-000009",
+    "telegramMessageId": 16
   },
   {
     "id": "REG-000053",
