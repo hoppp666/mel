@@ -646,11 +646,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000008-ML-D-0008",
     "revisionHistory": [],
     "createdAt": "2026-12-01T15:06:25.716Z",
-    "updatedAt": "2026-12-01T15:06:25.716Z"
+    "updatedAt": "2026-12-05T01:59:27.977Z",
+    "telegramMessageId": 14,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-05T01:59:27.977Z"
   },
   {
     "publicationId": "PUB-D-000007",
