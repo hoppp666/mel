@@ -675,11 +675,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-11T15:00:00.000Z",
     "contentFingerprint": "бумажн|альб|игровых|закат|мам|пам|незначительн|детал|переписк|игров|мамин|тайн|коллекц|дим|думал|нравятс|картинк|ждал|сын|однажд|увидит|поймет|тишин|подпис",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0006",
-    "updatedAt": "2026-12-02T13:49:45.625Z",
+    "updatedAt": "2026-12-05T19:08:29.697Z",
     "contentId": "ML-P-R-000006",
-    "publicationId": "PUB-R-000006"
+    "publicationId": "PUB-R-000006",
+    "telegramMessageId": 18
   },
   {
     "id": "REG-000063",
