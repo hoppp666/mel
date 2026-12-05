@@ -14,6 +14,26 @@
   },
   "batches": [
     {
+      "batchId": "RBATCH-0010",
+      "collection": "debate",
+      "status": "completed",
+      "targetCount": 4,
+      "processedUrls": [
+        "ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+        "ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+        "ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+        "ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions"
+      ],
+      "discoveredCount": 4,
+      "newUniqueCount": 4,
+      "duplicateCount": 0,
+      "analyzedCount": 4,
+      "pendingAnalysisCount": 0,
+      "failedCount": 0,
+      "startedAt": "2026-12-05T06:44:33.025Z",
+      "finishedAt": "2026-12-05T06:45:57.767Z"
+    },
+    {
       "batchId": "RBATCH-0009",
       "collection": "romantic",
       "status": "completed",
@@ -220,14 +240,65 @@
       "finishedAt": "2026-11-30T06:02:13.585Z"
     }
   ],
-  "nextScheduledResearchAt": "2026-12-05T00:30:49.065Z",
+  "nextScheduledResearchAt": "2026-12-05T10:45:57.770Z",
   "publishedTodayDate": "2026-12-05",
-  "publishedTodayCount": 1,
-  "totalDiscoveredMaterials": 60,
+  "publishedTodayCount": 2,
+  "totalDiscoveredMaterials": 64,
   "totalUniqueStoriesSaved": 0,
-  "totalPublicationsCreated": 24,
-  "totalPublishedToTelegram": 12,
+  "totalPublicationsCreated": 27,
+  "totalPublishedToTelegram": 13,
   "runHistory": [
+    {
+      "runId": "RUN-MXA1XMBY",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-05T06:48:54.638Z",
+      "finishedAt": "2026-12-05T06:48:57.165Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-R-000005 (message_id=15). ВК: Дублировано на стену ВК (post_id=53). Ожидает подтверждения Дзена."
+    },
+    {
+      "runId": "RUN-MXA1XKDM",
+      "kind": "production",
+      "mode": "github_actions",
+      "startedAt": "2026-12-05T06:45:57.771Z",
+      "finishedAt": "2026-12-05T06:48:54.634Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 3,
+      "publishedToTelegram": 0,
+      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
+    },
+    {
+      "runId": "RUN-MXA1TRWQ",
+      "kind": "research",
+      "mode": "github_actions",
+      "startedAt": "2026-12-05T06:44:33.025Z",
+      "finishedAt": "2026-12-05T06:45:57.767Z",
+      "ok": true,
+      "discovered": 4,
+      "uniqueAdded": 4,
+      "duplicates": 0,
+      "analyzed": 4,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Партия RBATCH-0010 (debate): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
+    },
     {
       "runId": "RUN-MX9RLDNW",
       "kind": "publish",
@@ -828,11 +899,10 @@
       "summary": "Партия RBATCH-0001 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
     }
   ],
-  "lastCollectionUsed": "romantic",
-  "lastResearchRunAt": "2026-12-04T20:30:49.061Z",
-  "lastProductionRunAt": "2026-12-04T20:34:31.601Z",
-  "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)",
-  "lastPublishRunAt": "2026-12-05T01:59:29.899Z",
-  "nextScheduledPublishAt": "2026-12-05T03:59:29.899Z",
-  "lastSuccessfulTelegramAt": "2026-12-05T01:59:29.899Z"
+  "lastCollectionUsed": "debate",
+  "lastResearchRunAt": "2026-12-05T06:45:57.767Z",
+  "lastProductionRunAt": "2026-12-05T06:48:54.634Z",
+  "lastPublishRunAt": "2026-12-05T06:48:57.165Z",
+  "nextScheduledPublishAt": "2026-12-05T08:48:57.165Z",
+  "lastSuccessfulTelegramAt": "2026-12-05T06:48:57.165Z"
 }
