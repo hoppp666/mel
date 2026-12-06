@@ -913,11 +913,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-10T22:00:00.000Z",
     "contentFingerprint": "предзаказ|против|покупк|итог|перв|недел|разделен|читател|лагер|спор|стратег|ден|ожидан|отзыв|стас|ждал|друг|разделит|летн|ожид|ромк|уважен|сво|выдержк",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0013",
-    "updatedAt": "2026-12-03T18:04:14.155Z",
+    "updatedAt": "2026-12-06T18:06:23.805Z",
     "contentId": "ML-P-D-000013",
-    "publicationId": "PUB-D-000013"
+    "publicationId": "PUB-D-000013",
+    "telegramMessageId": 22
   },
   {
     "id": "REG-000071",
