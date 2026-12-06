@@ -692,11 +692,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-10T21:00:00.000Z",
     "contentFingerprint": "смысл|рекордн|дневн|выручк|эмоциональн|парадокс|спор|индустр|эдик|ждал|разделенн|восхищен|рекорд|юля|собеседник|заметит|цен|остальн|рынк|месяц|сам|сделал|подарок|коллег",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0012",
-    "updatedAt": "2026-12-03T18:02:38.555Z",
+    "updatedAt": "2026-12-06T09:17:19.503Z",
     "contentId": "ML-P-D-000012",
-    "publicationId": "PUB-D-000012"
+    "publicationId": "PUB-D-000012",
+    "telegramMessageId": 20
   },
   {
     "id": "REG-000069",

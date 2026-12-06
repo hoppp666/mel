@@ -287,12 +287,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-06T05:33:49.524Z",
   "publishedTodayDate": "2026-12-06",
-  "publishedTodayCount": 1,
+  "publishedTodayCount": 2,
   "totalDiscoveredMaterials": 77,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 33,
-  "totalPublishedToTelegram": 17,
+  "totalPublishedToTelegram": 18,
   "runHistory": [
+    {
+      "runId": "RUN-MXBMOA34",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-06T09:17:17.321Z",
+      "finishedAt": "2026-12-06T09:17:19.503Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000012 (message_id=20). ВК: Дублировано на стену ВК (post_id=58). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MXB66IGH",
       "kind": "publish",
@@ -959,29 +976,12 @@
       "publishedToTelegram": 0,
       "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
       "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: Таймаут запроса к Z.ai (40с)"
-    },
-    {
-      "runId": "RUN-MX3DRHG5",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-11-30T14:43:46.567Z",
-      "finishedAt": "2026-11-30T14:45:43.060Z",
-      "ok": true,
-      "discovered": 8,
-      "uniqueAdded": 4,
-      "duplicates": 4,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0003 (romantic): найдено 8, новых 4, дубликатов 4, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-06T01:33:49.517Z",
   "lastProductionRunAt": "2026-12-06T01:35:36.682Z",
-  "lastPublishRunAt": "2026-12-06T01:35:36.689Z",
-  "nextScheduledPublishAt": "2026-12-06T03:07:11.637Z",
-  "lastSuccessfulTelegramAt": "2026-12-06T01:07:11.637Z"
+  "lastPublishRunAt": "2026-12-06T09:17:19.503Z",
+  "nextScheduledPublishAt": "2026-12-06T11:17:19.503Z",
+  "lastSuccessfulTelegramAt": "2026-12-06T09:17:19.503Z"
 }
