@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-06T13:05:20.729Z",
+  "updatedAt": "2026-12-06T22:46:29.991Z",
   "stories": [
     {
       "id": "ML-D-0001",
@@ -2329,7 +2329,7 @@
       "originType": "original",
       "createdAt": "2026-11-11T23:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "вечерн|сорок|минут|прогресс|сын|игров|ритуал|язык|уважен|вмест|ссор|занят|отц|миш|ждал|отец|перестанет|советов|игр|начнет|рассказыв|жизн|мисси|правил",
       "mainTheme": "Вечерние сорок минут прогресса сына в GTA VI",
       "plotMechanic": "Игровой ритуал как язык уважения",
@@ -2390,7 +2390,7 @@
       "originType": "original",
       "createdAt": "2026-11-12T00:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "воскресн|пересказ|глав|чаем|умен|слуш|недельн|игровых|игрок|неиграющим|партнер|денис|боялс|груз|жен|сво|игр|светк|боялас|ритуал|надоест|месяц|вопрос|люс",
       "mainTheme": "Воскресный пересказ глав GTA VI за чаем",
       "plotMechanic": "Умение слушать",
@@ -2451,7 +2451,7 @@
       "originType": "original",
       "createdAt": "2026-11-12T01:00:00.000Z",
       "verificationStatus": "approved",
-      "usageStatus": "unused",
+      "usageStatus": "drafted",
       "semanticFingerprint": "перв|легальн|диск|ряд|журнальн|обложк|2006|пам|незначительн|детал|постановк|детск|андр|ждал|дом|спросит|поч|рамк|ира|объяснен|ностальгическ|пафос|вырезк|отклеил",
       "mainTheme": "Первый легальный диск рядом с журнальной обложкой из 2006-го",
       "plotMechanic": "Память о незначительной детали",
