@@ -1304,11 +1304,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-11T00:00:00.000Z",
     "contentFingerprint": "запуск|часовым|пояс|подглядыв|чуж|старт|неочевидн|личн|границ|спор|допустим|перв|час|часов|жен|ждал|будут|терпелив|славик|пониман|сво|нетерпен|естественн|азарт",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0015",
-    "updatedAt": "2026-12-04T10:15:41.699Z",
+    "updatedAt": "2026-12-07T09:32:59.657Z",
     "contentId": "ML-P-D-000015",
-    "publicationId": "PUB-D-000015"
+    "publicationId": "PUB-D-000015",
+    "telegramMessageId": 25
   },
   {
     "id": "REG-000078",
