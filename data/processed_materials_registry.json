@@ -1302,11 +1302,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-11T03:00:00.000Z",
     "contentFingerprint": "справедлив|приговор|утечк|материал|моральн|дилемм|прост|ответ|спор|справедливост|семилетн|взл|темп|ждал|признан|профессиональн|точк|зрен|ася|оппонент|отличит|преступл|масштаб|наказан",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0018",
-    "updatedAt": "2026-12-05T06:48:54.634Z",
+    "updatedAt": "2026-12-08T22:01:03.501Z",
     "contentId": "ML-P-D-000018",
-    "publicationId": "PUB-D-000018"
+    "publicationId": "PUB-D-000018",
+    "telegramMessageId": 29
   },
   {
     "id": "REG-000090",
