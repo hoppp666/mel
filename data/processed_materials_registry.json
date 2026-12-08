@@ -1320,12 +1320,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-11T18:00:00.000Z",
     "contentFingerprint": "провал|перв|вечер|геймпад|семейн|легенд|принят|уязвимост|друг|человек|новичк|ставш|марин|боялас|опозори|испорт|муж|кост|боялс|невольн|обид|жен|подсказк|кабриолет",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0009",
-    "updatedAt": "2026-12-05T06:47:52.878Z",
-    "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)",
+    "updatedAt": "2026-12-08T10:12:18.978Z",
     "contentId": "ML-P-R-000009",
-    "publicationId": "PUB-R-000009"
+    "publicationId": "PUB-R-000009",
+    "telegramMessageId": 28
   },
   {
     "id": "REG-000084",
