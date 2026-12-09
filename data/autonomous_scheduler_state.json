@@ -430,13 +430,30 @@
     }
   ],
   "nextScheduledResearchAt": "2026-12-09T03:18:46.893Z",
-  "publishedTodayDate": "2026-12-08",
-  "publishedTodayCount": 2,
+  "publishedTodayDate": "2026-12-09",
+  "publishedTodayCount": 1,
   "totalDiscoveredMaterials": 125,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 46,
-  "totalPublishedToTelegram": 27,
+  "totalPublishedToTelegram": 28,
   "runHistory": [
+    {
+      "runId": "RUN-MXFS30CC",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-09T06:59:47.057Z",
+      "finishedAt": "2026-12-09T06:59:49.497Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000019 (message_id=30). ВК: Дублировано на стену ВК (post_id=68). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MXFBM3R5",
       "kind": "publish",
@@ -1099,30 +1116,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-04T21:22:12.381Z."
-    },
-    {
-      "runId": "RUN-MX9FZGOH",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-04T20:30:49.065Z",
-      "finishedAt": "2026-12-04T20:34:31.601Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 1,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 1.",
-      "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)"
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-08T23:18:46.882Z",
   "lastProductionRunAt": "2026-12-08T23:18:46.902Z",
-  "lastPublishRunAt": "2026-12-08T23:18:46.913Z",
-  "nextScheduledPublishAt": "2026-12-09T00:01:03.501Z",
-  "lastSuccessfulTelegramAt": "2026-12-08T22:01:03.501Z"
+  "lastPublishRunAt": "2026-12-09T06:59:49.497Z",
+  "nextScheduledPublishAt": "2026-12-09T08:59:49.497Z",
+  "lastSuccessfulTelegramAt": "2026-12-09T06:59:49.497Z"
 }

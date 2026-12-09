@@ -1200,11 +1200,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-11T04:00:00.000Z",
     "contentFingerprint": "семейн|кризис|двух|недел|погружен|скрыт|причин|поведен|ультиматум|жен|полн|муж|кост|ждал|попросит|уреж|час|прям|ирин|заметит|устал|просьб|перв|вечер",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0019",
-    "updatedAt": "2026-12-05T16:55:51.337Z",
+    "updatedAt": "2026-12-09T06:59:49.497Z",
     "contentId": "ML-P-D-000019",
-    "publicationId": "PUB-D-000019"
+    "publicationId": "PUB-D-000019",
+    "telegramMessageId": 30
   },
   {
     "id": "REG-000100",
