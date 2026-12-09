@@ -891,11 +891,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-R-000010-ML-R-0010",
     "revisionHistory": [],
     "createdAt": "2026-12-05T16:56:14.971Z",
-    "updatedAt": "2026-12-05T16:56:14.971Z"
+    "updatedAt": "2026-12-09T10:23:42.348Z",
+    "telegramMessageId": 31,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-09T10:23:42.348Z"
   },
   {
     "publicationId": "PUB-D-000019",
