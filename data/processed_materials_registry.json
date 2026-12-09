@@ -1234,11 +1234,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-11T05:00:00.000Z",
     "contentFingerprint": "выбор|режим|производительност|качеств|разделен|читател|лагер|спор|глеб|ждал|друг|признает|техническу|правд|данил|приятел|увидит|красот|цифр|поборник|погон|незаметн|переключа|возвращает",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0020",
-    "updatedAt": "2026-12-05T16:57:16.689Z",
+    "updatedAt": "2026-12-09T22:18:45.430Z",
     "contentId": "ML-P-D-000020",
-    "publicationId": "PUB-D-000020"
+    "publicationId": "PUB-D-000020",
+    "telegramMessageId": 32
   },
   {
     "id": "REG-000102",
