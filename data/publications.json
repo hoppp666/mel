@@ -689,11 +689,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000022-ML-D-0022",
     "revisionHistory": [],
     "createdAt": "2026-12-06T01:35:33.857Z",
-    "updatedAt": "2026-12-06T01:35:33.857Z"
+    "updatedAt": "2026-12-10T19:23:46.675Z",
+    "telegramMessageId": 35,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-10T19:23:46.675Z"
   },
   {
     "publicationId": "PUB-R-000011",

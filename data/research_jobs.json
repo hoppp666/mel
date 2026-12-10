@@ -1,5 +1,31 @@
 [
   {
+    "id": "JOB-AUTO-MXHY1D6C",
+    "collection": "romantic",
+    "sourceIds": [
+      "SRC-EUROGAMER-GTA6",
+      "SRC-VGC-GTA6",
+      "SRC-GAMESRADAR-GTA6",
+      "SRC-GAMESPOT-GTA6"
+    ],
+    "categoryFocus": "balanced",
+    "sourceLanguage": "en",
+    "requestedCount": 4,
+    "analysisDepth": "standard",
+    "transformMode": "analyze_and_generate",
+    "status": "completed",
+    "methodUsed": "direct_public_feed",
+    "processedCount": 4,
+    "foundCount": 4,
+    "failedCount": 0,
+    "startedAt": "2026-12-10T19:22:01.431Z",
+    "logs": [
+      "[2026-12-10T19:22:01.431Z] Автозапуск github_actions (RBATCH-0021, romantic)",
+      "[2026-12-10T19:23:46.120Z] Новых: 4, дубликатов: 0, проанализировано: 4, в базу: 0."
+    ],
+    "finishedAt": "2026-12-10T19:23:46.120Z"
+  },
+  {
     "id": "JOB-AUTO-MXGY6MZO",
     "collection": "debate",
     "sourceIds": [
