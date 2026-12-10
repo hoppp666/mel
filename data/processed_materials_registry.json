@@ -1200,11 +1200,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-11T20:00:00.000Z",
     "contentFingerprint": "перв|самостоятельн|жен|тих|забот|вмест|громких|слов|спокойн|обуч|игр|менторств|даш|боялас|нетерпелив|подсказыв|дим|боялс|бросит|первых|неудач|раз|смотрел|сохран",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0011",
-    "updatedAt": "2026-12-06T01:35:04.374Z",
+    "updatedAt": "2026-12-10T10:41:08.997Z",
     "contentId": "ML-P-R-000011",
-    "publicationId": "PUB-R-000011"
+    "publicationId": "PUB-R-000011",
+    "telegramMessageId": 34
   },
   {
     "id": "REG-000108",
