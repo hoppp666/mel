@@ -1064,11 +1064,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-11T22:00:00.000Z",
     "contentFingerprint": "повод|законч|полугодов|молч|спонтанн|шаг|вопрек|усталост|друз|прерванн|четырьм|слов|релизну|ноч|егор|боялс|отказ|точк|дружб|тем|ждал|перв|находил|оба",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0013",
-    "updatedAt": "2026-12-06T13:05:25.874Z",
+    "updatedAt": "2026-12-11T21:15:35.229Z",
     "contentId": "ML-P-R-000013",
-    "publicationId": "PUB-R-000013"
+    "publicationId": "PUB-R-000013",
+    "telegramMessageId": 38
   },
   {
     "id": "REG-000124",
