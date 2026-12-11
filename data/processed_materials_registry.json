@@ -1030,11 +1030,12 @@
     "collection": "debate",
     "discoveredAt": "2026-11-11T09:00:00.000Z",
     "contentFingerprint": "коробочн|изд|против|цифров|коп|пам|незначительн|детал|выбор|коробочным|издани|семейн|реликви|копи|ожидан|лиз|ждал|поддержит|традиц|арт|признан|удобств|любов|семилетн",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-D-0024",
-    "updatedAt": "2026-12-06T13:01:07.063Z",
+    "updatedAt": "2026-12-11T04:13:38.821Z",
     "contentId": "ML-P-D-000023",
-    "publicationId": "PUB-D-000023"
+    "publicationId": "PUB-D-000023",
+    "telegramMessageId": 36
   },
   {
     "id": "REG-000122",
