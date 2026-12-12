@@ -442,11 +442,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-R-000015-ML-R-0015",
     "revisionHistory": [],
     "createdAt": "2026-12-06T22:45:55.733Z",
-    "updatedAt": "2026-12-06T22:45:55.733Z"
+    "updatedAt": "2026-12-12T11:22:18.062Z",
+    "telegramMessageId": 40,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-12T11:22:18.062Z"
   },
   {
     "publicationId": "PUB-R-000014",

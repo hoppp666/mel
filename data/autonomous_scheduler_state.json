@@ -532,12 +532,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-12T09:30:40.516Z",
   "publishedTodayDate": "2026-12-12",
-  "publishedTodayCount": 1,
+  "publishedTodayCount": 2,
   "totalDiscoveredMaterials": 145,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 46,
-  "totalPublishedToTelegram": 37,
+  "totalPublishedToTelegram": 38,
   "runHistory": [
+    {
+      "runId": "RUN-MXKBS5I7",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-12T11:22:17.661Z",
+      "finishedAt": "2026-12-12T11:22:19.997Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-R-000015 (message_id=40). ВК: Дублировано на стену ВК (post_id=78). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MXJZ7YX0",
       "kind": "publish",
@@ -1201,29 +1218,12 @@
       "publicationsCreated": 3,
       "publishedToTelegram": 0,
       "summary": "Обработано сюжетов: 3, создано публикаций: 3."
-    },
-    {
-      "runId": "RUN-MXCFIXS8",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-06T22:41:52.980Z",
-      "finishedAt": "2026-12-06T22:44:59.138Z",
-      "ok": true,
-      "discovered": 9,
-      "uniqueAdded": 4,
-      "duplicates": 5,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0014 (debate): найдено 9, новых 4, дубликатов 5, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-12T05:30:40.506Z",
   "lastProductionRunAt": "2026-12-12T05:30:40.524Z",
-  "lastPublishRunAt": "2026-12-12T05:30:42.946Z",
-  "nextScheduledPublishAt": "2026-12-12T07:30:42.946Z",
-  "lastSuccessfulTelegramAt": "2026-12-12T05:30:42.946Z"
+  "lastPublishRunAt": "2026-12-12T11:22:19.997Z",
+  "nextScheduledPublishAt": "2026-12-12T13:22:19.997Z",
+  "lastSuccessfulTelegramAt": "2026-12-12T11:22:19.997Z"
 }

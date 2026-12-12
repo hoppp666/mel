@@ -945,11 +945,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-12T00:00:00.000Z",
     "contentFingerprint": "воскресн|пересказ|глав|чаем|умен|слуш|недельн|игровых|игрок|неиграющим|партнер|денис|боялс|груз|жен|сво|игр|светк|боялас|ритуал|надоест|месяц|вопрос|люс",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0015",
-    "updatedAt": "2026-12-06T22:46:04.289Z",
+    "updatedAt": "2026-12-12T11:22:19.997Z",
     "contentId": "ML-P-R-000015",
-    "publicationId": "PUB-R-000015"
+    "publicationId": "PUB-R-000015",
+    "telegramMessageId": 40
   },
   {
     "id": "REG-000135",
