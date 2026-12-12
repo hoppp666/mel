@@ -491,11 +491,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-R-000014-ML-R-0014",
     "revisionHistory": [],
     "createdAt": "2026-12-06T22:45:24.774Z",
-    "updatedAt": "2026-12-06T22:45:24.774Z"
+    "updatedAt": "2026-12-12T05:30:40.965Z",
+    "telegramMessageId": 39,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-12T05:30:40.965Z"
   },
   {
     "publicationId": "PUB-R-000013",
