@@ -894,11 +894,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-12T04:00:00.000Z",
     "contentFingerprint": "тетрад|карт|леонид|нарисованн|дедушк|рассказ|внук|умен|слуш|ведет|штат|гриш|боялс|насмешек|игр|перестанет|приход|телефонным|экран|вмест|разговор|подписывает|мест|землемерск",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0019",
-    "updatedAt": "2026-12-07T07:04:00.066Z",
+    "updatedAt": "2026-12-13T18:15:56.257Z",
     "contentId": "ML-P-R-000019",
-    "publicationId": "PUB-R-000019"
+    "publicationId": "PUB-R-000019",
+    "telegramMessageId": 44
   },
   {
     "id": "REG-000154",
