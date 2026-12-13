@@ -724,11 +724,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-12T02:00:00.000Z",
     "contentFingerprint": "тринадцатилетн|капсул|времен|открыт|ноч|релиз|пам|незначительн|детал|исполн|завет|запис|друг|вит|боялс|номер|работают|серег|это|спам|тринадцат|лет|пожелани|юнош",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0017",
-    "updatedAt": "2026-12-07T07:02:36.811Z",
+    "updatedAt": "2026-12-13T03:09:51.210Z",
     "contentId": "ML-P-R-000017",
-    "publicationId": "PUB-R-000017"
+    "publicationId": "PUB-R-000017",
+    "telegramMessageId": 42
   },
   {
     "id": "REG-000152",
