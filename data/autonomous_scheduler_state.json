@@ -607,6 +607,23 @@
   "totalPublishedToTelegram": 43,
   "runHistory": [
     {
+      "runId": "RUN-MXMZRSBF",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-14T08:09:26.042Z",
+      "finishedAt": "2026-12-14T08:09:26.043Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-14T08:14:14.368Z."
+    },
+    {
       "runId": "RUN-MXMVNN8J",
       "kind": "publish",
       "mode": "github_actions",
@@ -1269,29 +1286,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Партия RBATCH-0017 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
-    },
-    {
-      "runId": "RUN-MXEJIPB8",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-12-08T10:12:16.464Z",
-      "finishedAt": "2026-12-08T10:12:18.978Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 1,
-      "summary": "Опубликовано в Telegram: PUB-R-000009 (message_id=28). ВК: Дублировано на стену ВК (post_id=66). Ожидает подтверждения Дзена."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-14T06:14:11.403Z",
   "lastProductionRunAt": "2026-12-14T06:14:11.426Z",
-  "lastPublishRunAt": "2026-12-14T06:14:14.368Z",
+  "lastPublishRunAt": "2026-12-14T08:09:26.043Z",
   "nextScheduledPublishAt": "2026-12-14T08:14:14.368Z",
   "lastSuccessfulTelegramAt": "2026-12-14T06:14:14.368Z"
 }
