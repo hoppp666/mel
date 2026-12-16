@@ -894,11 +894,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-12T08:00:00.000Z",
     "contentFingerprint": "обмен|сохранен|брат|сестр|игров|ритуал|язык|уважен|еженедельн|переписк|слов|вар|боялас|показа|навязчив|степ|боялс|скучн|маршрут|разочаруют|оба|независим|друг|стал",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0023",
-    "updatedAt": "2026-12-08T10:21:53.081Z",
+    "updatedAt": "2026-12-16T13:25:05.917Z",
     "contentId": "ML-P-R-000023",
-    "publicationId": "PUB-R-000023"
+    "publicationId": "PUB-R-000023",
+    "telegramMessageId": 48
   },
   {
     "id": "REG-000166",
