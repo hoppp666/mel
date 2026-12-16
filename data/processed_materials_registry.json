@@ -911,11 +911,12 @@
     "collection": "romantic",
     "discoveredAt": "2026-11-12T07:00:00.000Z",
     "contentFingerprint": "полк|двух|коробок|пустым|мест|будущ|част|пам|незначительн|детал|семейн|хроник|арт|ждал|сын|однажд|поставит|туд|коробк|гош|отец|объяснит|скольк|ждат",
-    "status": "ready",
+    "status": "published_to_telegram",
     "storyId": "ML-R-0022",
-    "updatedAt": "2026-12-07T21:35:04.636Z",
+    "updatedAt": "2026-12-16T02:00:06.711Z",
     "contentId": "ML-P-R-000022",
-    "publicationId": "PUB-R-000022"
+    "publicationId": "PUB-R-000022",
+    "telegramMessageId": 47
   },
   {
     "id": "REG-000161",
