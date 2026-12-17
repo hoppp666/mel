@@ -731,6 +731,23 @@
   "totalPublishedToTelegram": 46,
   "runHistory": [
     {
+      "runId": "RUN-MXRQ6MUU",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-17T15:39:53.524Z",
+      "finishedAt": "2026-12-17T15:39:53.526Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MXROUQ2P",
       "kind": "publish",
       "mode": "github_actions",
@@ -1392,29 +1409,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
-    },
-    {
-      "runId": "RUN-MXJZ7X1G",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-12T05:27:44.318Z",
-      "finishedAt": "2026-12-12T05:30:40.506Z",
-      "ok": true,
-      "discovered": 4,
-      "uniqueAdded": 4,
-      "duplicates": 0,
-      "analyzed": 6,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0023 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 6, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-17T15:02:38.165Z",
   "lastProductionRunAt": "2026-12-17T15:02:38.193Z",
-  "lastPublishRunAt": "2026-12-17T15:02:38.209Z",
+  "lastPublishRunAt": "2026-12-17T15:39:53.526Z",
   "nextScheduledPublishAt": "2026-12-16T15:25:05.917Z",
   "lastSuccessfulTelegramAt": "2026-12-16T13:25:05.917Z"
 }
