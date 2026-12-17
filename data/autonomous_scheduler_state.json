@@ -731,6 +731,23 @@
   "totalPublishedToTelegram": 46,
   "runHistory": [
     {
+      "runId": "RUN-MXS09ZWG",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-17T20:22:26.558Z",
+      "finishedAt": "2026-12-17T20:22:26.560Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MXRQ6MUU",
       "kind": "publish",
       "mode": "github_actions",
@@ -1392,29 +1409,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000014 (message_id=39). ВК: Дублировано на стену ВК (post_id=77). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MXJZ7X1O",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-12T05:30:40.517Z",
-      "finishedAt": "2026-12-12T05:30:40.524Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-17T15:02:38.165Z",
   "lastProductionRunAt": "2026-12-17T15:02:38.193Z",
-  "lastPublishRunAt": "2026-12-17T15:39:53.526Z",
+  "lastPublishRunAt": "2026-12-17T20:22:26.560Z",
   "nextScheduledPublishAt": "2026-12-16T15:25:05.917Z",
   "lastSuccessfulTelegramAt": "2026-12-16T13:25:05.917Z"
 }
