@@ -679,13 +679,30 @@
     }
   ],
   "nextScheduledResearchAt": "2026-12-17T03:00:03.263Z",
-  "publishedTodayDate": "2026-12-16",
-  "publishedTodayCount": 2,
+  "publishedTodayDate": "2026-12-17",
+  "publishedTodayCount": 0,
   "totalDiscoveredMaterials": 181,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 46,
   "totalPublishedToTelegram": 46,
   "runHistory": [
+    {
+      "runId": "RUN-MXQX3NVE",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-17T02:05:46.007Z",
+      "finishedAt": "2026-12-17T02:05:46.010Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
     {
       "runId": "RUN-MXQQGU35",
       "kind": "publish",
@@ -1349,29 +1366,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
-    },
-    {
-      "runId": "RUN-MXHY3KUP",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-10T19:22:01.431Z",
-      "finishedAt": "2026-12-10T19:23:46.120Z",
-      "ok": true,
-      "discovered": 4,
-      "uniqueAdded": 4,
-      "duplicates": 0,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0021 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-16T23:00:03.252Z",
   "lastProductionRunAt": "2026-12-16T23:00:03.269Z",
-  "lastPublishRunAt": "2026-12-16T23:00:03.281Z",
+  "lastPublishRunAt": "2026-12-17T02:05:46.010Z",
   "nextScheduledPublishAt": "2026-12-16T15:25:05.917Z",
   "lastSuccessfulTelegramAt": "2026-12-16T13:25:05.917Z"
 }
