@@ -791,6 +791,23 @@
   "totalPublishedToTelegram": 46,
   "runHistory": [
     {
+      "runId": "RUN-MXT7PRCK",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-18T16:38:25.456Z",
+      "finishedAt": "2026-12-18T16:38:25.460Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MXT3TN7P",
       "kind": "publish",
       "mode": "github_actions",
@@ -1452,29 +1469,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-14T08:14:14.368Z."
-    },
-    {
-      "runId": "RUN-MXMVNN8J",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-12-14T06:14:11.441Z",
-      "finishedAt": "2026-12-14T06:14:14.368Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 1,
-      "summary": "Опубликовано в Telegram: PUB-R-000020 (message_id=45). ВК: Дублировано на стену ВК (post_id=83). Ожидает подтверждения Дзена."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-18T14:49:28.230Z",
   "lastProductionRunAt": "2026-12-18T14:49:28.249Z",
-  "lastPublishRunAt": "2026-12-18T14:49:28.261Z",
+  "lastPublishRunAt": "2026-12-18T16:38:25.460Z",
   "nextScheduledPublishAt": "2026-12-16T15:25:05.917Z",
   "lastSuccessfulTelegramAt": "2026-12-16T13:25:05.917Z"
 }
