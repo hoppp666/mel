@@ -771,6 +771,23 @@
   "totalPublishedToTelegram": 46,
   "runHistory": [
     {
+      "runId": "RUN-MXSV2LLO",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-18T10:44:29.529Z",
+      "finishedAt": "2026-12-18T10:44:29.532Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MXSI2TOX",
       "kind": "publish",
       "mode": "github_actions",
@@ -1432,29 +1449,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000019 (message_id=44). ВК: Дублировано на стену ВК (post_id=82). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MXLTLNZH",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-12-13T12:28:53.449Z",
-      "finishedAt": "2026-12-13T12:28:56.619Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 1,
-      "summary": "Опубликовано в Telegram: PUB-R-000018 (message_id=43). ВК: Дублировано на стену ВК (post_id=81). Ожидает подтверждения Дзена."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-18T04:40:44.977Z",
   "lastProductionRunAt": "2026-12-18T04:40:44.995Z",
-  "lastPublishRunAt": "2026-12-18T04:40:45.009Z",
+  "lastPublishRunAt": "2026-12-18T10:44:29.532Z",
   "nextScheduledPublishAt": "2026-12-16T15:25:05.917Z",
   "lastSuccessfulTelegramAt": "2026-12-16T13:25:05.917Z"
 }
