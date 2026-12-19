@@ -803,13 +803,30 @@
     }
   ],
   "nextScheduledResearchAt": "2026-12-19T00:26:21.009Z",
-  "publishedTodayDate": "2026-12-18",
+  "publishedTodayDate": "2026-12-19",
   "publishedTodayCount": 0,
   "totalDiscoveredMaterials": 209,
   "totalUniqueStoriesSaved": 0,
   "totalPublicationsCreated": 46,
   "totalPublishedToTelegram": 46,
   "runHistory": [
+    {
+      "runId": "RUN-MXTO0Z5O",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-19T00:15:02.649Z",
+      "finishedAt": "2026-12-19T00:15:02.652Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
     {
       "runId": "RUN-MXTGYRKS",
       "kind": "publish",
@@ -1472,29 +1489,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000022 (message_id=47). ВК: Дублировано на стену ВК (post_id=85). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MXO9KIYW",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-12-15T05:31:29.670Z",
-      "finishedAt": "2026-12-15T05:31:29.672Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-15T06:45:30.486Z."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-18T20:26:20.994Z",
   "lastProductionRunAt": "2026-12-18T20:26:21.016Z",
-  "lastPublishRunAt": "2026-12-18T20:57:22.204Z",
+  "lastPublishRunAt": "2026-12-19T00:15:02.652Z",
   "nextScheduledPublishAt": "2026-12-16T15:25:05.917Z",
   "lastSuccessfulTelegramAt": "2026-12-16T13:25:05.917Z"
 }
