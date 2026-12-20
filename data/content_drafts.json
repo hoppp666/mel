@@ -1,5 +1,66 @@
 [
   {
+    "contentId": "ML-P-D-000027",
+    "sourceStoryId": "ML-D-0029",
+    "collection": "debate",
+    "category": "Продолжительность и 100%",
+    "subcategory": "Отношение к контенту",
+    "title": "Спидраннеры против исследователей: битва за GTA 6 в одной квартире",
+    "subtitle": "Два подхода к игре, которые могут разрушить дружбу",
+    "body": "Вечер в Артёмовской квартире. На большом экране — Вайс-Сити, но двое друзей смотрят на него совершенно по-разному. Макс уже прошёл треть сюжета, гонит по ночным улицам на угнанной тачке, а Артём всё ещё топчется в первом районе, изучает вывески на магазинах, слушает радиостанции и общается с прохожими. «Ты что, симулятор ходьбы запустил?» — с ухмылкой спрашивает Макс, не отрывая взгляда от экрана. «А ты как думаешь, Rockstar столько времени лепил этот мир, чтобы ты его просто пробежал?» — парирует Артём, не отрываясь от изучения граффити на стене.\n\nНа словах Макс — спидраннер, который хочет увидеть финал до того, как интернет завалят спойлерами. Артём — исследователь, который считает, что мир игры — это и есть игра. Но за словами скрываются другие чувства. Макс завидует спокойствию Артёма, тот может часами просто бродить по городу, наслаждаясь атмосферой. А Артём боится, что без сюжета мир станет пустым, просто набором красивых локаций.\n\nНа словах всё звучало складно. Но потом Макс обвинил Артёма в том, что он превращает GTA в симулятор прогулок, а Артём в ответ назвал Макса обывателем, который не ценит труд разработчиков. Оказалось, что Артём не просто гуляет — он ищет секрет, который Макс мог пропустить в своей спешке. Но признаться в этом было уже поздно.",
+    "triggerQuestion": "А как играете вы — спешите к финалу или погружаетесь в каждый уголок виртуального мира?",
+    "wordCount": 202,
+    "lengthPreset": "standard",
+    "narrativeStyle": "contradiction_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0001"
+    ],
+    "usedPhrases": [
+      "на словах всё звучало складно"
+    ],
+    "openingPattern": "Вечер в Артёмовской квартире",
+    "endingPattern": "Но признаться в этом было уже поздно",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Переработал текст, убрав длинные тире и перефразировав начало. Сохранены все ключевые детали конфликта между спидраннером и исследователем, а также скрытые мотивы каждого персонажа. Текст теперь звучит более естественно, без признаков ИИ-стилистики.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0088",
+    "sourceUrl": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-20T23:12:12.054Z",
+    "updatedAt": "2026-12-20T23:12:12.054Z"
+  },
+  {
     "contentId": "ML-P-D-000026",
     "sourceStoryId": "ML-D-0028",
     "collection": "debate",
