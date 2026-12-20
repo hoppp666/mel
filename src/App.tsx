@@ -16,6 +16,7 @@ import {
   Settings,
   ShieldCheck,
   Sparkles,
+  Swords,
   X,
 } from 'lucide-react';
 import {
@@ -27,8 +28,10 @@ import {
 import {
   commitStagedBatch,
   createCustomCategory,
+  createCustomCollection,
   createDatabaseBackup,
   createStory,
+  deleteCustomCollection,
   discardStagedBatch,
   fetchDatabase,
   generateBatch,
@@ -66,11 +69,11 @@ interface NavItem {
   group: string;
 }
 
-const NAV_ITEMS: NavItem[] = [
+const BASE_NAV_ITEMS: NavItem[] = [
   { id: 'overview', label: 'Обзор базы', icon: Database, group: 'База сюжетов' },
   { id: 'debate', label: 'Споры о ГТА 6', icon: MessageSquare, group: 'База сюжетов' },
   { id: 'romantic', label: 'Тёплые истории фанатов', icon: Heart, group: 'База сюжетов' },
-  { id: 'categories', label: 'Категории и подтемы', icon: Layers, group: 'База сюжетов' },
+  { id: 'categories', label: 'Категории и коллекции', icon: Layers, group: 'База сюжетов' },
   { id: 'sources', label: 'Источники идей', icon: BookOpen, group: 'База сюжетов' },
   { id: 'uniqueness', label: 'Проверка уникальности', icon: ShieldCheck, group: 'Контроль' },
   { id: 'quality', label: 'Контроль качества', icon: Award, group: 'Контроль' },
@@ -81,6 +84,10 @@ const NAV_ITEMS: NavItem[] = [
   { id: 'export', label: 'Экспорт и миграция', icon: Download, group: 'Система' },
   { id: 'settings', label: 'Настройки', icon: Settings, group: 'Система' },
 ];
+
+const COLLECTION_SECTIONS = ['debate', 'romantic'];
+
+const NAV_ITEMS_FALLBACK: NavItem = BASE_NAV_ITEMS[0];
 
 export default function App() {
   const [section, setSection] = useState<NavSection>('overview');
@@ -119,7 +126,34 @@ export default function App() {
     loadSnapshot();
   }, []);
 
-  const currentNav = NAV_ITEMS.find((n) => n.id === section) || NAV_ITEMS[0];
+  const customCollections = snapshot?.database.customCollections || [];
+  const collectionSections = [
+    ...COLLECTION_SECTIONS,
+    ...customCollections.map((c) => c.key),
+  ];
+
+  // Динамическое меню: встроенные пункты + пользовательские коллекции в группе «База сюжетов»
+  // сразу после «Тёплых историй фанатов».
+  const navItems: NavItem[] = (() => {
+    const items: NavItem[] = [];
+    for (const item of BASE_NAV_ITEMS) {
+      items.push(item);
+      if (item.id === 'romantic') {
+        for (const col of customCollections) {
+          items.push({
+            id: col.key,
+            label: col.name,
+            icon: Swords,
+            group: 'База сюжетов',
+          });
+        }
+      }
+    }
+    return items;
+  })();
+
+  const currentNav =
+    navItems.find((n) => n.id === section) || NAV_ITEMS_FALLBACK;
 
   const renderSidebarContent = () => {
     const groups = ['База сюжетов', 'Контроль', 'Инструменты', 'Система'];
@@ -141,7 +175,7 @@ export default function App() {
                 <div className="px-3 text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
                   {grp}
                 </div>
-                {NAV_ITEMS.filter((item) => item.group === grp).map((item) => {
+                {navItems.filter((item) => item.group === grp).map((item) => {
                   const Icon = item.icon;
                   const active = section === item.id;
                   return (
@@ -180,6 +214,9 @@ export default function App() {
               <span>Споры / Истории:</span>
               <span>
                 {snapshot.stats.debateCount} / {snapshot.stats.romanticCount}
+                {snapshot.stats.customCount > 0 && (
+                  <span className="text-zinc-400"> +{snapshot.stats.customCount}</span>
+                )}
               </span>
             </div>
           </div>
@@ -240,7 +277,7 @@ export default function App() {
                   open: true,
                   mode: 'create',
                   story: null,
-                  defaultCollection: section === 'romantic' ? 'romantic' : 'debate',
+                  defaultCollection: collectionSections.includes(section) ? section : 'debate',
                 })
               }
               className="hidden sm:inline-flex items-center gap-1.5 rounded-md border border-stone-300 bg-white px-3 py-1.5 text-xs font-medium text-zinc-800 hover:bg-stone-50 whitespace-nowrap shrink-0 cursor-pointer"
@@ -295,11 +332,12 @@ export default function App() {
                 />
               )}
 
-              {(section === 'debate' || section === 'romantic') && (
+              {collectionSections.includes(section) && (
                 <StoryListView
                   collection={section}
                   stories={snapshot.database.stories}
                   customCategories={snapshot.database.customCategories}
+                  customCollections={snapshot.database.customCollections}
                   onOpenStory={(story) =>
                     setStoryModal({
                       open: true,
@@ -331,8 +369,17 @@ export default function App() {
                 <CategoriesSection
                   stories={snapshot.database.stories}
                   customCategories={snapshot.database.customCategories}
+                  customCollections={snapshot.database.customCollections}
                   onCreateCategory={async (payload) => {
                     const res = await createCustomCategory(payload);
+                    setSnapshot(res.snapshot);
+                  }}
+                  onCreateCollection={async (payload) => {
+                    const res = await createCustomCollection(payload);
+                    setSnapshot(res.snapshot);
+                  }}
+                  onDeleteCollection={async (key) => {
+                    const res = await deleteCustomCollection(key);
                     setSnapshot(res.snapshot);
                   }}
                 />
@@ -381,11 +428,17 @@ export default function App() {
               )}
 
               {section === 'research' && (
-                <ForeignResearchSection onDatabaseChanged={loadSnapshot} />
+                <ForeignResearchSection
+                  onDatabaseChanged={loadSnapshot}
+                  customCollections={snapshot.database.customCollections}
+                />
               )}
 
               {section === 'generator' && (
-                <StoryGeneratorSection onDatabaseChanged={loadSnapshot} />
+                <StoryGeneratorSection
+                  onDatabaseChanged={loadSnapshot}
+                  customCollections={snapshot.database.customCollections}
+                />
               )}
 
               {section === 'studio' && (
@@ -393,12 +446,16 @@ export default function App() {
               )}
 
               {section === 'scheduler' && (
-                <AutonomousSchedulerSection onDatabaseChanged={loadSnapshot} />
+                <AutonomousSchedulerSection
+                  onDatabaseChanged={loadSnapshot}
+                  customCollections={snapshot.database.customCollections}
+                />
               )}
 
               {section === 'export' && (
                 <ExportSection
                   backups={snapshot.backups}
+                  customCollections={snapshot.database.customCollections}
                   onCreateBackup={async () => {
                     const res = await createDatabaseBackup();
                     setSnapshot(res.snapshot);
@@ -439,6 +496,7 @@ export default function App() {
           story={storyModal.story}
           defaultCollection={storyModal.defaultCollection}
           customCategories={snapshot.database.customCategories}
+          customCollections={snapshot.database.customCollections}
           onClose={() =>
             setStoryModal((prev) => ({
               ...prev,
@@ -466,6 +524,7 @@ export default function App() {
           pendingBatch={snapshot.pendingBatch}
           defaultBatchSize={snapshot.database.settings.defaultBatchSize}
           customCategories={snapshot.database.customCategories}
+          customCollections={snapshot.database.customCollections}
           onClose={() => setBatchModalOpen(false)}
           onGenerateBatch={async (payload) => {
             const res = await generateBatch(payload);

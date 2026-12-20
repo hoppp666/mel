@@ -4,6 +4,7 @@ import {
   AppSettings,
   BackupEntry,
   CollectionType,
+  CustomCollection,
   DatabaseFile,
   DatabaseSnapshotResponse,
   DatabaseStats,
@@ -45,12 +46,57 @@ export function atomicWriteJson(filePath: string, payload: unknown): void {
   fs.renameSync(tmpPath, filePath);
 }
 
+const SLUG_RE = /^[a-z0-9][a-z0-9-]{1,31}$/;
+
+/**
+ * Приводит ключ коллекции к безопасному виду: встроенные ключи ('debate'/'romantic')
+ * или slug-ключ пользовательской коллекции. Некорректные значения -> 'debate'.
+ */
+export function normalizeCollectionKey(raw: unknown): CollectionType {
+  const value = String(raw || '').trim();
+  if (!value) return 'debate';
+  if (value === 'debate' || value === 'romantic') return value;
+  if (SLUG_RE.test(value)) return value;
+  return 'debate';
+}
+
+export function isValidCollectionKey(raw: string): boolean {
+  const value = String(raw || '').trim();
+  return value === 'debate' || value === 'romantic' || SLUG_RE.test(value);
+}
+
+const TRANSLIT_MAP: Record<string, string> = {
+  а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'e', ж: 'zh', з: 'z',
+  и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r',
+  с: 's', т: 't', у: 'u', ф: 'f', х: 'h', ц: 'c', ч: 'ch', ш: 'sh', щ: 'sch',
+  ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya',
+};
+
+/** Название коллекции -> безопасный slug-ключ ("Драки в ГТА" -> "draki-v-gta"). */
+export function slugifyCollectionName(name: string): string {
+  const lower = String(name || '').trim().toLowerCase();
+  let out = '';
+  for (const ch of lower) {
+    if (TRANSLIT_MAP[ch] !== undefined) {
+      out += TRANSLIT_MAP[ch];
+    } else if (/[a-z0-9]/.test(ch)) {
+      out += ch;
+    } else {
+      out += '-';
+    }
+  }
+  out = out.replace(/-+/g, '-').replace(/^-+|-+$/g, '');
+  if (!out) out = 'collection';
+  if (!/^[a-z0-9]/.test(out)) out = `c-${out}`;
+  return out.slice(0, 32).replace(/-+$/g, '') || 'collection';
+}
+
 export function normalizeAndScoreStory(
   raw: Partial<StoryPlot>,
   existingStories: StoryPlot[],
   threshold = 38
 ): StoryPlot {
-  const collection: CollectionType = raw.collection === 'romantic' ? 'romantic' : 'debate';
+  const collection: CollectionType = normalizeCollectionKey(raw.collection);
   const quality =
     raw.quality && typeof raw.quality.overall === 'number'
       ? raw.quality
@@ -148,6 +194,7 @@ function createInitialDatabase(): DatabaseFile {
       },
     ],
     customCategories: [],
+    customCollections: [],
     settings: { ...DEFAULT_SETTINGS },
   };
 }
@@ -167,6 +214,7 @@ export function loadDatabase(): DatabaseFile {
     stories: Array.isArray(parsed.stories) ? parsed.stories : [],
     batches: Array.isArray(parsed.batches) ? parsed.batches : [],
     customCategories: Array.isArray(parsed.customCategories) ? parsed.customCategories : [],
+    customCollections: Array.isArray(parsed.customCollections) ? parsed.customCollections : [],
     settings: { ...DEFAULT_SETTINGS, ...(parsed.settings || {}) },
   };
 }
@@ -268,7 +316,14 @@ export function savePendingBatch(batch: PendingBatch | null): void {
 }
 
 export function nextStoryId(stories: StoryPlot[], collection: CollectionType): string {
-  const prefix = collection === 'debate' ? 'ML-D-' : 'ML-R-';
+  // Встроенные коллекции сохраняют исторические префиксы; пользовательские
+  // коллекции делят общий префикс ML-C- (уникальность обеспечивается счётчиком).
+  const prefix =
+    collection === 'debate'
+      ? 'ML-D-'
+      : collection === 'romantic'
+        ? 'ML-R-'
+        : 'ML-C-';
   let maxNum = 0;
   for (const s of stories) {
     if (s.id.startsWith(prefix)) {
@@ -280,7 +335,7 @@ export function nextStoryId(stories: StoryPlot[], collection: CollectionType): s
 }
 
 export function nextBatchNumber(db: DatabaseFile, collection: CollectionType): number {
-  const baseStart = collection === 'debate' ? 1 : 31;
+  const baseStart = collection === 'debate' ? 1 : collection === 'romantic' ? 31 : 61;
   const relevant = db.batches
     .filter((b) => b.collection === collection)
     .map((b) => b.batchNumber);
@@ -293,6 +348,9 @@ export function computeStats(db: DatabaseFile): DatabaseStats {
   const total = stories.length;
   const debateCount = stories.filter((s) => s.collection === 'debate').length;
   const romanticCount = stories.filter((s) => s.collection === 'romantic').length;
+  const customCount = stories.filter(
+    (s) => s.collection !== 'debate' && s.collection !== 'romantic'
+  ).length;
   const approvedCount = stories.filter((s) => s.verificationStatus === 'approved').length;
   const pendingCount = stories.filter((s) => s.verificationStatus === 'pending').length;
   const needsRevisionCount = stories.filter((s) => s.verificationStatus === 'needs_revision').length;
@@ -317,6 +375,7 @@ export function computeStats(db: DatabaseFile): DatabaseStats {
     total,
     debateCount,
     romanticCount,
+    customCount,
     approvedCount,
     pendingCount,
     needsRevisionCount,

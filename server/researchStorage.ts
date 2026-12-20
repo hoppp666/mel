@@ -79,7 +79,12 @@ export function saveResearchResults(results: ResearchResult[]): void {
 }
 
 export function nextResearchId(results: ResearchResult[], collection: CollectionType): string {
-  const prefix = collection === 'debate' ? 'RES-D-' : 'RES-R-';
+  const prefix =
+    collection === 'debate'
+      ? 'RES-D-'
+      : collection === 'romantic'
+        ? 'RES-R-'
+        : 'RES-C-';
   let maxNum = 0;
   for (const r of results) {
     if (r.researchId.startsWith(prefix)) {

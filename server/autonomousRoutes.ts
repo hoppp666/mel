@@ -4,6 +4,7 @@ import {
   loadAutonomousState,
   saveAutonomousState,
 } from './autonomousStorage.js';
+import { loadDatabase } from './storage.js';
 import {
   buildAutonomousMonitoringSnapshot,
   isAutonomousCycleRunning,
@@ -12,6 +13,19 @@ import {
   runAutonomousResearchCycle,
   runFullAutonomousCycle,
 } from './autonomousScheduler.js';
+
+/**
+ * Разрешает ключ коллекции из запроса: встроенные ('debate'/'romantic')
+ * или существующая пользовательская коллекция. Иначе — undefined.
+ */
+function resolveCollectionOverride(
+  value: unknown
+): CollectionType | undefined {
+  if (value === undefined || value === null || value === '') return undefined;
+  const key = String(value).trim();
+  if (key === 'debate' || key === 'romantic') return key;
+  return loadDatabase().customCollections.some((c) => c.key === key) ? key : undefined;
+}
 
 export function createAutonomousRouter(): Router {
   const router = Router();
@@ -57,7 +71,9 @@ export function createAutonomousRouter(): Router {
       collectionsRotation:
         b.collectionsRotation === 'debate' ||
         b.collectionsRotation === 'romantic' ||
-        b.collectionsRotation === 'alternate'
+        b.collectionsRotation === 'alternate' ||
+        (typeof b.collectionsRotation === 'string' &&
+          loadDatabase().customCollections.some((c) => c.key === b.collectionsRotation))
           ? b.collectionsRotation
           : state.config.collectionsRotation,
       stopRequested:
@@ -101,7 +117,7 @@ export function createAutonomousRouter(): Router {
     const col = req.body?.collectionOverride as CollectionType | undefined;
     const log = await runAutonomousResearchCycle({
       mode: 'manual',
-      collectionOverride: col === 'debate' || col === 'romantic' ? col : undefined,
+      collectionOverride: resolveCollectionOverride(col),
       ignoreStopFlag: Boolean(req.body?.ignoreStopFlag ?? true),
     });
     res.json({ log, snapshot: await buildAutonomousMonitoringSnapshot() });
@@ -140,7 +156,7 @@ export function createAutonomousRouter(): Router {
       const result = await runFullAutonomousCycle({
         mode: 'manual',
         dryRunPublish: dryRun,
-        collectionOverride: col === 'debate' || col === 'romantic' ? col : undefined,
+        collectionOverride: resolveCollectionOverride(col),
         ignoreStopFlag: Boolean(req.body?.ignoreStopFlag ?? true),
       });
       res.json({ result, snapshot: await buildAutonomousMonitoringSnapshot() });

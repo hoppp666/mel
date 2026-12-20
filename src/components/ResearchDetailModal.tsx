@@ -10,11 +10,13 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
-import { ResearchResult, SimilarityMatch } from '../shared/types.js';
+import { CustomCollection, ResearchResult, SimilarityMatch } from '../shared/types.js';
+import { getCollectionShortLabel } from '../shared/categories.js';
 import { ApiError } from '../services/api.js';
 
 interface ResearchDetailModalProps {
   result: ResearchResult;
+  customCollections: CustomCollection[];
   onClose: () => void;
   onPatchResult: (id: string, updates: Partial<ResearchResult>) => Promise<void>;
   onReanalyze: (id: string) => Promise<void>;
@@ -26,6 +28,7 @@ interface ResearchDetailModalProps {
 
 export const ResearchDetailModal: React.FC<ResearchDetailModalProps> = ({
   result,
+  customCollections,
   onClose,
   onPatchResult,
   onReanalyze,
@@ -104,7 +107,7 @@ export const ResearchDetailModal: React.FC<ResearchDetailModalProps> = ({
               <span>·</span>
               <span>{result.sourceName}</span>
               <span>·</span>
-              <span>{result.collection === 'debate' ? 'Споры' : 'Истории фанатов'}</span>
+              <span>{getCollectionShortLabel(result.collection, customCollections)}</span>
               <span>·</span>
               <span className="font-mono">{result.analysisStatus}</span>
               <span>·</span>

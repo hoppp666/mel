@@ -258,12 +258,13 @@ export function calculateQualityScore(
     base.ambiguity = clamp(partial?.ambiguity, 91);
     base.bothSidesStrength = clamp(partial?.bothSidesStrength, 90);
     base.contradictionPower = clamp(partial?.contradictionPower, 89);
-  } else {
+  } else if (collection === 'romantic') {
     base.warmth = clamp(partial?.warmth, 92);
     base.relatability = clamp(partial?.relatability, 91);
     base.smallDetailPower = clamp(partial?.smallDetailPower, 90);
     base.naturalness = clamp(partial?.naturalness, 90);
   }
+  // Пользовательские коллекции: только базовые 7 критериев.
 
   const vals = Object.values(base).filter((n): n is number => typeof n === 'number');
   const overall = Math.round(vals.reduce((a, b) => a + b, 0) / vals.length);
@@ -363,7 +364,7 @@ export function storiesToCsv(stories: StoryPlot[]): string {
 export const SUPABASE_SQL_SCHEMA = `-- Схема для миграции базы сюжетов GTA6_DEBATES в Supabase (PostgreSQL)
 create table if not exists public.melo_story_plots (
   id text primary key,
-  collection text not null check (collection in ('debate', 'romantic')),
+  collection text not null,
   category text not null,
   subcategory text not null,
   title text not null,
@@ -442,13 +443,14 @@ export function calculateResearchQuality(
     breakdown.ambiguity = clamp(partial?.ambiguity, 88);
     breakdown.bothSidesArgument = clamp(partial?.bothSidesArgument, 87);
     breakdown.debatePotential = clamp(partial?.debatePotential, 89);
-  } else {
+  } else if (collection === 'romantic') {
     breakdown.warmth = clamp(partial?.warmth, 89);
     breakdown.naturalness = clamp(partial?.naturalness, 88);
     breakdown.detailStrength = clamp(partial?.detailStrength, 87);
     breakdown.relatability = clamp(partial?.relatability, 88);
     breakdown.antiSaccharine = clamp(partial?.antiSaccharine, 86);
   }
+  // Пользовательские коллекции: только базовые 8 критериев.
 
   const values = Object.values(breakdown).filter((v): v is number => typeof v === 'number');
   const overall = Math.round(values.reduce((a, b) => a + b, 0) / values.length);

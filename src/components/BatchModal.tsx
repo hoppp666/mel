@@ -3,16 +3,18 @@ import { Check, Loader2, RotateCcw, Sparkles, Trash2, X } from 'lucide-react';
 import {
   CollectionType,
   CustomCategory,
+  CustomCollection,
   PendingBatch,
   StagedStoryCandidate,
 } from '../shared/types.js';
-import { getCategoriesForCollection } from '../shared/categories.js';
+import { getCategoriesForCollection, getCollectionLabel } from '../shared/categories.js';
 import { fetchIntegrationStatus } from '../services/api.js';
 
 interface BatchModalProps {
   pendingBatch: PendingBatch | null;
   defaultBatchSize: 10 | 25 | 35 | 50;
   customCategories: CustomCategory[];
+  customCollections: CustomCollection[];
   onClose: () => void;
   onGenerateBatch: (payload: {
     collection: CollectionType;
@@ -32,6 +34,7 @@ export const BatchModal: React.FC<BatchModalProps> = ({
   pendingBatch,
   defaultBatchSize,
   customCategories,
+  customCollections,
   onClose,
   onGenerateBatch,
   onUpdateCandidate,
@@ -56,7 +59,7 @@ export const BatchModal: React.FC<BatchModalProps> = ({
 
   const categories = Array.from(
     new Set([
-      ...getCategoriesForCollection(collection),
+      ...getCategoriesForCollection(collection, customCollections),
       ...customCategories.filter((c) => c.collection === collection).map((c) => c.name),
     ])
   );
@@ -129,9 +132,7 @@ export const BatchModal: React.FC<BatchModalProps> = ({
             </div>
             <h3 className="mt-0.5 text-lg font-semibold text-zinc-900">
               {pendingBatch
-                ? `${
-                    pendingBatch.collection === 'debate' ? 'Споры о ГТА 6' : 'Тёплые истории фанатов'
-                  } · ${pendingBatch.candidates.length} кандидатов`
+                ? `${getCollectionLabel(pendingBatch.collection, customCollections)} · ${pendingBatch.candidates.length} кандидатов`
                 : 'Создать следующую партию сюжетов'}
             </h3>
           </div>
@@ -179,6 +180,11 @@ export const BatchModal: React.FC<BatchModalProps> = ({
                   >
                     <option value="debate">Раздел 1 · Споры о ГТА 6</option>
                     <option value="romantic">Раздел 2 · Тёплые истории фанатов</option>
+                    {customCollections.map((c) => (
+                      <option key={c.key} value={c.key}>
+                        {c.name}
+                      </option>
+                    ))}
                   </select>
                 </label>
 

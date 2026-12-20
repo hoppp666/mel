@@ -257,7 +257,15 @@ function chooseNextCollection(
 ): CollectionType {
   if (config.collectionsRotation === 'debate') return 'debate';
   if (config.collectionsRotation === 'romantic') return 'romantic';
-  return lastCollection === 'debate' ? 'romantic' : 'debate';
+  const customKeys = loadDatabase().customCollections.map((c) => c.key);
+  if (config.collectionsRotation !== 'alternate') {
+    // Фиксированная пользовательская коллекция (если она ещё существует).
+    if (customKeys.includes(config.collectionsRotation)) return config.collectionsRotation;
+  }
+  // Альтернация: по кругу все активные коллекции (встроенные + пользовательские).
+  const cycle: string[] = ['debate', 'romantic', ...customKeys];
+  const idx = lastCollection ? cycle.indexOf(lastCollection) : -1;
+  return cycle[(idx + 1) % cycle.length] || 'debate';
 }
 
 function nextBatchId(batches: ResearchBatchRecord[]): string {
@@ -269,6 +277,23 @@ function nextBatchId(batches: ResearchBatchRecord[]): string {
     }
   }
   return `RBATCH-${String(maxNum + 1).padStart(4, '0')}`;
+}
+
+/**
+ * Хештег пользовательской коллекции из её названия: "Драки" -> #драки.
+ * Строится из имени коллекции; если не найдено — из ключа.
+ */
+export function buildCollectionHashtag(
+  collectionKey: string,
+  customCollections: Array<{ key: string; name: string }>
+): string {
+  const name =
+    customCollections.find((c) => c.key === collectionKey)?.name || collectionKey || 'коллекция';
+  const cleaned = name
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, '_')
+    .replace(/^_+|_+$/g, '');
+  return `#${cleaned || 'коллекция'}`;
 }
 
 export interface ResearchCycleDeps {
@@ -534,6 +559,7 @@ export async function runAutonomousResearchCycle(options?: {
   jobRecords.unshift(autoJob);
   saveResearchJobs(jobRecords.slice(0, 60));
 
+  const allSourcesForTypes = loadResearchSources();
   for (const lead of leads) {
     if (batch.newUniqueCount >= batch.targetCount) break;
     const normUrl = normalizeSourceUrl(lead.url);
@@ -594,7 +620,8 @@ export async function runAutonomousResearchCycle(options?: {
       sourceAuthor: lead.author || 'unknown',
       sourceDate: lead.publishedAt || 'unknown',
       researchDate: now,
-      sourceType: 'media',
+      sourceType:
+        allSourcesForTypes.find((s) => s.id === lead.sourceId)?.sourceType || 'media',
       collection: batch.collection,
       originalLanguage: 'en',
       sourceExcerpt: lead.excerpt,
@@ -874,17 +901,46 @@ export async function runAutonomousProductionCycle(options?: {
 
   const debateQueue = eligible.filter((s) => s.collection === 'debate');
   const romanticQueue = eligible.filter((s) => s.collection === 'romantic');
+  const customQueues = db.customCollections
+    .map((c) => ({ key: c.key, items: eligible.filter((s) => s.collection === c.key) }))
+    .filter((q) => q.items.length > 0);
   const picked: typeof eligible = [];
   const limit = Math.max(1, Math.min(5, state.config.productionBatchSize || 2));
 
-  while (picked.length < limit && (debateQueue.length > 0 || romanticQueue.length > 0)) {
-    const preferRomantic =
-      state.config.collectionsRotation === 'romantic' ||
-      (state.config.collectionsRotation === 'alternate' && picked.length % 2 === 1);
-    const next = preferRomantic
-      ? romanticQueue.shift() || debateQueue.shift()
-      : debateQueue.shift() || romanticQueue.shift();
+  // Очередь производства работает и с пользовательскими коллекциями:
+  // при 'alternate' сюжеты берутся по кругу из всех активных коллекций,
+  // при фиксированной ротации — только из выбранной коллекции.
+  type Queue = { key: string; items: typeof eligible };
+  const queues: Queue[] = [];
+  if (
+    state.config.collectionsRotation === 'debate' ||
+    state.config.collectionsRotation === 'romantic'
+  ) {
+    const fixed = state.config.collectionsRotation;
+    const q = eligible.filter((s) => s.collection === fixed);
+    if (q.length > 0) queues.push({ key: fixed, items: q });
+  } else if (
+    state.config.collectionsRotation !== 'alternate' &&
+    customQueues.some((q) => q.key === state.config.collectionsRotation)
+  ) {
+    const q = customQueues.find((x) => x.key === state.config.collectionsRotation)!;
+    queues.push({ key: q.key, items: q.items });
+  } else {
+    if (debateQueue.length > 0) queues.push({ key: 'debate', items: debateQueue });
+    if (romanticQueue.length > 0) queues.push({ key: 'romantic', items: romanticQueue });
+    for (const q of customQueues) queues.push({ key: q.key, items: q.items });
+  }
+
+  let cursor = 0;
+  while (picked.length < limit && queues.length > 0) {
+    const queue = queues[cursor % queues.length]!;
+    const next = queue.items.shift();
+    cursor += 1;
     if (next) picked.push(next);
+    if (queue.items.length === 0) {
+      const idx = queues.indexOf(queue);
+      if (idx !== -1) queues.splice(idx, 1);
+    }
   }
 
   let publicationsCreated = 0;
@@ -942,9 +998,15 @@ export async function runAutonomousProductionCycle(options?: {
 
       const pubs = loadPublications();
       const pubId = nextPublicationId(pubs, story.collection);
+      const collectionFallbackTag =
+        story.collection === 'debate'
+          ? '#кто_прав_в_споре_о_гта6'
+          : story.collection === 'romantic'
+            ? '#истории_фанатов_гта'
+            : buildCollectionHashtag(story.collection, db.customCollections);
       const fallbackTags = normalizeHashtagsList([
         ...story.keywords,
-        story.collection === 'debate' ? '#кто_прав_в_споре_о_гта6' : '#истории_фанатов_гта',
+        collectionFallbackTag,
         '#гта6',
       ]).slice(0, 5);
 

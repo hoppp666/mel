@@ -3,13 +3,14 @@ import { AlertTriangle, Check, GitMerge, Save, X } from 'lucide-react';
 import {
   CollectionType,
   CustomCategory,
+  CustomCollection,
   OriginType,
   SimilarityMatch,
   StoryPlot,
   UsageStatus,
   VerificationStatus,
 } from '../shared/types.js';
-import { getCategoriesForCollection, PLOT_MECHANICS } from '../shared/categories.js';
+import { getCategoriesForCollection, getCollectionShortLabel, PLOT_MECHANICS } from '../shared/categories.js';
 import { ApiError, checkStorySimilarity } from '../services/api.js';
 
 interface StoryModalProps {
@@ -17,6 +18,7 @@ interface StoryModalProps {
   story: StoryPlot | null;
   defaultCollection: CollectionType;
   customCategories: CustomCategory[];
+  customCollections: CustomCollection[];
   onClose: () => void;
   onSaveExisting: (id: string, updates: Partial<StoryPlot>) => Promise<void>;
   onCreateStory: (payload: Partial<StoryPlot> & { forceSave?: boolean }) => Promise<void>;
@@ -27,9 +29,12 @@ interface StoryModalProps {
   }) => Promise<void>;
 }
 
-const EMPTY_FORM = (collection: CollectionType): Partial<StoryPlot> => ({
+const EMPTY_FORM = (
+  collection: CollectionType,
+  customCollections: CustomCollection[] = []
+): Partial<StoryPlot> => ({
   collection,
-  category: getCategoriesForCollection(collection)[0] || '',
+  category: getCategoriesForCollection(collection, customCollections)[0] || '',
   subcategory: '',
   title: '',
   shortDescription: '',
@@ -62,6 +67,7 @@ export const StoryModal: React.FC<StoryModalProps> = ({
   story,
   defaultCollection,
   customCategories,
+  customCollections,
   onClose,
   onSaveExisting,
   onCreateStory,
@@ -69,7 +75,7 @@ export const StoryModal: React.FC<StoryModalProps> = ({
 }) => {
   const isCreate = mode === 'create' || !story;
   const [form, setForm] = useState<Partial<StoryPlot>>(() =>
-    isCreate ? EMPTY_FORM(defaultCollection) : { ...story }
+    isCreate ? EMPTY_FORM(defaultCollection, customCollections) : { ...story }
   );
   const [additionalQText, setAdditionalQText] = useState(() =>
     (isCreate ? [] : story?.additionalQuestions || []).join('\n')
@@ -89,19 +95,18 @@ export const StoryModal: React.FC<StoryModalProps> = ({
       setKeywordsText((story.keywords || []).join(', '));
       setMatches(story.similarityMatches || []);
     } else if (isCreate) {
-      setForm(EMPTY_FORM(defaultCollection));
+      setForm(EMPTY_FORM(defaultCollection, customCollections));
       setAdditionalQText('');
       setKeywordsText('');
       setMatches([]);
     }
     setErrorMsg(null);
-  }, [story, mode, isCreate, defaultCollection]);
+  }, [story, mode, isCreate, defaultCollection, customCollections]);
 
-  const activeCollection: CollectionType =
-    form.collection === 'romantic' ? 'romantic' : 'debate';
+  const activeCollection: CollectionType = form.collection || defaultCollection || 'debate';
   const categories = Array.from(
     new Set([
-      ...getCategoriesForCollection(activeCollection),
+      ...getCategoriesForCollection(activeCollection, customCollections),
       ...customCategories
         .filter((c) => c.collection === activeCollection)
         .map((c) => c.name),
@@ -188,7 +193,11 @@ export const StoryModal: React.FC<StoryModalProps> = ({
               </span>
               <span>·</span>
               <span>
-                {activeCollection === 'debate' ? 'Споры о ГТА 6' : 'История фаната'}
+                {activeCollection === 'debate'
+                  ? 'Споры о ГТА 6'
+                  : activeCollection === 'romantic'
+                    ? 'История фаната'
+                    : getCollectionShortLabel(activeCollection, customCollections)}
               </span>
               {!isCreate && story?.quality && (
                 <>
@@ -287,13 +296,18 @@ export const StoryModal: React.FC<StoryModalProps> = ({
                   setForm((prev) => ({
                     ...prev,
                     collection: nextCol,
-                    category: getCategoriesForCollection(nextCol)[0] || '',
+                    category: getCategoriesForCollection(nextCol, customCollections)[0] || '',
                   }));
                 }}
                 className="mt-1 w-full rounded-md border border-stone-200 bg-white px-3 py-2 text-sm text-zinc-900 disabled:bg-stone-50"
               >
                 <option value="debate">Споры о ГТА 6</option>
                 <option value="romantic">Тёплые истории фанатов</option>
+                {customCollections.map((c) => (
+                  <option key={c.key} value={c.key}>
+                    {c.name}
+                  </option>
+                ))}
               </select>
             </label>
 

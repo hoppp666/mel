@@ -11,6 +11,7 @@ import {
   RefreshCw,
   RotateCcw,
   ShieldCheck,
+  Trash2,
   Upload,
 } from 'lucide-react';
 import {
@@ -19,6 +20,7 @@ import {
   BatchRecord,
   CollectionType,
   CustomCategory,
+  CustomCollection,
   DatabaseStats,
   NavSection,
   PendingBatch,
@@ -27,6 +29,7 @@ import {
 } from '../shared/types.js';
 import {
   DEBATE_CATEGORIES,
+  getCategoriesForCollection,
   PLOT_MECHANICS,
   REFERENCE_FOREIGN_PLATFORMS,
   ROMANTIC_CATEGORIES,
@@ -78,7 +81,11 @@ export const OverviewSection: React.FC<{
             </div>
             <p className="mt-0.5 text-sm text-amber-950">
               {pendingBatch.candidates.length} кандидатов в буфере ·{' '}
-              {pendingBatch.collection === 'debate' ? 'Споры о ГТА 6' : 'Истории фанатов'}
+              {pendingBatch.collection === 'debate'
+                ? 'Споры о ГТА 6'
+                : pendingBatch.collection === 'romantic'
+                  ? 'Истории фанатов'
+                  : pendingBatch.collection}
             </p>
           </div>
           <button
@@ -115,6 +122,9 @@ export const OverviewSection: React.FC<{
           <div className="text-xs font-medium text-zinc-500">Споры / Истории фанатов</div>
           <div className="mt-2 font-mono text-2xl font-semibold tracking-tight text-zinc-900 tabular-nums">
             {stats.debateCount} / {stats.romanticCount}
+            {stats.customCount > 0 && (
+              <span className="ml-2 text-base text-zinc-400">+{stats.customCount} своих</span>
+            )}
           </div>
           <div className="mt-2 text-xs text-zinc-500 font-mono tabular-nums">
             Прогресс: {debatePct}% · {romanticPct}%
@@ -278,7 +288,11 @@ export const OverviewSection: React.FC<{
                     <div className="flex items-center justify-between">
                       <span className="font-mono font-semibold text-zinc-900 tabular-nums">
                         Партия #{b.batchNumber} ·{' '}
-                        {b.collection === 'debate' ? 'Споры' : 'Истории фанатов'}
+                        {b.collection === 'debate'
+                          ? 'Споры'
+                          : b.collection === 'romantic'
+                            ? 'Истории фанатов'
+                            : b.collection}
                       </span>
                       <span className="font-mono text-zinc-500 tabular-nums">
                         +{b.approvedCount} одобр. / {b.generatedCount} всего
@@ -306,16 +320,37 @@ export const OverviewSection: React.FC<{
 export const CategoriesSection: React.FC<{
   stories: StoryPlot[];
   customCategories: CustomCategory[];
+  customCollections: CustomCollection[];
   onCreateCategory: (payload: {
     collection: CollectionType;
     name: string;
     subcategories: string[];
   }) => Promise<void>;
-}> = ({ stories, customCategories, onCreateCategory }) => {
+  onCreateCollection: (payload: {
+    name: string;
+    description?: string;
+    categories?: string[];
+  }) => Promise<void>;
+  onDeleteCollection: (key: string) => Promise<void>;
+}> = ({
+  stories,
+  customCategories,
+  customCollections,
+  onCreateCategory,
+  onCreateCollection,
+  onDeleteCollection,
+}) => {
   const [collection, setCollection] = useState<CollectionType>('debate');
   const [name, setName] = useState('');
   const [subtext, setSubtext] = useState('');
   const [saving, setSaving] = useState(false);
+
+  // Форма новой коллекции («истории разного рода»: Драки, Драмы, Реальные ситуации ГТА 6...)
+  const [newColName, setNewColName] = useState('');
+  const [newColDescription, setNewColDescription] = useState('');
+  const [newColCategories, setNewColCategories] = useState('');
+  const [savingCollection, setSavingCollection] = useState(false);
+  const [collectionError, setCollectionError] = useState<string | null>(null);
 
   const countMap = useMemo(() => {
     const map = new Map<string, number>();
@@ -343,6 +378,39 @@ export const CategoriesSection: React.FC<{
       setSubtext('');
     } finally {
       setSaving(false);
+    }
+  };
+
+  const handleCreateCollection = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!newColName.trim()) return;
+    setSavingCollection(true);
+    setCollectionError(null);
+    try {
+      await onCreateCollection({
+        name: newColName.trim(),
+        description: newColDescription.trim() || undefined,
+        categories: newColCategories
+          .split('\n')
+          .map((s) => s.trim())
+          .filter(Boolean),
+      });
+      setNewColName('');
+      setNewColDescription('');
+      setNewColCategories('');
+    } catch (err) {
+      setCollectionError(err instanceof Error ? err.message : 'Не удалось создать коллекцию');
+    } finally {
+      setSavingCollection(false);
+    }
+  };
+
+  const handleDeleteCollection = async (key: string) => {
+    setCollectionError(null);
+    try {
+      await onDeleteCollection(key);
+    } catch (err) {
+      setCollectionError(err instanceof Error ? err.message : 'Не удалось удалить коллекцию');
     }
   };
 
@@ -376,11 +444,112 @@ export const CategoriesSection: React.FC<{
   return (
     <div className="space-y-6">
       <div className="border-b border-stone-200 pb-4">
-        <h2 className="text-xl font-semibold text-zinc-900">Категории и подтемы</h2>
+        <h2 className="text-xl font-semibold text-zinc-900">Категории и коллекции</h2>
         <p className="mt-1 text-sm text-zinc-600">
           Покрытие {DEBATE_CATEGORIES.length} тем раздела споров, {ROMANTIC_CATEGORIES.length} тем
-          историй фанатов и {PLOT_MECHANICS.length} сюжетных механик.
+          историй фанатов, {customCollections.length} своих коллекций и {PLOT_MECHANICS.length}{' '}
+          сюжетных механик.
         </p>
+      </div>
+
+      {/* Коллекции (виды историй) */}
+      <div className="rounded-lg border border-stone-200 bg-white p-4 space-y-4">
+        <div>
+          <h3 className="text-sm font-semibold text-zinc-900">
+            Свои коллекции историй ({customCollections.length}/20)
+          </h3>
+          <p className="mt-1 text-xs text-zinc-500">
+            Создавайте любые виды историй: «Драки», «Драмы», «Реальные ситуации в ГТА 6», юмор и
+            прочее. Каждая коллекция появляется в меню слева, в планировщике и при добавлении
+            сюжетов, со своим списком категорий.
+          </p>
+        </div>
+
+        {collectionError && (
+          <div className="rounded-md border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-900">
+            {collectionError}
+          </div>
+        )}
+
+        <form
+          onSubmit={handleCreateCollection}
+          className="grid grid-cols-1 gap-3 md:grid-cols-12 items-end"
+        >
+          <label className="block text-xs font-medium text-zinc-700 md:col-span-3">
+            Название коллекции
+            <input
+              type="text"
+              value={newColName}
+              onChange={(e) => setNewColName(e.target.value)}
+              placeholder="Например: Драки"
+              maxLength={60}
+              className="mt-1 w-full rounded-md border border-stone-200 px-3 py-2 text-sm"
+            />
+          </label>
+          <label className="block text-xs font-medium text-zinc-700 md:col-span-4">
+            Описание (необязательно)
+            <input
+              type="text"
+              value={newColDescription}
+              onChange={(e) => setNewColDescription(e.target.value)}
+              placeholder="Например: драки, конфликты и стычки в духе ГТА 6"
+              maxLength={300}
+              className="mt-1 w-full rounded-md border border-stone-200 px-3 py-2 text-sm"
+            />
+          </label>
+          <label className="block text-xs font-medium text-zinc-700 md:col-span-3">
+            Категории (по одной на строку)
+            <textarea
+              value={newColCategories}
+              onChange={(e) => setNewColCategories(e.target.value)}
+              placeholder={"Уличные драки\nДраки в баре\nПогони и драки с полицией"}
+              rows={3}
+              className="mt-1 w-full rounded-md border border-stone-200 px-3 py-2 text-sm"
+            />
+          </label>
+          <div className="md:col-span-2">
+            <button
+              type="submit"
+              disabled={savingCollection || !newColName.trim()}
+              className="inline-flex w-full items-center justify-center gap-1.5 rounded-md bg-zinc-900 px-3 py-2 text-sm font-medium text-white hover:bg-zinc-800 disabled:opacity-50 cursor-pointer"
+            >
+              <Plus className="h-4 w-4" />
+              Создать
+            </button>
+          </div>
+        </form>
+
+        {customCollections.length > 0 && (
+          <div className="space-y-2">
+            {customCollections.map((col) => (
+              <div
+                key={col.key}
+                className="flex flex-wrap items-start justify-between gap-3 rounded border border-stone-200 bg-stone-50/60 px-3.5 py-2.5"
+              >
+                <div className="min-w-0">
+                  <div className="text-sm font-semibold text-zinc-900">
+                    {col.name}
+                    <span className="ml-2 font-mono text-xs font-normal text-zinc-400">{col.key}</span>
+                  </div>
+                  {col.description && (
+                    <div className="text-xs text-zinc-500">{col.description}</div>
+                  )}
+                  <div className="mt-1 text-xs text-zinc-600">
+                    Категории: {col.categories.length > 0 ? col.categories.join(', ') : 'Общие ситуации'}
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleDeleteCollection(col.key)}
+                  title="Удалить коллекцию (только если в ней нет сюжетов)"
+                  className="rounded border border-stone-200 bg-white p-1.5 text-zinc-400 hover:text-rose-700 hover:border-rose-200 cursor-pointer"
+                >
+                  <Trash2 className="h-4 w-4" />
+                </button>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
 
       {/* Add custom category */}
@@ -397,6 +566,11 @@ export const CategoriesSection: React.FC<{
           >
             <option value="debate">Споры о ГТА 6</option>
             <option value="romantic">Тёплые истории фанатов</option>
+            {customCollections.map((c) => (
+              <option key={c.key} value={c.key}>
+                {c.name}
+              </option>
+            ))}
           </select>
         </label>
         <label className="block text-xs font-medium text-zinc-700 md:col-span-4">
@@ -444,6 +618,15 @@ export const CategoriesSection: React.FC<{
         </h3>
         {renderGrid('romantic', ROMANTIC_CATEGORIES)}
       </div>
+
+      {customCollections.map((col) => (
+        <div key={col.key} className="space-y-3">
+          <h3 className="text-sm font-semibold text-zinc-900">
+            {col.name} ({col.categories.length})
+          </h3>
+          {renderGrid(col.key, getCategoriesForCollection(col.key, customCollections))}
+        </div>
+      ))}
 
       <div className="space-y-3">
         <h3 className="text-sm font-semibold text-zinc-900">
@@ -735,10 +918,11 @@ export const QualitySection: React.FC<{
 
 export const ExportSection: React.FC<{
   backups: BackupEntry[];
+  customCollections: CustomCollection[];
   onCreateBackup: () => Promise<void>;
   onRestoreBackup: (filename: string) => Promise<void>;
   onImportJson: (stories: Partial<StoryPlot>[]) => Promise<{ imported: number; skippedDuplicates: number }>;
-}> = ({ backups, onCreateBackup, onRestoreBackup, onImportJson }) => {
+}> = ({ backups, customCollections, onCreateBackup, onRestoreBackup, onImportJson }) => {
   const [exportCol, setExportCol] = useState('all');
   const [exportStatus, setExportStatus] = useState('all');
   const [busy, setBusy] = useState(false);
@@ -798,6 +982,11 @@ export const ExportSection: React.FC<{
               <option value="all">Вся база (Споры + Истории фанатов)</option>
               <option value="debate">Только «Споры о ГТА 6»</option>
               <option value="romantic">Только «Тёплые истории фанатов»</option>
+              {customCollections.map((c) => (
+                <option key={c.key} value={c.key}>
+                  Только «{c.name}»
+                </option>
+              ))}
             </select>
           </label>
           <label className="block text-xs font-medium text-zinc-700">

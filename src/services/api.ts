@@ -9,6 +9,7 @@ import {
   ContentExportMode,
   ContentLengthPreset,
   ContentMetrics,
+  CustomCollection,
   DatabaseSnapshotResponse,
   NarrativeStartStyle,
   PendingBatch,
@@ -195,6 +196,40 @@ export function createCustomCategory(payload: {
   return request('/api/categories', {
     method: 'POST',
     body: JSON.stringify(payload),
+  });
+}
+
+// Пользовательские коллекции («истории разного рода»)
+export interface CustomCollectionPayload {
+  name: string;
+  description?: string;
+  categories?: string[];
+}
+
+export function createCustomCollection(
+  payload: CustomCollectionPayload
+): Promise<{ collection: CustomCollection; snapshot: DatabaseSnapshotResponse }> {
+  return request('/api/collections', {
+    method: 'POST',
+    body: JSON.stringify(payload),
+  });
+}
+
+export function updateCustomCollection(
+  key: string,
+  payload: Partial<CustomCollectionPayload>
+): Promise<{ collection: CustomCollection; snapshot: DatabaseSnapshotResponse }> {
+  return request(`/api/collections/${encodeURIComponent(key)}`, {
+    method: 'PATCH',
+    body: JSON.stringify(payload),
+  });
+}
+
+export function deleteCustomCollection(
+  key: string
+): Promise<{ deleted: boolean; snapshot: DatabaseSnapshotResponse }> {
+  return request(`/api/collections/${encodeURIComponent(key)}`, {
+    method: 'DELETE',
   });
 }
 

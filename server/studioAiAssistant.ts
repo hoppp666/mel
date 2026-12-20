@@ -1,5 +1,6 @@
 import { ThinkingLevel, Type } from '@google/genai';
 import { PublicationItem } from '../src/shared/types.js';
+import { getCollectionShortLabel } from '../src/shared/categories.js';
 import {
   MAX_TOPIC_HASHTAGS,
   MIN_TOPIC_HASHTAGS,
@@ -12,6 +13,11 @@ import {
   runWithGeminiZaiFallback,
   withTimeout,
 } from './geminiClient.js';
+import { loadDatabase } from './storage.js';
+
+function publicationCollectionLabel(pub: PublicationItem): string {
+  return getCollectionShortLabel(pub.collection, loadDatabase().customCollections);
+}
 
 const ANTI_AI_RULES = `
 Правила естественного языка (анти-ИИ):
@@ -24,7 +30,7 @@ export async function generateAlternativeHeadlines(
 ): Promise<string[]> {
   try {
     const prompt = `Придумай 4 сильных, живых варианта заголовка на русском языке для публикации GTA6_DEBATES (раздел: ${
-      pub.collection === 'debate' ? 'Споры о ГТА 6' : 'Тёплые истории фанатов'
+      publicationCollectionLabel(pub)
     }).
 Ограничения:
 - Каждый заголовок от 25 до 115 символов (чтобы безопасно уложиться в лимит 140 символов первого предложения для Яндекс Дзена).
@@ -215,7 +221,7 @@ export async function suggestHashtagsForPublication(
 ): Promise<string[]> {
   try {
     const prompt = `Подбери от 5 до ${MAX_TOPIC_HASHTAGS} точных тематических хештегов на русском языке под конкретную тему и сюжет этой публикации (раздел: ${
-      pub.collection === 'debate' ? 'Споры о ГТА 6' : 'Тёплые истории фанатов'
+      publicationCollectionLabel(pub)
     }).
 Требования:
 - Только хештеги по смыслу конкретной ситуации (цена и издания, переносы релиза, оценки, герои, сюжет, FPS, PC-версия, GTA Online, Rockstar, споры и т.д.).

@@ -474,13 +474,13 @@ export function createContentRouter(): Router {
         errors.push(`Отклонено (${item.title}): sourceStoryId "${item.sourceStoryId}" не найден в базе сюжетов`);
         continue;
       }
+      const story = db.stories.find((s) => s.id === item.sourceStoryId)!;
       const cid =
         item.contentId && !existingIds.has(item.contentId)
           ? String(item.contentId)
-          : nextContentId(drafts, item.collection === 'romantic' ? 'romantic' : 'debate');
+          : nextContentId(drafts, story.collection);
 
       existingIds.add(cid);
-      const story = db.stories.find((s) => s.id === item.sourceStoryId)!;
       const now = new Date().toISOString();
 
       const draft: ContentDraft = {

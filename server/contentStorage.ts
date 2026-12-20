@@ -386,7 +386,12 @@ export function recalculatePhrasebookCounts(drafts?: ContentDraft[]): Phrasebook
 }
 
 export function nextContentId(drafts: ContentDraft[], collection: CollectionType): string {
-  const prefix = collection === 'debate' ? 'ML-P-D-' : 'ML-P-R-';
+  const prefix =
+    collection === 'debate'
+      ? 'ML-P-D-'
+      : collection === 'romantic'
+        ? 'ML-P-R-'
+        : 'ML-P-C-';
   let maxNum = 0;
   for (const d of drafts) {
     if (d.contentId.startsWith(prefix)) {

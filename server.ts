@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import {
   CollectionType,
+  CustomCollection,
   ResearchSource,
   StoryPlot,
   UsageStatus,
@@ -19,14 +20,17 @@ import {
 import {
   buildSnapshotResponse,
   createBackupSnapshot,
+  isValidCollectionKey,
   loadDatabase,
   loadPendingBatch,
   nextBatchNumber,
   nextStoryId,
   normalizeAndScoreStory,
+  normalizeCollectionKey,
   restoreBackup,
   saveDatabase,
   savePendingBatch,
+  slugifyCollectionName,
 } from './server/storage.js';
 import { generateStoryBatch } from './server/geminiBatch.js';
 import { buildProjectZipBuffer } from './server/zipBuilder.js';
@@ -40,7 +44,7 @@ import {
   saveResearchResults,
   saveResearchSources,
 } from './server/researchStorage.js';
-import { checkResearchSourceAvailability } from './server/researchSources.js';
+import { checkResearchSourceAvailability, normalizeTelegramSourceUrl } from './server/researchSources.js';
 import {
   approveResearchResultToDatabase,
   cancelResearchJob,
@@ -60,6 +64,19 @@ import { recoverAutonomousState } from './server/autonomousStorage.js';
 import { createAutonomousRouter } from './server/autonomousRoutes.js';
 
 const PORT = Number(process.env.PORT || 3000);
+
+/**
+ * Валидирует ключ коллекции из запроса: встроенные коллекции ('debate'/'romantic')
+ * или существующая пользовательская коллекция. Возвращает null при неверном ключе.
+ */
+function resolveRequestedCollection(value: unknown, db: ReturnType<typeof loadDatabase>): CollectionType | null {
+  const raw = String(value || '').trim();
+  if (!raw) return 'debate';
+  if (!isValidCollectionKey(raw)) return null;
+  const key = normalizeCollectionKey(raw);
+  if (key === 'debate' || key === 'romantic') return key;
+  return db.customCollections.some((c) => c.key === key) ? key : null;
+}
 
 async function bootstrap() {
   const app = express();
@@ -99,7 +116,10 @@ async function bootstrap() {
   app.post('/api/stories', (req, res) => {
     const db = loadDatabase();
     const payload = req.body as Partial<StoryPlot> & { forceSave?: boolean };
-    const collection: CollectionType = payload.collection === 'romantic' ? 'romantic' : 'debate';
+    const collection = resolveRequestedCollection(payload.collection, db);
+    if (!collection) {
+      return res.status(400).json({ error: 'Неизвестная коллекция. Создайте её сначала в разделе «Категории».' });
+    }
 
     if (!payload.title || !payload.fullPlot) {
       return res.status(400).json({ error: 'Заполните минимум название и полную сюжетную основу.' });
@@ -232,7 +252,10 @@ async function bootstrap() {
       }
 
       const db = loadDatabase();
-      const collection: CollectionType = req.body?.collection === 'romantic' ? 'romantic' : 'debate';
+      const collection = resolveRequestedCollection(req.body?.collection, db);
+      if (!collection) {
+        return res.status(400).json({ error: 'Неизвестная коллекция. Создайте её сначала в разделе «Категории».' });
+      }
       const categoryFocus = String(req.body?.categoryFocus || 'balanced');
       const count = Math.max(5, Math.min(50, Number(req.body?.count) || db.settings.defaultBatchSize));
       const searchMode = req.body?.searchMode === 'web_search' ? 'web_search' : 'original';
@@ -339,15 +362,117 @@ async function bootstrap() {
       return res.status(400).json({ error: 'Название категории обязательно' });
     }
     const db = loadDatabase();
+    const collectionKey = resolveRequestedCollection(collection, db);
+    if (!collectionKey) {
+      return res.status(400).json({ error: 'Неизвестная коллекция' });
+    }
     db.customCategories.push({
       id: `CAT-${Date.now().toString(36).toUpperCase()}`,
-      collection: collection === 'romantic' ? 'romantic' : 'debate',
+      collection: collectionKey,
       name: String(name).trim(),
       subcategories: Array.isArray(subcategories) ? subcategories : [],
       createdAt: new Date().toISOString(),
     });
     saveDatabase(db);
     res.status(201).json({ snapshot: buildSnapshotResponse() });
+  });
+
+  // --------------------------------------------------------------------------
+  // Пользовательские коллекции («истории разного рода»)
+  // --------------------------------------------------------------------------
+
+  app.post('/api/collections', (req, res) => {
+    const body = req.body || {};
+    const name = String(body.name || '').trim();
+    if (name.length < 2 || name.length > 60) {
+      return res.status(400).json({ error: 'Название коллекции должно быть от 2 до 60 символов' });
+    }
+    const db = loadDatabase();
+    if (db.customCollections.length >= 20) {
+      return res.status(409).json({ error: 'Достигнут лимит в 20 пользовательских коллекций' });
+    }
+    if (
+      name.toLowerCase() === 'debate' ||
+      name.toLowerCase() === 'романтик' ||
+      name.toLowerCase() === 'romantic'
+    ) {
+      return res.status(400).json({ error: 'Нельзя использовать имя встроенной коллекции' });
+    }
+    const categories = (Array.isArray(body.categories) ? body.categories : [])
+      .map((c: unknown) => String(c || '').trim())
+      .filter(Boolean)
+      .slice(0, 60)
+      .map((c: string) => c.slice(0, 80));
+    const description = String(body.description || '').trim().slice(0, 300);
+
+    let key = slugifyCollectionName(name);
+    let attempt = 2;
+    while (
+      !isValidCollectionKey(key) ||
+      db.customCollections.some((c) => c.key === key)
+    ) {
+      const suffix = `-${attempt}`;
+      key = `${slugifyCollectionName(name).slice(0, 32 - suffix.length)}${suffix}`;
+      attempt += 1;
+      if (attempt > 100) {
+        key = `collection-${Date.now().toString(36)}`;
+        break;
+      }
+    }
+
+    const collection: CustomCollection = {
+      key,
+      name,
+      description: description || undefined,
+      categories,
+      createdAt: new Date().toISOString(),
+    };
+    db.customCollections.push(collection);
+    saveDatabase(db);
+    res.status(201).json({ collection, snapshot: buildSnapshotResponse() });
+  });
+
+  app.patch('/api/collections/:key', (req, res) => {
+    const db = loadDatabase();
+    const target = db.customCollections.find((c) => c.key === req.params.key);
+    if (!target) return res.status(404).json({ error: 'Коллекция не найдена' });
+    const body = req.body || {};
+    if (body.name !== undefined) {
+      const name = String(body.name || '').trim();
+      if (name.length < 2 || name.length > 60) {
+        return res.status(400).json({ error: 'Название коллекции должно быть от 2 до 60 символов' });
+      }
+      target.name = name;
+    }
+    if (body.description !== undefined) {
+      target.description = String(body.description || '').trim().slice(0, 300) || undefined;
+    }
+    if (body.categories !== undefined) {
+      target.categories = (Array.isArray(body.categories) ? body.categories : [])
+        .map((c: unknown) => String(c || '').trim())
+        .filter(Boolean)
+        .slice(0, 60)
+        .map((c: string) => c.slice(0, 80));
+    }
+    saveDatabase(db);
+    res.json({ collection: target, snapshot: buildSnapshotResponse() });
+  });
+
+  app.delete('/api/collections/:key', (req, res) => {
+    const db = loadDatabase();
+    const key = req.params.key;
+    const exists = db.customCollections.some((c) => c.key === key);
+    if (!exists) return res.status(404).json({ error: 'Коллекция не найдена' });
+    const linkedStories = db.stories.filter((s) => s.collection === key).length;
+    if (linkedStories > 0) {
+      return res.status(409).json({
+        error: `В коллекции ${linkedStories} сюжетов. Сначала удалите или перенесите их.`,
+      });
+    }
+    db.customCollections = db.customCollections.filter((c) => c.key !== key);
+    db.customCategories = db.customCategories.filter((c) => c.collection !== key);
+    saveDatabase(db);
+    res.json({ deleted: true, snapshot: buildSnapshotResponse() });
   });
 
   app.put('/api/settings', (req, res) => {
@@ -388,7 +513,7 @@ async function bootstrap() {
     let skippedDuplicates = 0;
 
     for (const raw of rawStories) {
-      const collection: CollectionType = raw.collection === 'romantic' ? 'romantic' : 'debate';
+      const collection = resolveRequestedCollection(raw.collection, db) || 'debate';
       const cand = normalizeAndScoreStory(
         {
           ...raw,
@@ -415,7 +540,7 @@ async function bootstrap() {
     const col = req.query.collection as string | undefined;
     const status = req.query.status as string | undefined;
     let filtered = db.stories;
-    if (col === 'debate' || col === 'romantic') {
+    if (col && col !== 'all') {
       filtered = filtered.filter((s) => s.collection === col);
     }
     if (status && status !== 'all') {
@@ -431,7 +556,7 @@ async function bootstrap() {
     const col = req.query.collection as string | undefined;
     const status = req.query.status as string | undefined;
     let filtered = db.stories;
-    if (col === 'debate' || col === 'romantic') {
+    if (col && col !== 'all') {
       filtered = filtered.filter((s) => s.collection === col);
     }
     if (status && status !== 'all') {
@@ -468,14 +593,31 @@ async function bootstrap() {
       return res.status(400).json({ error: 'Укажите название и URL источника' });
     }
     const sources = loadResearchSources();
+
+    // Telegram-источник: приводим ссылку к каноническому виду и сохраняем
+    // rssUrl-ленту t.me/s/<channel> для парсера.
+    let sourceUrl = String(body.url).trim();
+    let rssUrl = body.rssUrl ? String(body.rssUrl).trim() : undefined;
+    const sourceType = body.sourceType || 'media';
+    if (sourceType === 'telegram') {
+      const normalized = normalizeTelegramSourceUrl(sourceUrl);
+      if (!normalized) {
+        return res.status(400).json({
+          error: 'Некорректная ссылка на Telegram-канал. Пример: https://t.me/имя_канала',
+        });
+      }
+      sourceUrl = normalized.url;
+      rssUrl = normalized.rssUrl;
+    }
+
     const newSrc: ResearchSource = {
       id: `SRC-${Date.now().toString(36).toUpperCase()}`,
       name: String(body.name).trim(),
-      url: String(body.url).trim(),
-      rssUrl: body.rssUrl ? String(body.rssUrl).trim() : undefined,
-      sourceType: body.sourceType || 'media',
+      url: sourceUrl,
+      rssUrl,
+      sourceType,
       defaultCollection: body.defaultCollection || 'both',
-      language: body.language || 'en',
+      language: body.language || (sourceType === 'telegram' ? 'ru' : 'en'),
       enabled: body.enabled !== false,
       isSystem: false,
       status: 'unchecked',
@@ -540,7 +682,8 @@ async function bootstrap() {
     try {
       const body = req.body || {};
       const job = startResearchJob({
-        collection: body.collection === 'romantic' ? 'romantic' : 'debate',
+        collection:
+          resolveRequestedCollection(body.collection, loadDatabase()) || 'debate',
         sourceIds: Array.isArray(body.sourceIds) ? body.sourceIds : [],
         categoryFocus: String(body.categoryFocus || 'balanced'),
         sourceLanguage: String(body.sourceLanguage || 'en'),

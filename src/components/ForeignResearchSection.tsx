@@ -13,12 +13,16 @@ import {
 } from 'lucide-react';
 import {
   CollectionType,
+  CustomCollection,
   ResearchJob,
   ResearchResult,
   ResearchSource,
   ResearchStatistics,
 } from '../shared/types.js';
-import { getCategoriesForCollection } from '../shared/categories.js';
+import {
+  getCategoriesForCollection,
+  getCollectionShortLabel,
+} from '../shared/categories.js';
 import {
   approveResearchResult,
   cancelResearchJob,
@@ -46,6 +50,7 @@ type ResearchTab = 'overview' | 'sources' | 'search' | 'results' | 'queue';
 
 interface ForeignResearchSectionProps {
   onDatabaseChanged: () => Promise<void>;
+  customCollections: CustomCollection[];
 }
 
 const SOURCE_STATUS_TEXT: Record<ResearchSource['status'], string> = {
@@ -57,6 +62,7 @@ const SOURCE_STATUS_TEXT: Record<ResearchSource['status'], string> = {
 
 export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
   onDatabaseChanged,
+  customCollections,
 }) => {
   const [tab, setTab] = useState<ResearchTab>('overview');
   const [stats, setStats] = useState<ResearchStatistics | null>(null);
@@ -368,7 +374,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
                   <div key={j.id} className="px-5 py-3.5 text-xs space-y-1">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="font-mono font-semibold text-zinc-900">
-                        {j.id} · {j.collection === 'debate' ? 'Споры' : 'Истории фанатов'} · статус:{' '}
+                        {j.id} · {getCollectionShortLabel(j.collection, customCollections)} · статус:{' '}
                         {j.status}
                       </span>
                       <span className="font-mono text-zinc-500 tabular-nums">
@@ -440,12 +446,28 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
               />
             </label>
             <label className="block text-xs font-medium text-zinc-700 md:col-span-2">
-              RSS URL (опционально)
+              Тип источника
+              <select
+                value={newSrcType}
+                onChange={(e) => setNewSrcType(e.target.value as ResearchSource['sourceType'])}
+                className="mt-1 w-full rounded border border-stone-200 bg-white px-2.5 py-1.5 text-sm"
+              >
+                <option value="media">Медиа</option>
+                <option value="blog">Блог</option>
+                <option value="community">Сообщество</option>
+                <option value="reddit">Reddit</option>
+                <option value="telegram">Telegram-канал</option>
+              </select>
+            </label>
+            <label className="block text-xs font-medium text-zinc-700 md:col-span-2">
+              {newSrcType === 'telegram' ? 'Канал (ссылка или @имя)' : 'RSS URL (опционально)'}
               <input
-                type="url"
-                value={newSrcRss}
-                onChange={(e) => setNewSrcRss(e.target.value)}
-                placeholder="https://.../rss.xml"
+                type="text"
+                value={newSrcType === 'telegram' ? newSrcUrl : newSrcRss}
+                onChange={(e) =>
+                  newSrcType === 'telegram' ? setNewSrcUrl(e.target.value) : setNewSrcRss(e.target.value)
+                }
+                placeholder={newSrcType === 'telegram' ? 'https://t.me/имя_канала' : 'https://.../rss.xml'}
                 className="mt-1 w-full rounded border border-stone-200 px-2.5 py-1.5 text-sm"
               />
             </label>
@@ -459,6 +481,11 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
                 <option value="both">Оба раздела</option>
                 <option value="debate">Споры</option>
                 <option value="romantic">Истории фанатов</option>
+                {customCollections.map((c) => (
+                  <option key={c.key} value={c.key}>
+                    {c.name}
+                  </option>
+                ))}
               </select>
             </label>
             <div className="md:col-span-2">
@@ -570,6 +597,11 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
               >
                 <option value="debate">Раздел 1 · Споры о ГТА 6</option>
                 <option value="romantic">Раздел 2 · Истории фанатов</option>
+                {customCollections.map((c) => (
+                  <option key={c.key} value={c.key}>
+                    {getCollectionShortLabel(c.key, customCollections)}
+                  </option>
+                ))}
               </select>
             </label>
 
@@ -581,7 +613,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
                 className="mt-1 w-full rounded-md border border-stone-200 bg-white px-3 py-2 text-sm"
               >
                 <option value="balanced">Любая актуальная тема раздела</option>
-                {getCategoriesForCollection(searchCol).map((c) => (
+                {getCategoriesForCollection(searchCol, customCollections).map((c) => (
                   <option key={c} value={c}>
                     {c}
                   </option>
@@ -685,6 +717,11 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
               <option value="all">Все разделы</option>
               <option value="debate">Споры</option>
               <option value="romantic">Истории фанатов</option>
+              {customCollections.map((c) => (
+                <option key={c.key} value={c.key}>
+                  {getCollectionShortLabel(c.key, customCollections)}
+                </option>
+              ))}
             </select>
             <select
               value={resQueueFilter}
@@ -716,7 +753,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
                       <span>·</span>
                       <span>{r.sourceName}</span>
                       <span>·</span>
-                      <span>{r.collection === 'debate' ? 'Споры' : 'Истории фанатов'}</span>
+                      <span>{getCollectionShortLabel(r.collection, customCollections)}</span>
                       <span>·</span>
                       <span className="font-mono">{r.queueStatus}</span>
                       {r.duplicateFlag && (
@@ -838,6 +875,7 @@ export const ForeignResearchSection: React.FC<ForeignResearchSectionProps> = ({
       {selectedResult && (
         <ResearchDetailModal
           result={selectedResult}
+          customCollections={customCollections}
           onClose={() => setSelectedResult(null)}
           onPatchResult={async (id, updates) => {
             await updateResearchResult(id, updates);

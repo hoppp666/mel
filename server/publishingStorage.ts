@@ -109,7 +109,12 @@ export function appendPublishingLog(entry: Omit<PublishingLogEntry, 'id' | 'crea
 }
 
 export function nextPublicationId(items: PublicationItem[], collection: CollectionType): string {
-  const prefix = collection === 'debate' ? 'PUB-D-' : 'PUB-R-';
+  const prefix =
+    collection === 'debate'
+      ? 'PUB-D-'
+      : collection === 'romantic'
+        ? 'PUB-R-'
+        : 'PUB-C-';
   let maxNum = 0;
   for (const p of items) {
     if (p.publicationId.startsWith(prefix)) {

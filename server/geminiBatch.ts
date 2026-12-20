@@ -5,7 +5,7 @@ import {
   StagedStoryCandidate,
   StoryPlot,
 } from '../src/shared/types.js';
-import { getCategoriesForCollection, PLOT_MECHANICS } from '../src/shared/categories.js';
+import { getCategoriesForCollection, getCollectionLabel, PLOT_MECHANICS } from '../src/shared/categories.js';
 import {
   buildSemanticFingerprint,
   calculateQualityScore,
@@ -65,7 +65,7 @@ function selectBalancedCategories(
   categoryFocus: string
 ): string[] {
   const allCats = [
-    ...getCategoriesForCollection(collection),
+    ...getCategoriesForCollection(collection, db.customCollections),
     ...db.customCategories.filter((c) => c.collection === collection).map((c) => c.name),
   ];
   if (categoryFocus && categoryFocus !== 'balanced') {
@@ -110,7 +110,9 @@ export async function generateStoryBatch(params: {
   const collectionGuide =
     collection === 'debate'
       ? `Коллекция A «Кто прав в споре о ГТА 6?» — неоднозначные споры и дилеммы вокруг Grand Theft Auto VI и фанатов Rockstar, где аргументы есть у обеих сторон (не создавай очевидного злодея и идеальную жертву).`
-      : `Коллекция B «Тёплые истории фанатов» — конкретные живые сцены вокруг релиза, ожидания и игровых вечеров: маленькие поступки поддержки и узнаваемые детали (без шаблонных цитат и приторности).`;
+      : collection === 'romantic'
+        ? `Коллекция B «Тёплые истории фанатов» — конкретные живые сцены вокруг релиза, ожидания и игровых вечеров: маленькие поступки поддержки и узнаваемые детали (без шаблонных цитат и приторности).`
+        : `Коллекция «${getCollectionLabel(collection, db.customCollections)}» — конкретные жизненные сцены по темам этой коллекции, похожие на реальные ситуации в GTA 6 и вокруг неё, в фирменном живом стиле GTA6_DEBATES (без канцелярита и штампов).`;
 
   const promptText = `Ты — старший редактор базы сюжетных основ GTA6_DEBATES для Яндекс Дзена.
 Задача: сгенерировать ровно ${count} уникальных сюжетных основ (НЕ готовых статей) на русском языке, без канцелярита и без длинных тире (—/–).

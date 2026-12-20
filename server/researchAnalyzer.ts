@@ -5,9 +5,10 @@ import {
   ResearchResult,
   ResearchSource,
 } from '../src/shared/types.js';
-import { getCategoriesForCollection, PLOT_MECHANICS } from '../src/shared/categories.js';
+import { getCategoriesForCollection, getCollectionLabel, PLOT_MECHANICS } from '../src/shared/categories.js';
 import { calculateResearchQuality } from '../src/shared/similarity.js';
 import { sanitizeKramarovskyDashes } from '../src/shared/contentUtils.js';
+import { loadDatabase } from './storage.js';
 import {
   callChatCompletionJson,
   formatAiError,
@@ -43,7 +44,26 @@ export async function analyzeAndTransformResearchItem(params: {
   quality: ResearchQualityScore;
 }> {
   const { item, depth, generateIdea, signal } = params;
-  const categories = getCategoriesForCollection(item.collection);
+  const db = loadDatabase();
+  const categories = getCategoriesForCollection(item.collection, db.customCollections);
+  const collectionName = getCollectionLabel(item.collection, db.customCollections);
+
+  // Критерии качества зависят от коллекции: у споров и тёплых историй свои,
+  // у пользовательских коллекций — только базовые восемь (все по шкале 0..100).
+  const collectionCriteria =
+    item.collection === 'debate'
+      ? `    "ambiguity": 0..100,
+    "bothSidesArgument": 0..100,
+    "debatePotential": 0..100,
+`
+      : item.collection === 'romantic'
+        ? `    "warmth": 0..100,
+    "naturalness": 0..100,
+    "detailStrength": 0..100,
+    "relatability": 0..100,
+    "antiSaccharine": 0..100,
+`
+        : '';
 
   const systemInstruction = `Ты — исследователь зарубежного игрового контента и сценарист базы GTA6_DEBATES.
 Отвечай строго валидным JSON-объектом. Не выдумывай факты исходного материала, даты, авторов или цитаты.
@@ -55,10 +75,8 @@ export async function analyzeAndTransformResearchItem(params: {
 2) Аналитические выводы (emotionalMechanism, hiddenExpectation, unexpectedDetail, possibleTwist, readerReactionPotential, storyMechanic, originalityAssessment, researchNotes).
 ${
   generateIdea
-    ? `3) Создай самостоятельную русскую сюжетную заготовку (generatedPlot) для коллекции "${
-        item.collection === 'debate' ? 'Кто прав в споре о ГТА 6?' : 'Тёплые истории фанатов'
-      }", переосмыслив механику в новых российских игровых и бытовых обстоятельствах (без перевода и без копирования текста).
-Допустимые категории: ${categories.slice(0, 25).join(', ')}.
+    ? `3) Создай самостоятельную русскую сюжетную заготовку (generatedPlot) для коллекции "${collectionName}", переосмыслив механику в новых российских игровых и бытовых обстоятельствах (без перевода и без копирования текста).
+Допустимые категории: ${categories.slice(0, 30).join(', ')}.
 Допустимые механики: ${PLOT_MECHANICS.join(', ')}.`
     : 'Поле generatedPlot верни как null.'
 }
@@ -90,15 +108,15 @@ ${
   "originalityAssessment": "...",
   "qualityExplanation": "...",
   "qualityBreakdown": {
-    "originality": 0..20,
-    "realism": 0..15,
-    "specificity": 0..15,
-    "emotionalExpressiveness": 0..15,
-    "readerInterest": 0..15,
-    "diversity": 0..10,
-    "discussionPotential": 0..10,
-    "mechanicQuality": 0..10
-  },
+    "originality": 0..100,
+    "realism": 0..100,
+    "specificity": 0..100,
+    "emotionalExpressiveness": 0..100,
+    "readerInterest": 0..100,
+    "diversity": 0..100,
+    "discussionPotential": 0..100,
+    "mechanicQuality": 0..100,
+${collectionCriteria}  },
   "generatedPlot": ${
     generateIdea
       ? `{

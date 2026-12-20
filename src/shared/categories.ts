@@ -1,4 +1,7 @@
-import { CollectionType, ResearchSource } from './types.js';
+import { CollectionType, CustomCollection, ResearchSource } from './types.js';
+
+export const DEBATE_COLLECTION_KEY = 'debate';
+export const ROMANTIC_COLLECTION_KEY = 'romantic';
 
 export const DEBATE_CATEGORIES: string[] = [
   'Цена игры и издания',
@@ -394,6 +397,42 @@ export const DEFAULT_RESEARCH_SOURCES: ResearchSource[] = [
   },
 ];
 
-export function getCategoriesForCollection(collection: CollectionType): string[] {
-  return collection === 'debate' ? DEBATE_CATEGORIES : ROMANTIC_CATEGORIES;
+export function getCategoriesForCollection(
+  collection: CollectionType,
+  customCollections: CustomCollection[] = []
+): string[] {
+  if (collection === DEBATE_COLLECTION_KEY) return DEBATE_CATEGORIES;
+  if (collection === ROMANTIC_COLLECTION_KEY) return ROMANTIC_CATEGORIES;
+  const custom = customCollections.find((c) => c.key === collection);
+  if (custom) {
+    return custom.categories.length > 0 ? custom.categories : ['Общие ситуации'];
+  }
+  return DEBATE_CATEGORIES;
+}
+
+const BUILT_IN_COLLECTION_LABELS: Record<string, string> = {
+  debate: 'Кто прав в споре о ГТА 6?',
+  romantic: 'Тёплые истории фанатов',
+};
+
+export function getCollectionLabel(
+  collection: CollectionType,
+  customCollections: CustomCollection[] = []
+): string {
+  const builtIn = BUILT_IN_COLLECTION_LABELS[collection];
+  if (builtIn) return builtIn;
+  const custom = customCollections.find((c) => c.key === collection);
+  if (custom?.name) return custom.name;
+  return collection ? `Коллекция «${collection}»` : 'Коллекция';
+}
+
+export function getCollectionShortLabel(
+  collection: CollectionType,
+  customCollections: CustomCollection[] = []
+): string {
+  if (collection === DEBATE_COLLECTION_KEY) return 'Споры';
+  if (collection === ROMANTIC_COLLECTION_KEY) return 'Истории фанатов';
+  const custom = customCollections.find((c) => c.key === collection);
+  if (custom?.name) return custom.name;
+  return collection || '—';
 }

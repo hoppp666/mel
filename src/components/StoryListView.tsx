@@ -10,17 +10,19 @@ import {
 import {
   CollectionType,
   CustomCategory,
+  CustomCollection,
   OriginType,
   StoryPlot,
   UsageStatus,
   VerificationStatus,
 } from '../shared/types.js';
-import { getCategoriesForCollection } from '../shared/categories.js';
+import { getCategoriesForCollection, getCollectionLabel } from '../shared/categories.js';
 
 interface StoryListViewProps {
   collection: CollectionType;
   stories: StoryPlot[];
   customCategories: CustomCategory[];
+  customCollections: CustomCollection[];
   onOpenStory: (story: StoryPlot) => void;
   onCreateNew: (collection: CollectionType) => void;
   onQuickStatus: (
@@ -48,6 +50,7 @@ export const StoryListView: React.FC<StoryListViewProps> = ({
   collection,
   stories,
   customCategories,
+  customCollections,
   onOpenStory,
   onCreateNew,
   onQuickStatus,
@@ -69,12 +72,12 @@ export const StoryListView: React.FC<StoryListViewProps> = ({
   );
 
   const categories = useMemo(() => {
-    const base = getCategoriesForCollection(collection);
+    const base = getCategoriesForCollection(collection, customCollections);
     const custom = customCategories
       .filter((c) => c.collection === collection)
       .map((c) => c.name);
     return Array.from(new Set([...base, ...custom]));
-  }, [collection, customCategories]);
+  }, [collection, customCategories, customCollections]);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -141,12 +144,16 @@ export const StoryListView: React.FC<StoryListViewProps> = ({
           <h2 className="text-xl font-semibold tracking-tight text-zinc-900">
             {collection === 'debate'
               ? 'Раздел 1 · Споры о ГТА 6'
-              : 'Раздел 2 · Тёплые истории фанатов'}
+              : collection === 'romantic'
+                ? 'Раздел 2 · Тёплые истории фанатов'
+                : getCollectionLabel(collection, customCollections)}
           </h2>
           <p className="mt-1 text-sm text-zinc-600">
             {collection === 'debate'
               ? 'Жизненные ситуации с двумя сильными сторонами, дилеммами границ, денег и ожиданий.'
-              : 'Тёплые, неслащавые сюжеты о тихой заботе, памяти о мелочах и повседневной близости.'}
+              : collection === 'romantic'
+                ? 'Тёплые, неслащавые сюжеты о тихой заботе, памяти о мелочах и повседневной близости.'
+                : 'Свои коллекции историй: реальные ситуации в духе ГТА 6 и любые другие темы, которые вы добавите.'}
           </p>
         </div>
         <div className="flex items-center gap-3">

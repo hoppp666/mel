@@ -1,8 +1,13 @@
-export type CollectionType = 'debate' | 'romantic';
+// Коллекция может быть встроенной ('debate' / 'romantic') или пользовательской
+// (ключ созданной пользователем коллекции, см. CustomCollection).
+export type CollectionType = string;
+export const BUILT_IN_COLLECTIONS = ['debate', 'romantic'] as const;
+
 export type OriginType = 'external' | 'original';
 export type VerificationStatus = 'pending' | 'approved' | 'needs_revision' | 'rejected';
 export type UsageStatus = 'unused' | 'drafted' | 'published' | 'archived';
 
+// Строка (а не жёсткий union): секцией навигации может быть и пользовательская коллекция.
 export type NavSection =
   | 'overview'
   | 'debate'
@@ -16,7 +21,8 @@ export type NavSection =
   | 'studio'
   | 'scheduler'
   | 'export'
-  | 'settings';
+  | 'settings'
+  | (string & {});
 
 export interface StoryQualityBreakdown {
   originality: number;
@@ -144,6 +150,7 @@ export interface DatabaseStats {
   total: number;
   debateCount: number;
   romanticCount: number;
+  customCount: number;
   approvedCount: number;
   pendingCount: number;
   needsRevisionCount: number;
@@ -159,12 +166,21 @@ export interface DatabaseStats {
   progressPercent: number;
 }
 
+export interface CustomCollection {
+  key: string;
+  name: string;
+  description?: string;
+  categories: string[];
+  createdAt: string;
+}
+
 export interface DatabaseFile {
   version: string;
   updatedAt: string;
   stories: StoryPlot[];
   batches: BatchRecord[];
   customCategories: CustomCategory[];
+  customCollections: CustomCollection[];
   settings: AppSettings;
 }
 
@@ -180,7 +196,7 @@ export interface DatabaseSnapshotResponse {
 // ЭТАП 2: FOREIGN RESEARCH ENGINE
 // ============================================================================
 
-export type ResearchSourceType = 'reddit' | 'media' | 'blog' | 'community';
+export type ResearchSourceType = 'reddit' | 'media' | 'blog' | 'community' | 'telegram';
 export type ResearchSourceStatus = 'available' | 'restricted' | 'unavailable' | 'unchecked';
 
 export interface ResearchSource {
@@ -694,7 +710,9 @@ export interface AutonomousSchedulerConfig {
   productionBatchSize: number;
   publishMinIntervalHours: number;
   maxPublishesPerDay: number;
-  collectionsRotation: 'alternate' | 'debate' | 'romantic';
+  // 'alternate' — по кругу все активные коллекции (встроенные + пользовательские);
+  // иначе — фиксированный ключ коллекции ('debate', 'romantic' или пользовательский).
+  collectionsRotation: 'alternate' | 'debate' | 'romantic' | (string & {});
   stopRequested: boolean;
   githubRepo?: string;
   updatedAt: string;

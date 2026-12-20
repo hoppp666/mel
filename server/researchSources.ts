@@ -10,6 +10,40 @@ export interface DiscoveredPublicArticle {
   sourceName: string;
 }
 
+/**
+ * Нормализует ссылку на публичный Telegram-канал:
+ * t.me/<channel>, telegram.me/<channel>, https://t.me/s/<channel>, @<channel>.
+ * Возвращает канонический url страницы канала и rssUrl (лента t.me/s/<channel>).
+ */
+export function normalizeTelegramSourceUrl(rawUrl: string): {
+  url: string;
+  rssUrl: string;
+  channel: string;
+} | null {
+  const raw = (rawUrl || '').trim();
+  if (!raw) return null;
+  let channel = '';
+  const patterns = [
+    /^(?:https?:\/\/)?(?:www\.)?(?:t\.me|telegram\.me)\/s\/([A-Za-z0-9_]{3,64})\/?$/i,
+    /^(?:https?:\/\/)?(?:www\.)?(?:t\.me|telegram\.me)\/([A-Za-z0-9_]{3,64})\/?$/i,
+    /^@([A-Za-z0-9_]{3,64})$/,
+    /^([A-Za-z0-9_]{3,64})$/,
+  ];
+  for (const re of patterns) {
+    const m = raw.match(re);
+    if (m) {
+      channel = m[1];
+      break;
+    }
+  }
+  if (!channel) return null;
+  return {
+    url: `https://t.me/${channel}`,
+    rssUrl: `https://t.me/s/${channel}`,
+    channel,
+  };
+}
+
 const REQUEST_HEADERS = {
   'User-Agent': 'GTA6_DEBATES_ResearchBot/1.0 (+respectful-editorial-reader)',
   Accept: 'text/html,application/xhtml+xml,application/xml,text/plain;q=0.9,*/*;q=0.8',
@@ -94,7 +128,11 @@ export async function checkResearchSourceAvailability(
       };
     }
 
-    const pageResp = await fetchWithTimeout(source.rssUrl || source.url, 8000);
+    const tgFeedUrl =
+      source.sourceType === 'telegram'
+        ? source.rssUrl || normalizeTelegramSourceUrl(source.url)?.rssUrl || source.url
+        : source.rssUrl || source.url;
+    const pageResp = await fetchWithTimeout(tgFeedUrl, 8000);
     const httpStatus = pageResp.status;
 
     let status: ResearchSourceStatus = 'unavailable';
@@ -138,7 +176,11 @@ function decodeHtmlEntities(input: string): string {
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#39;|&apos;/g, "'")
-    .replace(/&nbsp;/g, ' ');
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&#x([0-9a-fA-F]+);/g, (_m, hex: string) =>
+      String.fromCodePoint(parseInt(hex, 16))
+    )
+    .replace(/&#(\d+);/g, (_m, dec: string) => String.fromCodePoint(parseInt(dec, 10)));
 }
 
 function stripTags(html: string): string {
@@ -201,12 +243,81 @@ function parseRssOrAtom(
   return items;
 }
 
+/**
+ * Парсер публичной веб-ленты Telegram-канала (https://t.me/s/<channel>).
+ * Извлекает текстовые посты: data-post="<channel>/<id>", текст сообщения,
+ * дату <time datetime>. Посты без текста (только медиа) пропускаются.
+ */
+function parseTelegramPreviewPage(
+  html: string,
+  source: ResearchSource,
+  limit: number
+): DiscoveredPublicArticle[] {
+  const channel = normalizeTelegramSourceUrl(source.url)?.channel || '';
+  const items: DiscoveredPublicArticle[] = [];
+  const postMarker = /data-post="([A-Za-z0-9_]+\/(?:\d+))"/g;
+  const marks: Array<{ id: string; start: number; end: number }> = [];
+  let m: RegExpExecArray | null;
+  while ((m = postMarker.exec(html)) !== null) {
+    marks.push({ id: m[1], start: m.index, end: m.index + m[0].length });
+  }
+
+  for (let i = 0; i < marks.length && items.length < limit; i++) {
+    const blockStart = marks[i].end;
+    const blockEnd = i + 1 < marks.length ? marks[i + 1].start : Math.min(html.length, marks[i].end + 12000);
+    const block = html.slice(blockStart, blockEnd);
+
+    const postUrl = `https://t.me/${marks[i].id}`;
+
+    let textHtml = '';
+    const textMatch = block.match(/class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
+    if (textMatch) textHtml = textMatch[1];
+    if (!textHtml.trim()) continue; // медиа-пост без текста — не несёт истории
+
+    const text = decodeHtmlEntities(
+      textHtml
+        .replace(/<br\s*\/?>/gi, '\n')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\r/g, '')
+        .replace(/[ \t]+/g, ' ')
+        .replace(/\n{3,}/g, '\n\n')
+    ).trim();
+    if (text.length < 40) continue; // слишком короткие стикеры/реплики пропускаем
+
+    const timeMatch = block.match(/<time[^>]*datetime="([^"]+)"/i);
+    const publishedAt = timeMatch ? timeMatch[1] : '';
+
+    const firstLine = text.split('\n').find((l) => l.trim().length > 0) || text;
+    const title = firstLine.length > 110 ? `${firstLine.slice(0, 107)}...` : firstLine;
+
+    items.push({
+      url: postUrl,
+      title,
+      author: channel || source.name,
+      publishedAt,
+      excerpt: text.slice(0, 1200),
+      sourceId: source.id,
+      sourceName: source.name,
+    });
+  }
+
+  return items;
+}
+
 export async function fetchPublicArticlesFromSource(
   source: ResearchSource,
   limit: number
 ): Promise<DiscoveredPublicArticle[]> {
   if (source.status === 'restricted' || source.status === 'unavailable' || source.robotsAllowed === false) {
     return [];
+  }
+
+  if (source.sourceType === 'telegram') {
+    const tgUrl = source.rssUrl || normalizeTelegramSourceUrl(source.url)?.rssUrl || source.url;
+    const resp = await fetchWithTimeout(tgUrl, 12_000);
+    if (!resp.ok) return [];
+    const html = await resp.text();
+    return parseTelegramPreviewPage(html, source, limit);
   }
 
   const targetUrl = source.rssUrl || source.url;

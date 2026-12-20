@@ -18,6 +18,7 @@ import {
 import {
   CollectionType,
   ContentDraft,
+  CustomCollection,
   ContentDraftStatus,
   ContentExportMode,
   ContentLengthPreset,
@@ -34,6 +35,7 @@ import {
   CONTENT_LENGTH_PRESETS,
   NARRATIVE_START_STYLES,
 } from '../shared/contentUtils.js';
+import { getCollectionShortLabel } from '../shared/categories.js';
 import {
   cancelContentGeneration,
   createContentBackup,
@@ -67,6 +69,7 @@ type GeneratorTab =
 
 interface StoryGeneratorSectionProps {
   onDatabaseChanged: () => Promise<void>;
+  customCollections: CustomCollection[];
 }
 
 const REWRITE_OPTIONS: Array<{ mode: RewriteMode; label: string }> = [
@@ -104,6 +107,7 @@ const DRAFT_STATUS_TEXT: Record<ContentDraftStatus, string> = {
 
 export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
   onDatabaseChanged,
+  customCollections,
 }) => {
   const [tab, setTab] = useState<GeneratorTab>('generate');
   const [metrics, setMetrics] = useState<ContentMetrics | null>(null);
@@ -508,6 +512,11 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
                 <option value="all">Все разделы</option>
                 <option value="debate">Споры</option>
                 <option value="romantic">Истории фанатов</option>
+                {customCollections.map((c) => (
+                  <option key={c.key} value={c.key}>
+                    {getCollectionShortLabel(c.key, customCollections)}
+                  </option>
+                ))}
               </select>
             </div>
             <div className="max-h-[460px] divide-y divide-stone-200 overflow-y-auto">
@@ -530,7 +539,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
                       <div className="flex items-center justify-between text-xs text-zinc-500">
                         <span className="font-mono font-semibold text-zinc-800">{s.id}</span>
                         <span>
-                          {s.collection === 'debate' ? 'Споры' : 'Истории фанатов'} · {s.category}
+                          {getCollectionShortLabel(s.collection, customCollections)} · {s.category}
                         </span>
                       </div>
                       <div className="mt-0.5 text-sm font-semibold text-zinc-900">{s.title}</div>
@@ -1058,7 +1067,7 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
           </div>
 
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-            {(['debate', 'romantic'] as CollectionType[]).map((mode) => (
+            {(['debate', 'romantic'] as const).map((mode) => (
               <div key={mode} className="rounded-lg border border-stone-200 bg-white p-5 space-y-4">
                 <h3 className="text-sm font-semibold text-zinc-900">
                   {mode === 'debate'
@@ -1206,6 +1215,11 @@ export const StoryGeneratorSection: React.FC<StoryGeneratorSectionProps> = ({
                 <option value="both">Оба</option>
                 <option value="debate">Споры</option>
                 <option value="romantic">Истории фанатов</option>
+                {customCollections.map((c) => (
+                  <option key={c.key} value={c.key}>
+                    {getCollectionShortLabel(c.key, customCollections)}
+                  </option>
+                ))}
               </select>
             </label>
             <label className="block text-xs font-medium text-zinc-700 md:col-span-1">

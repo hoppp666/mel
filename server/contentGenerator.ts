@@ -286,8 +286,9 @@ export async function generatePublicationsFromStory(params: {
     const phrasebook = loadPhrasebook();
 
     const presetId = params.voicePresetId || voiceConfig.activePresetId;
+    // Пользовательские коллекции используют нейтрально-дискуссионный профиль debate.
     const profile =
-      story.collection === 'debate' ? voiceConfig.debate : voiceConfig.romantic;
+      story.collection === 'romantic' ? voiceConfig.romantic : voiceConfig.debate;
     const completeness = auditSourceStoryCompleteness(story);
     const variantsCount = Math.max(1, Math.min(3, params.variantsCount || 1));
     const variantGroupId = variantsCount > 1 ? `VAR-${Date.now().toString(36).toUpperCase()}` : undefined;
@@ -487,7 +488,8 @@ export async function rewriteExistingDraft(
   try {
     const voiceConfig = loadVoiceConfig();
     const phrasebook = loadPhrasebook();
-    const profile = current.collection === 'debate' ? voiceConfig.debate : voiceConfig.romantic;
+    const profile =
+      current.collection === 'romantic' ? voiceConfig.romantic : voiceConfig.debate;
     const phraseHints = selectActivePhrasebookHints(phrasebook, current.collection);
     const bannedPhrases = phrasebook
       .filter((p) => p.banned || p.recentUsageCount >= p.maxFrequencyPer10)

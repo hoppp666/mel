@@ -1,5 +1,6 @@
 import 'dotenv/config';
 import { CollectionType } from '../src/shared/types.js';
+import { loadDatabase } from '../server/storage.js';
 import {
   runAutonomousProductionCycle,
   runAutonomousPublishingCycle,
@@ -15,7 +16,11 @@ async function main() {
   const colEnv = (process.env.AUTONOMOUS_COLLECTION || 'alternate').trim();
   const dryRunEnv = process.env.AUTONOMOUS_DRY_RUN?.trim();
   const collectionOverride: CollectionType | undefined =
-    colEnv === 'debate' || colEnv === 'romantic' ? colEnv : undefined;
+    (colEnv === 'debate' || colEnv === 'romantic'
+    ? colEnv
+    : colEnv && loadDatabase().customCollections.some((c) => c.key === colEnv)
+      ? colEnv
+      : undefined);
 
   const dryRunPublish =
     dryRunEnv === 'true'

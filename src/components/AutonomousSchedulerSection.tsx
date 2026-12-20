@@ -15,8 +15,10 @@ import {
 import {
   AutonomousMonitoringSnapshot,
   AutonomousSchedulerConfig,
+  CustomCollection,
   ProcessedMaterialStatus,
 } from '../shared/types.js';
+import { getCollectionLabel } from '../shared/categories.js';
 import {
   fetchAutonomousState,
   resumeAutonomousScheduler,
@@ -30,6 +32,7 @@ import {
 
 interface AutonomousSchedulerSectionProps {
   onDatabaseChanged: () => Promise<void>;
+  customCollections: CustomCollection[];
 }
 
 const REGISTRY_STATUS_LABELS: Record<ProcessedMaterialStatus, string> = {
@@ -59,6 +62,7 @@ function fmtDate(iso?: string): string {
 
 export const AutonomousSchedulerSection: React.FC<AutonomousSchedulerSectionProps> = ({
   onDatabaseChanged,
+  customCollections,
 }) => {
   const [snapshot, setSnapshot] = useState<AutonomousMonitoringSnapshot | null>(null);
   const [cfgForm, setCfgForm] = useState<AutonomousSchedulerConfig | null>(null);
@@ -662,7 +666,7 @@ export const AutonomousSchedulerSection: React.FC<AutonomousSchedulerSectionProp
                       {b.batchId}
                     </td>
                     <td className="px-4 py-2.5 text-zinc-700">
-                      {b.collection === 'debate' ? 'Споры о ГТА 6' : 'Истории фанатов'}
+                      {getCollectionLabel(b.collection, customCollections)}
                     </td>
                     <td className="px-4 py-2.5 font-mono text-zinc-800">{b.status}</td>
                     <td className="px-4 py-2.5 font-mono text-zinc-700 tabular-nums">
@@ -769,9 +773,16 @@ export const AutonomousSchedulerSection: React.FC<AutonomousSchedulerSectionProp
                 }
                 className="mt-1 w-full rounded border border-stone-200 bg-white px-3 py-2 text-xs"
               >
-                <option value="alternate">Чередовать (Споры / Истории фанатов)</option>
+                <option value="alternate">
+                  Чередовать все ({customCollections.length > 0 ? 'Споры / Истории фанатов + свои' : 'Споры / Истории фанатов'})
+                </option>
                 <option value="debate">Только «Кто прав в споре о ГТА 6?»</option>
                 <option value="romantic">Только «Тёплые истории фанатов»</option>
+                {customCollections.map((c) => (
+                  <option key={c.key} value={c.key}>
+                    Только «{c.name}»
+                  </option>
+                ))}
               </select>
             </label>
           </div>
