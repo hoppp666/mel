@@ -932,6 +932,23 @@
   "totalPublishedToTelegram": 46,
   "runHistory": [
     {
+      "runId": "RUN-MXVLEU3Y",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-20T08:37:22.796Z",
+      "finishedAt": "2026-12-20T08:37:22.798Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MXVBZ1C7",
       "kind": "publish",
       "mode": "github_actions",
@@ -1593,29 +1610,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Партия RBATCH-0033 (romantic): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
-    },
-    {
-      "runId": "RUN-MXS09ZWG",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-12-17T20:22:26.558Z",
-      "finishedAt": "2026-12-17T20:22:26.560Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-20T04:13:09.092Z",
   "lastProductionRunAt": "2026-12-20T04:13:09.112Z",
-  "lastPublishRunAt": "2026-12-20T04:13:09.127Z",
+  "lastPublishRunAt": "2026-12-20T08:37:22.798Z",
   "nextScheduledPublishAt": "2026-12-16T15:25:05.917Z",
   "lastSuccessfulTelegramAt": "2026-12-16T13:25:05.917Z"
 }
