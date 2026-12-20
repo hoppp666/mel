@@ -1,5 +1,21 @@
 [
   {
+    "id": "PLOG-MXWFMS7M-DMES",
+    "publicationId": "PUB-D-000025",
+    "action": "vk_sent",
+    "status": "vk_published",
+    "detail": "Дублировано на стену ВК (post_id=91).",
+    "createdAt": "2026-12-20T22:43:22.066Z"
+  },
+  {
+    "id": "PLOG-MXWFMQK7-3N7D",
+    "publicationId": "PUB-D-000025",
+    "action": "telegram_sent",
+    "status": "zen_delivery_unconfirmed",
+    "detail": "Отправлено в Telegram (message_id=50). Ожидает фактического подтверждения выхода в Дзене.",
+    "createdAt": "2026-12-20T22:43:19.927Z"
+  },
+  {
     "id": "PLOG-MXWAUFXX-ZL7A",
     "publicationId": "PUB-D-000024",
     "action": "vk_sent",
