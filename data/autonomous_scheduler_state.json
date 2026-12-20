@@ -960,6 +960,23 @@
   "totalPublishedToTelegram": 46,
   "runHistory": [
     {
+      "runId": "RUN-MXW8O6DO",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-20T19:28:29.769Z",
+      "finishedAt": "2026-12-20T19:28:29.772Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MXVZAIYA",
       "kind": "publish",
       "mode": "github_actions",
@@ -1621,29 +1638,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Партия RBATCH-0034 (debate): найдено 4, новых 4, дубликатов 0, проанализировано 4, в базу сюжетов 0."
-    },
-    {
-      "runId": "RUN-MXSHKGYQ",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-12-18T04:26:28.703Z",
-      "finishedAt": "2026-12-18T04:26:28.706Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-20T14:11:15.694Z",
   "lastProductionRunAt": "2026-12-20T14:11:15.718Z",
-  "lastPublishRunAt": "2026-12-20T15:05:56.338Z",
+  "lastPublishRunAt": "2026-12-20T19:28:29.772Z",
   "nextScheduledPublishAt": "2026-12-16T15:25:05.917Z",
   "lastSuccessfulTelegramAt": "2026-12-16T13:25:05.917Z"
 }
