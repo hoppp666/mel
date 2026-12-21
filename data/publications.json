@@ -44,11 +44,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000027-ML-D-0029",
     "revisionHistory": [],
     "createdAt": "2026-12-20T23:12:12.072Z",
-    "updatedAt": "2026-12-20T23:12:12.072Z"
+    "updatedAt": "2026-12-21T04:50:18.663Z",
+    "telegramMessageId": 52,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-21T04:50:18.663Z"
   },
   {
     "publicationId": "PUB-D-000026",
