@@ -1075,6 +1075,23 @@
   "totalPublishedToTelegram": 50,
   "runHistory": [
     {
+      "runId": "RUN-MXX0O8L5",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-21T08:32:21.878Z",
+      "finishedAt": "2026-12-21T08:32:21.881Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
+    },
+    {
       "runId": "RUN-MXWSQPRV",
       "kind": "publish",
       "mode": "github_actions",
@@ -1738,30 +1755,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
-    },
-    {
-      "runId": "RUN-MXTX8Y5H",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-19T04:33:11.136Z",
-      "finishedAt": "2026-12-19T04:33:11.141Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-21T04:42:21.118Z",
   "lastProductionRunAt": "2026-12-21T04:50:18.195Z",
   "lastProductionError": "Модель Gemini временно перегружена (503 UNAVAILABLE). Повторите запрос чуть позже. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)",
-  "lastPublishRunAt": "2026-12-21T04:50:20.536Z",
+  "lastPublishRunAt": "2026-12-21T08:32:21.881Z",
   "nextScheduledPublishAt": "2026-12-21T06:50:20.536Z",
   "lastSuccessfulTelegramAt": "2026-12-21T04:50:20.536Z"
 }
