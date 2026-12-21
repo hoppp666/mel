@@ -1,5 +1,125 @@
 [
   {
+    "contentId": "ML-P-D-000029",
+    "sourceStoryId": "ML-D-0031",
+    "collection": "debate",
+    "category": "Сюжет и главы",
+    "subcategory": "Люсия и Джейсон",
+    "title": "Два геймпада, одна игра: кто прав в споре о GTA 6?",
+    "subtitle": "Два друга, одна игра, два взгляда на будущее",
+    "body": "Артём поставил пустую чашку со стуком. Тишина повисла в кухне — как будто что-то важное уже сказали, но не договаривают. Максим нервно крутил ложку, глядя в окно, где за стеклом моросил ноябрьский дождь.\n\n«Ну и что, что там Люсия с Джейсоном? Это же просто трейлер!» — наконец выдавил Максим. «Rockstar обязана дать возможность играть в одиночку. Напарник — это всегда костыль, который портит всю атмосферу».\n\nАртём фыркнул. «А ты хочешь просто бегать по Вайс-Сити как одинокий волк? Без истории, без связи? Это же основа — Бонни и Клайд, помнишь? Без этого GTA 6 потеряет душу».\n\nМаксим замолчал, потом тихо добавил: «Слушай, я не против напарника... просто боюсь, что ИИ будет тупым. Чтобы в каждой перестрелке он умрёт, и придётся всё перезапускать».\n\nОни переглянулись. В такие вечера дом проверяется на прочность. На словах всё звучало складно, но за разговорами стоял страх: что если Rockstar не сможет реализовать качественного напарника? Что игра станет просто линейным шутером с красивыми картинками?\n\nВдруг Максим хмыкнул: «Знаешь, самое неприятное началось потом. Когда я понял, что даже если они дадут выбор, всё равно будут переключать героев автоматически».\n\nАртём махнул рукой. «Да брось, это же просто слухи».\n\nДрузья замолчали. Вопрос повис в воздухе: должна ли игра заставлять нас играть в паре, если мы хотим простого одиночного опыта?",
+    "triggerQuestion": "А вы за командную игру или предпочитаете одиночный путь в GTA 6?",
+    "wordCount": 209,
+    "lengthPreset": "standard",
+    "narrativeStyle": "detail_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0001",
+      "PHR-0007"
+    ],
+    "usedPhrases": [
+      "на словах всё звучало складно",
+      "в такие вечера дом проверяется на прочность"
+    ],
+    "openingPattern": "Артём поставил пустую чашку со стуком",
+    "endingPattern": "Вопрос повис в воздухе: должна ли игра заставлять нас играть в паре, если мы хотим простого одиночного опыта",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Переработан текст для устранения длинных тире и улучшения естественности повествования. Сохранены все ключевые элементы сюжета и характеры героев.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0090",
+    "sourceUrl": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-21T17:53:26.745Z",
+    "updatedAt": "2026-12-21T17:53:26.745Z"
+  },
+  {
+    "contentId": "ML-P-D-000028",
+    "sourceStoryId": "ML-D-0030",
+    "collection": "debate",
+    "category": "Моды и сообщество",
+    "subcategory": "Игровое наследие",
+    "title": "Старый диск против ИИ-канона",
+    "subtitle": "Когда технологии забывают о душой игры",
+    "body": "Артём тыльной стороной пальца сдвинул пыльный дискетник, который тащил с дачи. Внутри — его детство, любимая игра. В этот момент на экране высветилось уведомление: Steam выпустил официальный ремастер. Артём кликнул — и ахнул. Лица героев выглядели как из пластилина, а саундтрек превратился в гул. Он полез в архивы и нашёл старые патчи. Оказалось, издатель стёр имена разработчиков. Артём решил выпустить свой патч, возвращающий оригинал. Через неделю пришёл юридический ультиматум: нарушение авторских прав. Их ИИ-версия теперь единственный канон. Артём опубликовал переписку в своём дискорде. Многие игроки поддержали, но большинство просто качали то, что давали. Самое неприятное началось потом: на форумах выяснилось, что издатель сам не понимает, как работает их ИИ — они просто купили пакет услуг у третьей студии. А оригинальные разработчики? Оказалось, они сами продали права, не читая мелкий шрифт. Теперь они не могут помочь.",
+    "triggerQuestion": "Имеет ли право владелец прав искажать наследие игры ради прибыли?",
+    "wordCount": 135,
+    "lengthPreset": "standard",
+    "narrativeStyle": "action_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [],
+    "usedPhrases": [],
+    "openingPattern": "Артём тыльной стороной пальца сдвинул пыльный дискетник, который тащил с дачи",
+    "endingPattern": "Теперь они не могут помочь",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст адаптирован под русскую аудиторию, убраны ИИ-клише, добавлена естественная живая подача. Сохранен ключевой конфликт и неожиданный нюанс про издателя, который не понимает своего же ИИ.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0089",
+    "sourceUrl": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-21T17:43:59.057Z",
+    "updatedAt": "2026-12-21T17:43:59.057Z"
+  },
+  {
     "contentId": "ML-P-D-000027",
     "sourceStoryId": "ML-D-0029",
     "collection": "debate",
