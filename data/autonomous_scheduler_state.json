@@ -1095,6 +1095,23 @@
   "totalPublishedToTelegram": 51,
   "runHistory": [
     {
+      "runId": "RUN-MXXMGP3V",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-21T18:42:21.595Z",
+      "finishedAt": "2026-12-21T18:42:21.595Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-21T19:53:49.633Z."
+    },
+    {
       "runId": "RUN-MXXKQA85",
       "kind": "publish",
       "mode": "github_actions",
@@ -1759,30 +1776,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
-    },
-    {
-      "runId": "RUN-MXUHHQ9R",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-19T13:55:35.519Z",
-      "finishedAt": "2026-12-19T13:59:53.138Z",
-      "ok": true,
-      "discovered": 12,
-      "uniqueAdded": 4,
-      "duplicates": 8,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0038 (debate): найдено 12, новых 4, дубликатов 8, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-21T17:43:08.464Z",
   "lastProductionRunAt": "2026-12-21T17:53:46.878Z",
   "lastProductionError": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1251 (line 5 column 22)",
-  "lastPublishRunAt": "2026-12-21T17:53:49.633Z",
+  "lastPublishRunAt": "2026-12-21T18:42:21.595Z",
   "nextScheduledPublishAt": "2026-12-21T19:53:49.633Z",
   "lastSuccessfulTelegramAt": "2026-12-21T17:53:49.633Z"
 }
