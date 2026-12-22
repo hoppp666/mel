@@ -117,14 +117,14 @@
     "publishedAt": "Sun, 20 Dec 2026 22:13:44 +0000",
     "discoveredAt": "2026-12-21T04:41:37.860Z",
     "contentFingerprint": ":496a090732cf838a",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0046",
     "researchId": "RES-D-0090",
-    "updatedAt": "2026-12-21T17:53:46.876Z",
+    "updatedAt": "2026-12-22T01:13:16.303Z",
     "storyId": "ML-D-0031",
-    "error": "Модель Gemini временно перегружена (503 UNAVAILABLE). Повторите запрос чуть позже. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)",
     "contentId": "ML-P-D-000029",
-    "publicationId": "PUB-D-000029"
+    "publicationId": "PUB-D-000029",
+    "telegramMessageId": 54
   },
   {
     "id": "REG-000356",
