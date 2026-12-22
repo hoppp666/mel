@@ -96,11 +96,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000033-ML-D-0035",
     "revisionHistory": [],
     "createdAt": "2026-12-22T19:00:15.550Z",
-    "updatedAt": "2026-12-22T19:00:15.550Z"
+    "updatedAt": "2026-12-22T21:15:43.314Z",
+    "telegramMessageId": 59,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-22T21:15:43.314Z"
   },
   {
     "publicationId": "PUB-D-000032",

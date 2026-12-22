@@ -1152,12 +1152,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-22T22:58:29.518Z",
   "publishedTodayDate": "2026-12-22",
-  "publishedTodayCount": 5,
+  "publishedTodayCount": 6,
   "totalDiscoveredMaterials": 333,
   "totalUniqueStoriesSaved": 19,
   "totalPublicationsCreated": 58,
-  "totalPublishedToTelegram": 56,
+  "totalPublishedToTelegram": 57,
   "runHistory": [
+    {
+      "runId": "RUN-MXZ7DT3Y",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-22T21:15:42.795Z",
+      "finishedAt": "2026-12-22T21:15:44.921Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000033 (message_id=59). ВК: Дублировано на стену ВК (post_id=102). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MXZ2Q1PF",
       "kind": "publish",
@@ -1826,30 +1843,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
-    },
-    {
-      "runId": "RUN-MXVBZ1BM",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-20T04:10:16.697Z",
-      "finishedAt": "2026-12-20T04:13:09.092Z",
-      "ok": true,
-      "discovered": 10,
-      "uniqueAdded": 4,
-      "duplicates": 6,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0041 (romantic): найдено 10, новых 4, дубликатов 6, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-22T18:58:29.503Z",
   "lastProductionRunAt": "2026-12-22T19:05:15.724Z",
   "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)",
-  "lastPublishRunAt": "2026-12-22T19:05:17.856Z",
-  "nextScheduledPublishAt": "2026-12-22T21:05:17.856Z",
-  "lastSuccessfulTelegramAt": "2026-12-22T19:05:17.856Z"
+  "lastPublishRunAt": "2026-12-22T21:15:44.921Z",
+  "nextScheduledPublishAt": "2026-12-22T23:15:44.921Z",
+  "lastSuccessfulTelegramAt": "2026-12-22T21:15:44.921Z"
 }
