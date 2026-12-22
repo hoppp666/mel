@@ -204,14 +204,14 @@
     "publishedAt": "Mon, 21 Dec 2026 23:11:07 +0000",
     "discoveredAt": "2026-12-22T01:59:48.654Z",
     "contentFingerprint": ":32470d4b7b2ee212",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0048",
     "researchId": "RES-D-0093",
-    "updatedAt": "2026-12-22T11:11:01.538Z",
+    "updatedAt": "2026-12-22T15:37:52.475Z",
     "storyId": "ML-D-0033",
-    "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)",
     "contentId": "ML-P-D-000031",
-    "publicationId": "PUB-D-000031"
+    "publicationId": "PUB-D-000031",
+    "telegramMessageId": 57
   },
   {
     "id": "REG-000363",
