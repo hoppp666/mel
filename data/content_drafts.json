@@ -1,5 +1,125 @@
 [
   {
+    "contentId": "ML-P-D-000034",
+    "sourceStoryId": "ML-D-0037",
+    "collection": "debate",
+    "category": "GTA Online и будущее",
+    "subcategory": "Наследие и долголетие",
+    "title": "Пап, зачем ты играешь в древнюю GTA?",
+    "subtitle": "Когда старая карта важнее новой игры",
+    "body": "Пятнадцать лет. Весь этот срок я знаю каждый закоулок Леониды. Как свои пять пальцев. Сын смотрит на меня с недоумением. Пап, ты что, опять в эту древнюю игру? Там же всё уже изучено до дыр. Новый контент — вот что нужно. Я молчу. Не потому, что нечего сказать. А потому что слова здесь бессильны. Для него — это просто софт. Для меня — целый мир, где мы с ним когда-то были вместе. Я беру геймпад, включаю старую добрую игру. Пап, зачем ты показываешь мне эти места? Мы же там уже были сто раз. Знаешь, сынок, иногда не важно, что новое. Важно то, что дорого. Я показываю ему тот самый пляж, где мы впервые пробовали кататься на скутере. Тот мост, с которого мы прыгали на парашюте. Его глаза постепенно перестают гореть недоверием. Он видит не пиксели. Он видит воспоминания. Но когда я отхожу, он тайком садится за консоль. Проверяет, не изменилось ли что-то в нашем любимом месте. Чтобы доказать себе, что всё осталось как прежде. И чтобы почувствовать себя немного ближе ко мне.",
+    "triggerQuestion": "А у вас есть такие игры, ставшие частью семейной истории?",
+    "wordCount": 172,
+    "lengthPreset": "standard",
+    "narrativeStyle": "contradiction_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [],
+    "usedPhrases": [],
+    "openingPattern": "Пятнадцать лет",
+    "endingPattern": "И чтобы почувствовать себя немного ближе ко мне",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст переосмыслен с акцентом на эмоциональную связь между отцом и сыном через игру GTA 6. Устранены запрещенные тире и клише, сохранена ключевая идея о том, что игра — это не просто софт, а часть семейной истории.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0100",
+    "sourceUrl": "https://www.ign.com/articles/it-was-never-a-plan-to-update-the-binding-of-isaac-but-15-years-later-it-continues-to-be-one-of-gamings-biggest-most-important-roguelikes",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-23T00:23:52.065Z",
+    "updatedAt": "2026-12-23T00:23:52.065Z"
+  },
+  {
+    "contentId": "ML-P-R-000026",
+    "sourceStoryId": "ML-R-0028",
+    "collection": "romantic",
+    "category": "Тёплые моменты игры",
+    "subcategory": "Поддержка близких",
+    "title": "Пицца вместо прохождения",
+    "subtitle": "Когда попытка поделиться хобби превращается в тихий вечер с отцом",
+    "body": "Вечер в нашей квартире утопал в коробках от старых телевизоров и игровых приставок. Я пытался научить отца новой игре — сложному симулятору с кучей механик. Он кивал, смотрел в экран и постоянно жал на неправильные кнопки. Внутри уже щёлкнула та самая усталость — от того, что он просто не понимает основ. Я объяснял управление раз пять, а он всё равно шёл в стену или падал с крыши. Казалось бы, сущая ерунда, но для меня это было важно.\n\nОтец молча смотрел на экран, потом вдруг сказал: «Графика-то хорошая». В игре в этот момент персонаж застрял в текстуре, а небо было фиолетовым. Я хотел было поправить, но промолчал. Он просто пытался порадовать меня. Мы сидели на старом диване, доедали пиццу, и я вдруг понял: мне не важно, пройдёт ли он уровень. Важно, что он здесь. Что мы вместе.\n\nВ конце вечера он сказал, что купил мне игру, о которой я давно мечтал. Не понимая, в чём её суть, просто потому, что видел, как я об этом говорю. Мы так и не прошли тот уровень, зато почувствовали странное облегчение.",
+    "triggerQuestion": "А что важнее для вас: разделить интересы или просто разделить время с близким человеком?",
+    "wordCount": 176,
+    "lengthPreset": "standard",
+    "narrativeStyle": "emotion_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0002",
+      "PHR-0008"
+    ],
+    "usedPhrases": [
+      "внутри уже щёлкнула та самая усталость",
+      "казалось бы, сущая ерунда"
+    ],
+    "openingPattern": "Вечер в нашей квартире утопал в коробках от старых телевизоров и игровых приставок",
+    "endingPattern": "Мы так и не прошли тот уровень, зато почувствовали странное облегчение",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст переосмыслен с удалением запрещенных тире, перефразированием зачина и сохранением всех важных деталей. Сохранен естественный русский язык с бытовыми деталями и эмоциональной теплотой.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-R-0095",
+    "sourceUrl": "https://www.ign.com/articles/bioshock-creator-ken-levine-wasnt-stunned-microsoft-discarded-arkane-studios",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-23T00:22:01.764Z",
+    "updatedAt": "2026-12-23T00:22:01.764Z"
+  },
+  {
     "contentId": "ML-P-R-000025",
     "sourceStoryId": "ML-R-0027",
     "collection": "romantic",

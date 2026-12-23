@@ -1,5 +1,109 @@
 [
   {
+    "publicationId": "PUB-D-000034",
+    "sourceDraftId": "ML-P-D-000034",
+    "sourceStoryId": "ML-D-0037",
+    "researchId": "RES-D-0100",
+    "sourceUrl": "https://www.ign.com/articles/it-was-never-a-plan-to-update-the-binding-of-isaac-but-15-years-later-it-continues-to-be-one-of-gamings-biggest-most-important-roguelikes",
+    "collection": "debate",
+    "category": "GTA Online и будущее",
+    "subcategory": "Наследие и долголетие",
+    "title": "Пап, зачем ты играешь в древнюю GTA?",
+    "alternativeTitles": [],
+    "teaser": "Когда старая карта важнее новой игры",
+    "body": "Пятнадцать лет. Весь этот срок я знаю каждый закоулок Леониды. Как свои пять пальцев. Сын смотрит на меня с недоумением. Пап, ты что, опять в эту древнюю игру? Там же всё уже изучено до дыр. Новый контент — вот что нужно. Я молчу. Не потому, что нечего сказать. А потому что слова здесь бессильны. Для него — это просто софт. Для меня — целый мир, где мы с ним когда-то были вместе. Я беру геймпад, включаю старую добрую игру. Пап, зачем ты показываешь мне эти места? Мы же там уже были сто раз. Знаешь, сынок, иногда не важно, что новое. Важно то, что дорого. Я показываю ему тот самый пляж, где мы впервые пробовали кататься на скутере. Тот мост, с которого мы прыгали на парашюте. Его глаза постепенно перестают гореть недоверием. Он видит не пиксели. Он видит воспоминания. Но когда я отхожу, он тайком садится за консоль. Проверяет, не изменилось ли что-то в нашем любимом месте. Чтобы доказать себе, что всё осталось как прежде. И чтобы почувствовать себя немного ближе ко мне.",
+    "closingQuestion": "А у вас есть такие игры, ставшие частью семейной истории?",
+    "hashtags": [
+      "#gta",
+      "#gta_online",
+      "#rockstar",
+      "#воспоминания",
+      "#семейные_ценности"
+    ],
+    "hasImageAttachment": false,
+    "totalChars": 1141,
+    "remainingChars": 2659,
+    "exceedsTelegramLimit": false,
+    "firstSentenceLength": 36,
+    "seoNotes": "Подготовлено автономным планировщиком GTA6_DEBATES",
+    "seoKeywords": [
+      "традиция",
+      "GTA 6",
+      "поколения",
+      "стабильность",
+      "ностальгия"
+    ],
+    "editorialChecks": {
+      "overallScore": 86,
+      "headlineOk": true,
+      "spellingOk": true,
+      "noRepetitionOk": true,
+      "logicOk": false,
+      "styleOk": true,
+      "hashtagsOk": true,
+      "sourceMatchOk": true,
+      "notes": [
+        "Разбейте текст минимум на 2 содержательных абзаца (от 200 символов)."
+      ]
+    },
+    "status": "ready",
+    "idempotencyKey": "PUB-D-000034-ML-D-0037",
+    "revisionHistory": [],
+    "createdAt": "2026-12-23T00:23:52.098Z",
+    "updatedAt": "2026-12-23T00:23:52.098Z"
+  },
+  {
+    "publicationId": "PUB-R-000026",
+    "sourceDraftId": "ML-P-R-000026",
+    "sourceStoryId": "ML-R-0028",
+    "researchId": "RES-R-0095",
+    "sourceUrl": "https://www.ign.com/articles/bioshock-creator-ken-levine-wasnt-stunned-microsoft-discarded-arkane-studios",
+    "collection": "romantic",
+    "category": "Тёплые моменты игры",
+    "subcategory": "Поддержка близких",
+    "title": "Пицца вместо прохождения",
+    "alternativeTitles": [],
+    "teaser": "Когда попытка поделиться хобби превращается в тихий вечер с отцом",
+    "body": "Вечер в нашей квартире утопал в коробках от старых телевизоров и игровых приставок. Я пытался научить отца новой игре — сложному симулятору с кучей механик. Он кивал, смотрел в экран и постоянно жал на неправильные кнопки. Внутри уже щёлкнула та самая усталость — от того, что он просто не понимает основ. Я объяснял управление раз пять, а он всё равно шёл в стену или падал с крыши. Казалось бы, сущая ерунда, но для меня это было важно.\n\nОтец молча смотрел на экран, потом вдруг сказал: «Графика-то хорошая». В игре в этот момент персонаж застрял в текстуре, а небо было фиолетовым. Я хотел было поправить, но промолчал. Он просто пытался порадовать меня. Мы сидели на старом диване, доедали пиццу, и я вдруг понял: мне не важно, пройдёт ли он уровень. Важно, что он здесь. Что мы вместе.\n\nВ конце вечера он сказал, что купил мне игру, о которой я давно мечтал. Не понимая, в чём её суть, просто потому, что видел, как я об этом говорю. Мы так и не прошли тот уровень, зато почувствовали странное облегчение.",
+    "closingQuestion": "А что важнее для вас: разделить интересы или просто разделить время с близким человеком?",
+    "hashtags": [
+      "#семья",
+      "#вечер",
+      "#игры",
+      "#понимание",
+      "#диван"
+    ],
+    "hasImageAttachment": false,
+    "totalChars": 1166,
+    "remainingChars": 2634,
+    "exceedsTelegramLimit": false,
+    "firstSentenceLength": 25,
+    "seoNotes": "Подготовлено автономным планировщиком GTA6_DEBATES",
+    "seoKeywords": [
+      "семья",
+      "вечер",
+      "игры",
+      "понимание",
+      "диван"
+    ],
+    "editorialChecks": {
+      "overallScore": 100,
+      "headlineOk": true,
+      "spellingOk": true,
+      "noRepetitionOk": true,
+      "logicOk": true,
+      "styleOk": true,
+      "hashtagsOk": true,
+      "sourceMatchOk": true,
+      "notes": []
+    },
+    "status": "ready",
+    "idempotencyKey": "PUB-R-000026-ML-R-0028",
+    "revisionHistory": [],
+    "createdAt": "2026-12-23T00:22:01.798Z",
+    "updatedAt": "2026-12-23T00:22:01.798Z"
+  },
+  {
     "publicationId": "PUB-R-000025",
     "sourceDraftId": "ML-P-R-000025",
     "sourceStoryId": "ML-R-0027",
@@ -45,11 +149,14 @@
         "Разбейте текст минимум на 2 содержательных абзаца (от 200 символов)."
       ]
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-R-000025-ML-R-0027",
     "revisionHistory": [],
     "createdAt": "2026-12-22T19:03:00.065Z",
-    "updatedAt": "2026-12-22T19:03:00.065Z"
+    "updatedAt": "2026-12-23T00:24:00.271Z",
+    "telegramMessageId": 60,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-23T00:24:00.271Z"
   },
   {
     "publicationId": "PUB-D-000033",
