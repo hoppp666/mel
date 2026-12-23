@@ -1179,6 +1179,23 @@
   "totalPublishedToTelegram": 58,
   "runHistory": [
     {
+      "runId": "RUN-MXZGNXDZ",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-23T01:35:33.575Z",
+      "finishedAt": "2026-12-23T01:35:33.575Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-23T02:24:01.214Z."
+    },
+    {
       "runId": "RUN-MXZE3XDU",
       "kind": "publish",
       "mode": "github_actions",
@@ -1847,30 +1864,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
-    },
-    {
-      "runId": "RUN-MXVXC7LR",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-20T14:09:57.983Z",
-      "finishedAt": "2026-12-20T14:11:15.694Z",
-      "ok": true,
-      "discovered": 12,
-      "uniqueAdded": 4,
-      "duplicates": 8,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0042 (debate): найдено 12, новых 4, дубликатов 8, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-23T00:17:22.295Z",
   "lastProductionRunAt": "2026-12-23T00:23:59.624Z",
   "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: Таймаут запроса к Z.ai (40с)",
-  "lastPublishRunAt": "2026-12-23T00:24:01.214Z",
+  "lastPublishRunAt": "2026-12-23T01:35:33.575Z",
   "nextScheduledPublishAt": "2026-12-23T02:24:01.214Z",
   "lastSuccessfulTelegramAt": "2026-12-23T00:24:01.214Z"
 }
