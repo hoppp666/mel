@@ -1172,12 +1172,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-23T04:17:22.319Z",
   "publishedTodayDate": "2026-12-23",
-  "publishedTodayCount": 1,
+  "publishedTodayCount": 2,
   "totalDiscoveredMaterials": 337,
   "totalUniqueStoriesSaved": 23,
   "totalPublicationsCreated": 60,
-  "totalPublishedToTelegram": 58,
+  "totalPublishedToTelegram": 59,
   "runHistory": [
+    {
+      "runId": "RUN-MXZVDMT3",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-23T08:27:25.800Z",
+      "finishedAt": "2026-12-23T08:27:27.539Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-R-000026 (message_id=61). ВК: Дублировано на стену ВК (post_id=104). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MXZGNXDZ",
       "kind": "publish",
@@ -1847,30 +1864,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "В очереди нет готовых публикаций (status=ready/scheduled, <=3800 симв.)."
-    },
-    {
-      "runId": "RUN-MXVXC7LY",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-20T14:11:15.712Z",
-      "finishedAt": "2026-12-20T14:11:15.718Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-23T00:17:22.295Z",
   "lastProductionRunAt": "2026-12-23T00:23:59.624Z",
   "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: Таймаут запроса к Z.ai (40с)",
-  "lastPublishRunAt": "2026-12-23T01:35:33.575Z",
-  "nextScheduledPublishAt": "2026-12-23T02:24:01.214Z",
-  "lastSuccessfulTelegramAt": "2026-12-23T00:24:01.214Z"
+  "lastPublishRunAt": "2026-12-23T08:27:27.539Z",
+  "nextScheduledPublishAt": "2026-12-23T10:27:27.539Z",
+  "lastSuccessfulTelegramAt": "2026-12-23T08:27:27.539Z"
 }

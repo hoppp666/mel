@@ -393,13 +393,14 @@
     "publishedAt": "Mon, 21 Dec 2026 15:05:00 +0000",
     "discoveredAt": "2026-12-21T17:42:38.072Z",
     "contentFingerprint": ":6b274c4088aadab6",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0047",
     "researchId": "RES-R-0095",
-    "updatedAt": "2026-12-23T00:22:21.904Z",
+    "updatedAt": "2026-12-23T08:27:27.539Z",
     "storyId": "ML-R-0028",
     "contentId": "ML-P-R-000026",
-    "publicationId": "PUB-R-000026"
+    "publicationId": "PUB-R-000026",
+    "telegramMessageId": 61
   },
   {
     "id": "REG-000361",
