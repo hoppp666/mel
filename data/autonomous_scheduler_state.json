@@ -1196,12 +1196,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-23T15:16:51.434Z",
   "publishedTodayDate": "2026-12-23",
-  "publishedTodayCount": 2,
+  "publishedTodayCount": 3,
   "totalDiscoveredMaterials": 345,
   "totalUniqueStoriesSaved": 26,
   "totalPublicationsCreated": 63,
-  "totalPublishedToTelegram": 59,
+  "totalPublishedToTelegram": 60,
   "runHistory": [
+    {
+      "runId": "RUN-MY0BG68W",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-23T15:57:18.541Z",
+      "finishedAt": "2026-12-23T15:57:19.900Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000035 (message_id=62). ВК: Дублировано на стену ВК (post_id=105). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MY01N77V",
       "kind": "publish",
@@ -1872,30 +1889,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Нет свободных подтверждённых сюжетов для новой генерации."
-    },
-    {
-      "runId": "RUN-MXW913DI",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-20T19:32:04.723Z",
-      "finishedAt": "2026-12-20T19:38:32.390Z",
-      "ok": true,
-      "discovered": 11,
-      "uniqueAdded": 4,
-      "duplicates": 7,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0043 (romantic): найдено 11, новых 4, дубликатов 7, проанализировано 4, в базу сюжетов 0."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-23T11:16:51.412Z",
   "lastProductionRunAt": "2026-12-23T11:22:51.141Z",
-  "lastPublishRunAt": "2026-12-23T11:22:51.591Z",
-  "nextScheduledPublishAt": "2026-12-23T10:27:27.539Z",
-  "lastSuccessfulTelegramAt": "2026-12-23T08:27:27.539Z",
-  "lastPublishError": "Сбой отправки в Telegram: fetch failed"
+  "lastPublishRunAt": "2026-12-23T15:57:19.900Z",
+  "nextScheduledPublishAt": "2026-12-23T17:57:19.900Z",
+  "lastSuccessfulTelegramAt": "2026-12-23T15:57:19.900Z"
 }
