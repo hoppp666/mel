@@ -1243,6 +1243,23 @@
   "totalPublishedToTelegram": 63,
   "runHistory": [
     {
+      "runId": "RUN-MY0WDR41",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-24T01:43:18.913Z",
+      "finishedAt": "2026-12-24T01:43:18.913Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-24T02:05:44.429Z."
+    },
+    {
       "runId": "RUN-MY0SW9RL",
       "kind": "publish",
       "mode": "github_actions",
@@ -1911,30 +1928,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-21T00:43:22.067Z."
-    },
-    {
-      "runId": "RUN-MXWGPGQE",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-20T23:11:28.475Z",
-      "finishedAt": "2026-12-20T23:13:26.774Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 1,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 2, создано публикаций: 1.",
-      "error": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1231 (line 5 column 22)"
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-24T00:01:49.356Z",
   "lastProductionRunAt": "2026-12-24T00:05:43.197Z",
-  "lastPublishRunAt": "2026-12-24T00:05:44.429Z",
+  "lastPublishRunAt": "2026-12-24T01:43:18.913Z",
   "nextScheduledPublishAt": "2026-12-24T02:05:44.429Z",
   "lastSuccessfulTelegramAt": "2026-12-24T00:05:44.429Z"
 }
