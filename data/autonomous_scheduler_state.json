@@ -1342,12 +1342,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-25T09:46:27.564Z",
   "publishedTodayDate": "2026-12-25",
-  "publishedTodayCount": 2,
+  "publishedTodayCount": 3,
   "totalDiscoveredMaterials": 395,
   "totalUniqueStoriesSaved": 45,
   "totalPublicationsCreated": 81,
-  "totalPublishedToTelegram": 70,
+  "totalPublishedToTelegram": 71,
   "runHistory": [
+    {
+      "runId": "RUN-MY2QSO94",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-25T08:42:28.269Z",
+      "finishedAt": "2026-12-25T08:42:29.698Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000042 (message_id=73). ВК: Дублировано на стену ВК (post_id=116). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MY2KN17P",
       "kind": "publish",
@@ -2013,30 +2030,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000024 (message_id=56). ВК: Дублировано на стену ВК (post_id=99). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MXYLVL4Y",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-22T11:09:57.214Z",
-      "finishedAt": "2026-12-22T11:13:42.850Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 2,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
-      "error": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1282 (line 5 column 22)"
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-25T05:46:27.550Z",
   "lastProductionRunAt": "2026-12-25T05:50:06.728Z",
-  "lastPublishRunAt": "2026-12-25T05:50:08.867Z",
-  "nextScheduledPublishAt": "2026-12-25T07:50:08.867Z",
-  "lastSuccessfulTelegramAt": "2026-12-25T05:50:08.867Z"
+  "lastPublishRunAt": "2026-12-25T08:42:29.698Z",
+  "nextScheduledPublishAt": "2026-12-25T10:42:29.698Z",
+  "lastSuccessfulTelegramAt": "2026-12-25T08:42:29.698Z"
 }

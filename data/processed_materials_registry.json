@@ -747,13 +747,14 @@
     "publishedAt": "Wed, 23 Dec 2026 20:45:25 +0000",
     "discoveredAt": "2026-12-24T00:01:42.003Z",
     "contentFingerprint": ":b9522abe1122f679",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0054",
     "researchId": "RES-D-0108",
-    "updatedAt": "2026-12-24T11:21:41.776Z",
+    "updatedAt": "2026-12-25T08:42:29.698Z",
     "storyId": "ML-D-0044",
     "contentId": "ML-P-D-000042",
-    "publicationId": "PUB-D-000042"
+    "publicationId": "PUB-D-000042",
+    "telegramMessageId": 73
   },
   {
     "id": "REG-000398",
