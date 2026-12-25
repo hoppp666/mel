@@ -1321,6 +1321,23 @@
   "totalPublishedToTelegram": 69,
   "runHistory": [
     {
+      "runId": "RUN-MY2BJCUK",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-25T01:35:20.779Z",
+      "finishedAt": "2026-12-25T01:35:20.780Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-25T02:02:39.336Z."
+    },
+    {
       "runId": "RUN-MY2885M4",
       "kind": "publish",
       "mode": "github_actions",
@@ -1986,30 +2003,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-22T03:13:16.303Z."
-    },
-    {
-      "runId": "RUN-MXY2BCY2",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-22T02:00:35.661Z",
-      "finishedAt": "2026-12-22T02:06:06.410Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 2,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
-      "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)"
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-24T23:59:37.661Z",
   "lastProductionRunAt": "2026-12-25T00:02:37.897Z",
-  "lastPublishRunAt": "2026-12-25T00:02:39.336Z",
+  "lastPublishRunAt": "2026-12-25T01:35:20.780Z",
   "nextScheduledPublishAt": "2026-12-25T02:02:39.336Z",
   "lastSuccessfulTelegramAt": "2026-12-25T00:02:39.336Z"
 }
