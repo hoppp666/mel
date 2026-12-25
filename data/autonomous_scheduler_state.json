@@ -1408,6 +1408,23 @@
   "totalPublishedToTelegram": 73,
   "runHistory": [
     {
+      "runId": "RUN-MY3I4O39",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-25T21:27:38.996Z",
+      "finishedAt": "2026-12-25T21:27:38.997Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-25T23:18:30.256Z."
+    },
+    {
       "runId": "RUN-MY3HSWOI",
       "kind": "publish",
       "mode": "github_actions",
@@ -2070,30 +2087,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000025 (message_id=60). ВК: Дублировано на стену ВК (post_id=103). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MXZE3W5K",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-23T00:17:22.320Z",
-      "finishedAt": "2026-12-23T00:23:59.624Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 2,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
-      "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: Таймаут запроса к Z.ai (40с)"
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-25T21:16:02.935Z",
   "lastProductionRunAt": "2026-12-25T21:18:28.521Z",
-  "lastPublishRunAt": "2026-12-25T21:18:30.256Z",
+  "lastPublishRunAt": "2026-12-25T21:27:38.997Z",
   "nextScheduledPublishAt": "2026-12-25T23:18:30.256Z",
   "lastSuccessfulTelegramAt": "2026-12-25T21:18:30.256Z"
 }
