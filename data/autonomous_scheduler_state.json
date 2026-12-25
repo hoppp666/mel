@@ -1380,6 +1380,23 @@
   "totalPublishedToTelegram": 72,
   "runHistory": [
     {
+      "runId": "RUN-MY373Y9K",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-25T16:19:09.751Z",
+      "finishedAt": "2026-12-25T16:19:09.752Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-25T17:41:29.670Z."
+    },
+    {
       "runId": "RUN-MY35RIDN",
       "kind": "publish",
       "mode": "github_actions",
@@ -2043,30 +2060,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-D-000032 (message_id=58). ВК: Дублировано на стену ВК (post_id=101). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MXZ2Q024",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-22T18:58:29.519Z",
-      "finishedAt": "2026-12-22T19:05:15.724Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 2,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
-      "error": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)"
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-25T15:36:33.241Z",
   "lastProductionRunAt": "2026-12-25T15:41:27.803Z",
-  "lastPublishRunAt": "2026-12-25T15:41:29.670Z",
+  "lastPublishRunAt": "2026-12-25T16:19:09.752Z",
   "nextScheduledPublishAt": "2026-12-25T17:41:29.670Z",
   "lastSuccessfulTelegramAt": "2026-12-25T15:41:29.670Z"
 }
