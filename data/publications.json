@@ -672,11 +672,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000044-ML-D-0046",
     "revisionHistory": [],
     "createdAt": "2026-12-24T18:36:33.418Z",
-    "updatedAt": "2026-12-24T18:36:33.418Z"
+    "updatedAt": "2026-12-26T01:34:17.000Z",
+    "telegramMessageId": 76,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-26T01:34:17.000Z"
   },
   {
     "publicationId": "PUB-R-000031",

@@ -921,13 +921,14 @@
     "publishedAt": "Thu, 24 Dec 2026 18:03:33 +0000",
     "discoveredAt": "2026-12-24T18:28:17.440Z",
     "contentFingerprint": ":dfbdb9ac37a3ed7e",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0056",
     "researchId": "RES-D-0110",
-    "updatedAt": "2026-12-24T18:36:36.190Z",
+    "updatedAt": "2026-12-26T01:34:18.710Z",
     "storyId": "ML-D-0046",
     "contentId": "ML-P-D-000044",
-    "publicationId": "PUB-D-000044"
+    "publicationId": "PUB-D-000044",
+    "telegramMessageId": 76
   },
   {
     "id": "REG-000415",
