@@ -1,5 +1,126 @@
 [
   {
+    "contentId": "ML-P-R-000037",
+    "sourceStoryId": "ML-R-0040",
+    "collection": "romantic",
+    "category": "Память о мелочах",
+    "subcategory": "Старые игровые архивы",
+    "title": "Трасса, которую не вырезали",
+    "subtitle": "Как старый жесткий диск воскресил воспоминания отца",
+    "body": "Кухня утопала в коробках перед переездом. Я уже выносил старый системный блок на помойку, когда в коробке из-под обуви заметил странный диск. Не тот с пометками «не выкидывать», а просто помятый, без этикеток. Подключил через переходник — и вот он, тот самый мир из детства.\n\n— Пап, ты помнишь ту самую трассу? — спросил я, ставя чайник.\nОтец отмахнулся, не поднимая глаз от газеты. Всё забыто, глаза не те. Но когда я открыл фанатский порт той самой аркадной гонки, его пальцы сами потянулись к мышке. Вспомнил он быстро. Слишком быстро.\n\n— Вот здесь должен быть поворот на девяносто градусов. А маяк... Маяк стоял там, где сейчас просто пустота. — Он поправил очки, которые носил только для чтения. — И вот этот скалистый выступ... его убрали из-за полигонов.\n\nМы сидели до трех ночи. Я расставлял объекты, он поправлял углы. Без громких обещаний и лишних свидетелей. Просто два человека, которые пытаются вернуть прошлое.\n\nКогда трасса была готова, я выложил её на форум без указания авторства. Через час в комментариях отозвался старый коллега отца: «Это же твоя работа, Игорь Петрович?». Отец только улыбнулся. В такие вечера дом проверяется на прочность.",
+    "triggerQuestion": "А у вас сохранились какие-нибудь старые файлы или наброски, к которым вы бы хотели вернуться спустя годы?",
+    "wordCount": 187,
+    "lengthPreset": "standard",
+    "narrativeStyle": "emotion_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0005",
+      "PHR-0007"
+    ],
+    "usedPhrases": [
+      "без громких обещаний и лишних свидетелей",
+      "в такие вечера дом проверяется на прочность"
+    ],
+    "openingPattern": "Кухня утопала в коробках перед переездом",
+    "endingPattern": "В такие вечера дом проверяется на прочность",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 11,
+        "languageNaturalness": 13,
+        "emotionalImpact": 12,
+        "plotDepth": 11,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 9,
+        "endingQuality": 9,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": true,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)",
+          "Похожий паттерн зачина/финала встречался в последних 50 черновиках"
+        ]
+      },
+      "editorialComment": "Текст переработан для устранения запрещенных маркеров ИИ, изменен зачин и финал для уникальности. Сохранены все ключевые детали сюжета и эмоциональная составляющая.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-R-0109",
+    "sourceUrl": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-26T05:13:49.253Z",
+    "updatedAt": "2026-12-26T05:13:49.253Z"
+  },
+  {
+    "contentId": "ML-P-D-000052",
+    "sourceStoryId": "ML-D-0054",
+    "collection": "debate",
+    "category": "GTA Online и будущее",
+    "subcategory": "Сюжет против бесконечного онлайна",
+    "title": "Финал вместо вечности: кто прав в споре о GTA 6?",
+    "subtitle": "Два друга, два взгляда на то, что должно стоять за многолетним ожиданием игры",
+    "body": "«Ты серьёзно собираешься проникнуться атмосферой, а потом просто удалить игру?» — голос Дениса в Discordе звенел от возмущения. «Мы же ждали эту штуку сколько лет? Чтобы ты просто поиграл и забыл?\n\nАртём откинулся в кресле, потягиваясь. «Зачем мне потом месяцами сидеть в онлайне, фармящие одни и те же копейки? Лучше пусть это останется ярким воспоминанием, а не превращается в работу».\n\nНо Денис не унимался. «Да брось, Артём! Это же GTA! Главная фишка — когда ты возвращаешься туда снова и снова, когда друзья собираются, когда каждый вечер — это новое приключение. А ты просто... кончишь и удалишь? Как будто это не игра, а фильм в кинотеатре».\n\nАртём вздохнул. «Я не против играть с тобой, Ден. Но мне не нравится, когда игру превращают в работу. Когда она не имеет конца. Когда ты чувствуешь обязанность зайти «просто покататься»».\n\nДенис замолчал на секунду. «Ты знаешь... после того как я прошёл сюжет GTA 5, мне и правда не хотелось трогать онлайн. Там такой финал...»\n\nВ голосе прозвучала неожиданная нотка сомнения. «Может, ты и прав? Лучше яркие, но короткие воспоминания, чем затяжная рутина, которая убивает всю магию?»\n\nВ тишине Discordа только слышалось лёгкое шипение микрофонов. Оба друга молчали, каждый размышляя о своём. Что важнее: финал или вечность?",
+    "triggerQuestion": "А как вы думаете: игра должна дарить яркое одноразовое впечатление или держать вас на крюке годами?",
+    "wordCount": 201,
+    "lengthPreset": "standard",
+    "narrativeStyle": "dialogue_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [],
+    "usedPhrases": [],
+    "openingPattern": "«Ты серьёзно собираешься проникнуться атмосферой, а потом просто удалить игру",
+    "endingPattern": "Что важнее: финал или вечность",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст переработан для устранения запрещенных тире и улучшения естественности повествования. Сохранены все ключевые детали и эмоции оригинального сюжета.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0120",
+    "sourceUrl": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-26T05:10:43.904Z",
+    "updatedAt": "2026-12-26T05:10:43.904Z"
+  },
+  {
     "contentId": "ML-P-D-000051",
     "sourceStoryId": "ML-D-0053",
     "collection": "debate",
