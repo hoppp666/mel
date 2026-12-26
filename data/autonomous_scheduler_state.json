@@ -1429,12 +1429,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-27T00:00:52.387Z",
   "publishedTodayDate": "2026-12-26",
-  "publishedTodayCount": 5,
+  "publishedTodayCount": 6,
   "totalDiscoveredMaterials": 470,
   "totalUniqueStoriesSaved": 54,
   "totalPublicationsCreated": 93,
-  "totalPublishedToTelegram": 78,
+  "totalPublishedToTelegram": 79,
   "runHistory": [
+    {
+      "runId": "RUN-MY51T5LY",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-26T23:26:19.074Z",
+      "finishedAt": "2026-12-26T23:26:20.319Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-R-000034 (message_id=82). ВК: Дублировано на стену ВК (post_id=125). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MY4UO6I6",
       "kind": "publish",
@@ -2100,30 +2117,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-D-000037 (message_id=65). ВК: Дублировано на стену ВК (post_id=108). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MY0SW8T9",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-24T00:01:49.374Z",
-      "finishedAt": "2026-12-24T00:05:43.197Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 3,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-26T20:00:52.371Z",
   "lastProductionRunAt": "2026-12-26T20:06:30.875Z",
   "lastProductionError": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1441 (line 5 column 22)",
-  "lastPublishRunAt": "2026-12-26T20:06:30.894Z",
-  "nextScheduledPublishAt": "2026-12-26T21:34:54.831Z",
-  "lastSuccessfulTelegramAt": "2026-12-26T19:34:54.831Z"
+  "lastPublishRunAt": "2026-12-26T23:26:20.319Z",
+  "nextScheduledPublishAt": "2026-12-27T01:26:20.319Z",
+  "lastSuccessfulTelegramAt": "2026-12-26T23:26:20.319Z"
 }
