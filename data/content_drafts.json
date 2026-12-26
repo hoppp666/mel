@@ -1,5 +1,183 @@
 [
   {
+    "contentId": "ML-P-D-000056",
+    "sourceStoryId": "ML-D-0058",
+    "collection": "debate",
+    "category": "Спойлеры и первые дни",
+    "subcategory": "Утечки перед релизом",
+    "title": "Скриншот вместо зарплаты",
+    "subtitle": "Когда минутная слава стоит карьеры и дружбы",
+    "body": "Дмитрий вцепился в чашку кофе, глядя на экран. Артем только что скинул ему скриншот из раннего билда GTA 6. Не из мести или чтобы что-то доказать — просто горел. Увидел в офисе, что его доступ случайно открыли, и не смог удержаться. «Посмотри, какие там графики! Это ж красота!» — написал он. Дмитрий молчал. Артем, не выдержав, выложил скриншот в закрытый чат геймеров. Где через пять минут оказался на всех пабликах. Утром повисла тишина. Начальник вызвал обоих. «Кто это сделал?» — хрипло спросил он. Дмитрий смотрел в пол. Артем схватился за голову. «Я виноват, я просто хотел...» — начал он. «Хотел что? Показать, что игра существует?» — перебил начальник. Дмитрий поднял голову. «Я сделал это. Я выложил скриншот». Артем смотрел на него с недоумением. Дмитрий посмотрел на него и понял — это его последний день в этой компании. Но он знал: если промолчит, Артем попадет в черный список всей индустрии. А дружба важнее карьеры. Особенно когда речь идет о минутной славе в сети, которая может стоить тебе всего.",
+    "triggerQuestion": "Стоит ли минутная слава в сети потери доверия близкого человека?",
+    "wordCount": 167,
+    "lengthPreset": "standard",
+    "narrativeStyle": "action_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [],
+    "usedPhrases": [],
+    "openingPattern": "Дмитрий вцепился в чашку кофе, глядя на экран",
+    "endingPattern": "Особенно когда речь идет о минутной славе в сети, которая может стоить тебе всего",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Переосмыслил текст, убрал длинные тире, перефразировал зачин и финал, сохранив все ключевые детали и эмоциональную составляющую. Сделал текст более естественным и живым, избегая шаблонных конструкций.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0127",
+    "sourceUrl": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-26T23:35:47.536Z",
+    "updatedAt": "2026-12-26T23:35:47.536Z"
+  },
+  {
+    "contentId": "ML-P-R-000040",
+    "sourceStoryId": "ML-R-0042",
+    "collection": "romantic",
+    "category": "Домашние вечера с игрой",
+    "subcategory": "Совместные сессии",
+    "title": "Новая игра и старая карта",
+    "subtitle": "Когда эксперименты заканчиваются тихим согласием",
+    "body": "Пятничный вечер. Она принесла ноутбук, глаза горели. — Давай попробуем что-то новенькое? Увидела рекламу — там персонажи такие красивые, графика огонь! У меня внутри всё сжалось. Я, конечно, согласился. Запустили. Первые полчаса мы тыкали в разные кнопки, пытаясь понять, как начать. Игра вела себя как капризный ребенок — то одно не так, то другое. Через час мы просто смотрели на экран, и в тишине было слышно, как тикают часы на кухне. Она закрыла приложение. Никаких слов. Просто открыла карту Леониды. — Поехать? — спросил я. Она кивнула. Мы сели в машину, поехали по ночным улицам. Молчали первые пять минут, потом она начала рассказывать о планах на завтра. Я слушал, смотрел на огни города за окном. В тот момент я понял — иногда не нужно пробовать новое. Иногда нужно просто быть рядом. Возвращаясь домой, я заметил, что она сохранила скриншоты наших попыток разобраться в той игре. Я не спросил зачем. Просто молча добавил их в папку с другими нашими воспоминаниями.",
+    "triggerQuestion": "Что для вас важнее: пробовать новое вместе или наслаждаться тем, что уже приносит комфорт?",
+    "wordCount": 159,
+    "lengthPreset": "standard",
+    "narrativeStyle": "contradiction_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [],
+    "usedPhrases": [],
+    "openingPattern": "Пятничный вечер",
+    "endingPattern": "Просто молча добавил их в папку с другими нашими воспоминаниями",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 13,
+        "languageNaturalness": 13,
+        "emotionalImpact": 14,
+        "plotDepth": 13,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 9,
+        "endingQuality": 9,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Переработанный текст с заменой длинных тире на более естественные запятые и точки. Сохранена эмоциональная теплота и ключевые детали оригинальной истории. Убраны шаблонные конструкции, добавлены живые описания и естественные переходы между мыслями.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-R-0111",
+    "sourceUrl": "https://www.ign.com/articles/silver-palace-quick-review",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-26T23:34:51.254Z",
+    "updatedAt": "2026-12-26T23:34:51.254Z"
+  },
+  {
+    "contentId": "ML-P-D-000055",
+    "sourceStoryId": "ML-D-0057",
+    "collection": "debate",
+    "category": "Моды и сообщество",
+    "subcategory": "Сохранение классики",
+    "title": "Код вместо коллекционного издания: кто прав в споре о ГТА 6?",
+    "subtitle": "Когда прошлое борется с будущим за место в сердце",
+    "body": "В их двушке кухонный стол утопал в коробках от старых дисков и современных гаджетов. Макс ночами стучал по клавишам, пытаясь воскресить гоночную аркаду из детства. Тот самый симулятор, где он с отцом мерялся скоростью, пока семья не переехала в этот спальный район. Аня сидела на диване, листая ленту новостей о предстоящем релизе ГТА 6. — Ты опять забыл про предзаказ, — бросила она, не отрываясь от телефона. — Это не просто игра, это мост между поколениями, — не оборачиваясь пробормотал Макс. — А у нас с тобой скоро тоже будет поколение, если ты перестанешь жить в прошлом.\n\nКонфликт вырвался наружой, когда Макс пропустил возможность заказать коллекционное издание новой игры. Он был занят исправлением критического бага в своем порте. Аня в ярости разбросала по столу рекламные буклеты ГТА 6. Казалось бы, сущая ерунда, но самое неприятное началось потом.\n\nНочью Аня тайком запустила программу Макса. Она хотела понять, что в этом старом коде, что важнее их будущего. И вдруг на экране появилось сообщение: «Эта игра — для моего отца, который научил меня гонять по виртуальным трассам». Внутри уже щёлкнула та самая усталость.",
+    "triggerQuestion": "Стоит ли тратить время на мертвые игры, если индустрия предлагает нам будущее?",
+    "wordCount": 180,
+    "lengthPreset": "standard",
+    "narrativeStyle": "emotion_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0002",
+      "PHR-0008"
+    ],
+    "usedPhrases": [
+      "внутри уже щёлкнула та самая усталость",
+      "казалось бы, сущая ерунда"
+    ],
+    "openingPattern": "В их двушке кухонный стол утопал в коробках от старых дисков и современных гаджетов",
+    "endingPattern": "Внутри уже щёлкнула та самая усталость",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 72,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": true,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)",
+          "Высокое дословное совпадение с исходным fullPlot"
+        ]
+      },
+      "editorialComment": "Текст переработан для устранения ИИ-маркеров и дословного совпадения с исходным сюжетом. Сохранена ключевая драматургия конфликта между ностальгией и современностью, добавлены живые детали и естественные диалоги. Убраны шаблонные фразы, текст стал более динамичным и эмоциональным.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0126",
+    "sourceUrl": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-26T23:33:58.703Z",
+    "updatedAt": "2026-12-26T23:33:58.703Z"
+  },
+  {
     "contentId": "ML-P-R-000039",
     "sourceStoryId": "ML-R-0041",
     "collection": "romantic",

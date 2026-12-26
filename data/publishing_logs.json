@@ -1,5 +1,29 @@
 [
   {
+    "id": "PLOG-MY525D0S-R6J4",
+    "publicationId": "PUB-D-000056",
+    "action": "autonomous_created",
+    "status": "ready",
+    "detail": "Создана публикация по сюжету ML-D-0058 (1158/3800 симв., качество 78/100, статус=ready).",
+    "createdAt": "2026-12-26T23:35:49.804Z"
+  },
+  {
+    "id": "PLOG-MY5245BH-WE2L",
+    "publicationId": "PUB-R-000040",
+    "action": "autonomous_created",
+    "status": "ready",
+    "detail": "Создана публикация по сюжету ML-R-0042 (1134/3800 симв., качество 78/100, статус=ready).",
+    "createdAt": "2026-12-26T23:34:53.165Z"
+  },
+  {
+    "id": "PLOG-MY52328W-4TXB",
+    "publicationId": "PUB-D-000055",
+    "action": "autonomous_created",
+    "status": "ready",
+    "detail": "Создана публикация по сюжету ML-D-0057 (1343/3800 симв., качество 72/100, статус=ready).",
+    "createdAt": "2026-12-26T23:34:02.528Z"
+  },
+  {
     "id": "PLOG-MY51T5LQ-H8LS",
     "publicationId": "PUB-R-000034",
     "action": "vk_sent",
