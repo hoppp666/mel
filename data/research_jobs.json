@@ -1,5 +1,33 @@
 [
   {
+    "id": "JOB-AUTO-MY4J7PST",
+    "collection": "debate",
+    "sourceIds": [
+      "SRC-IGN-GTA6",
+      "SRC-PCGAMER-GTA6",
+      "SRC-EUROGAMER-GTA6",
+      "SRC-VGC-GTA6",
+      "SRC-GAMESRADAR-GTA6",
+      "SRC-GAMESPOT-GTA6"
+    ],
+    "categoryFocus": "balanced",
+    "sourceLanguage": "en",
+    "requestedCount": 4,
+    "analysisDepth": "standard",
+    "transformMode": "analyze_and_generate",
+    "status": "completed",
+    "methodUsed": "direct_public_feed",
+    "processedCount": 12,
+    "foundCount": 4,
+    "failedCount": 0,
+    "startedAt": "2026-12-26T14:45:45.843Z",
+    "logs": [
+      "[2026-12-26T14:45:45.843Z] Автозапуск github_actions (RBATCH-0062, debate)",
+      "[2026-12-26T14:52:23.550Z] Новых: 4, дубликатов: 8, проанализировано: 4, в базу: 2."
+    ],
+    "finishedAt": "2026-12-26T14:52:23.550Z"
+  },
+  {
     "id": "JOB-AUTO-MY3YHUCO",
     "collection": "romantic",
     "sourceIds": [
@@ -1619,34 +1647,5 @@
       "[2026-11-30T14:45:43.060Z] Новых: 4, дубликатов: 4, проанализировано: 4, в базу: 0."
     ],
     "finishedAt": "2026-11-30T14:45:43.060Z"
-  },
-  {
-    "id": "JOB-AUTO-MX2X76NK",
-    "collection": "debate",
-    "sourceIds": [
-      "SRC-GTAFORUMS",
-      "SRC-IGN-GTA6",
-      "SRC-PCGAMER-GTA6",
-      "SRC-EUROGAMER-GTA6",
-      "SRC-VGC-GTA6",
-      "SRC-GAMESRADAR-GTA6",
-      "SRC-GAMESPOT-GTA6"
-    ],
-    "categoryFocus": "balanced",
-    "sourceLanguage": "en",
-    "requestedCount": 4,
-    "analysisDepth": "standard",
-    "transformMode": "analyze_and_generate",
-    "status": "completed",
-    "methodUsed": "direct_public_feed",
-    "processedCount": 8,
-    "foundCount": 4,
-    "failedCount": 0,
-    "startedAt": "2026-11-30T07:02:00.535Z",
-    "logs": [
-      "[2026-11-30T07:02:00.535Z] Автозапуск github_actions (RBATCH-0002, debate)",
-      "[2026-11-30T07:03:22.981Z] Новых: 4, дубликатов: 4, проанализировано: 4, в базу: 0."
-    ],
-    "finishedAt": "2026-11-30T07:03:22.981Z"
   }
 ]
