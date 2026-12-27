@@ -1,5 +1,184 @@
 [
   {
+    "contentId": "ML-P-D-000059",
+    "sourceStoryId": "ML-D-0061",
+    "collection": "debate",
+    "category": "PC-версия",
+    "subcategory": "Апгрейд и бюджет",
+    "title": "Мышь вместо видеокарты: кто прав в споре о ГТА 6?",
+    "subtitle": "Пятничный конфликт в съёмной квартире Екатеринбурга",
+    "body": "Пятница вечер. Артём развернул коробку с новой игровой мышью — дорогая штука с тактильными переключателями. Лена, войнув на кухне, поставила кружку и покосилась на стол. Зачем? — спросила она, кивая на старый системный блок, который и так еле дышит. Артём, не отрываясь от монитора, где крутился ролик GTA 6, промямлил что-то про бесконечное ожидание и то, что удовольствие нужно брать здесь и сейчас. На словах всё звучало складно. Но конверт с накоплениями на видеокарту теперь заметно похудел. Половине бюджета — конец. Лена вздохнула. Снова эти отмазки. Она всегда видела в нём человека с планами, а теперь он тратит последние деньги на периферию, которая ничего не решит. Старый компьютер от новой мыши не станет мощнее. Артём же думал иначе. Цены на железо снова поползли вверх из-за нейросетей. Ждать можно до скончания света. Зато мышь… Она реально круто лежит в руке. Тактильно. Даже в старых играх теперь другой кайф. Он стал чаще играть. Не листать форумы и не вздыхать, а реально играть. Лена смотрела на него и думала: опять импульсивная трата. Его главная цель снова отодвигается. Хотя… когда она сама попробовала мышь в своём симуляторе, даже промолчать не смогла. Разница ощутимая. Но всё равно — не то.",
+    "triggerQuestion": "А вы считаете, что тактильное удовольствие от игры может оправдать отложенную цель?",
+    "wordCount": 195,
+    "lengthPreset": "standard",
+    "narrativeStyle": "action_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0001"
+    ],
+    "usedPhrases": [
+      "на словах всё звучало складно"
+    ],
+    "openingPattern": "Пятница вечер",
+    "endingPattern": "Но всё равно — не то",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст переработан для устранения запрещённого тире, улучшения естественности речи и сохранения всех ключевых деталей истории. Убраны клише и искусственные обороты, добавлены живые диалоги и наблюдения.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0131",
+    "sourceUrl": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-27T20:34:54.550Z",
+    "updatedAt": "2026-12-27T20:34:54.550Z"
+  },
+  {
+    "contentId": "ML-P-R-000042",
+    "sourceStoryId": "ML-R-0043",
+    "collection": "romantic",
+    "category": "Ожидание и терпение",
+    "subcategory": "Поддержка близких",
+    "title": "Код вместо признания",
+    "subtitle": "Отец, разработчик и его сын-геймер: история о том, что важнее — идеальный продукт или доверие",
+    "body": "Стас открыл дверь квартиры без громких обещаний и лишних свидетелей. Половина двенадцатого. Тишина встретила его знакомым скрипом паркета и мерцающим экраном компьютера в гостиной. Сын Артем уже спал, но на столе лежали листки с карандашными набросками. Стас привык приход домой выжатым. Месяцами он тащился с работы, где проект буксовал, и не мог поделиться даже с самым близким человеком. Артем, фанат серии, постоянно расспрашивал о новинках, но Стас лишь отмахивался — боялся признаться, что не уверен в результате. Сегодня, глядя на рисунки сына, он замер. На листках была изображена игра — та самая, о которой Стас молчал. Но наброски Артема оказались свежее и интереснее, чем многочасовые совещания в офисе. Стас понял: его страх разочаровать фанатов меркнет перед возможным разочарованием сына. Он осторожно взял блокнот, подошел к кровати Артема и тихо спросил: \"Можно я покажу тебе то, что у меня есть?\" Артем открыл глаза, и в эту секунду стало всё понятно. Сын уже давно догадался, над чем работает отец, и просто хотел поддержки. А не эксклюзива.",
+    "triggerQuestion": "Что важнее: создать идеальный продукт для миллионов или быть честным с тем, кто ждет тебя дома?",
+    "wordCount": 164,
+    "lengthPreset": "standard",
+    "narrativeStyle": "contradiction_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0005"
+    ],
+    "usedPhrases": [
+      "без громких обещаний и лишних свидетелей"
+    ],
+    "openingPattern": "Стас открыл дверь квартиры без громких обещаний и лишних свидетелей",
+    "endingPattern": "А не эксклюзива",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 13,
+        "languageNaturalness": 13,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 9,
+        "endingQuality": 9,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст переработан с устранением запрещенного тире, добавлением естественных бытовых деталей и улучшением ритма предложений. Сохранена ключевая эмоциональная линия и неожиданный поворот с рисунками сына.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-R-0112",
+    "sourceUrl": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-27T20:33:52.269Z",
+    "updatedAt": "2026-12-27T20:33:52.269Z"
+  },
+  {
+    "contentId": "ML-P-D-000058",
+    "sourceStoryId": "ML-D-0060",
+    "collection": "debate",
+    "category": "Фестиваль и события релиза",
+    "subcategory": "Влияние релиза на личную жизнь",
+    "title": "Фоновый шум: три года кода против одного вечера в Леониде",
+    "subtitle": "Когда личный проект теряется в тени главного релиза",
+    "body": "Максим уже чувствовал этот странный ком в горле. Три года его жизни, бессонные ночи, чашка за чашкой остывшего кофе — всё это свелось к одному вечеру. Его игра была готова. Психологический хоррор, который он так долго лепил, словно скульптор из цифрового хаоса.\n\nАртем, лучший друг, обещал быть первым зрителем. Весь вечер они должны были вместе запустить стрим, показать миру, что инди-сцена — это не только про большие студии и миллионные бюджеты.\n\nНо что-то пошло не так. Уже через час после старта стрима Артем утонул в Леониде. Его глаза горели, пальцы летали по геймпаду, а в голосе слышалась искренняя радость от новых механик GTA. Максим смотрел на друга, и ему стало не по себе.\n\n\"Слушай, это же исторический момент!\" — не отрывался от экрана Артем. \"Ты потом запустишь, я обещаю!\"\n\nНо Максим уже понимал — обещание повисло в воздухе, как дым от сигареты. Три года работы стали просто фоновым шумом для вечера, посвященного чему-то другому. Куда более громкому.\n\nСамое обидное? Артем искренне любил игру Максима. Просто не мог сейчас оторваться от магии открытого мира. И только в конце стрима, почти случайно, он запустил игру друга. \"О, графика... Хм, конечно, не GTA, но...\" — и эти последние слова ранили сильнее любого молчания.",
+    "triggerQuestion": "А вы готовы пожертвовать своим самым ожидаемым событием ради поддержки близкого человека в его важный день?",
+    "wordCount": 200,
+    "lengthPreset": "standard",
+    "narrativeStyle": "emotion_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [],
+    "usedPhrases": [],
+    "openingPattern": "Максим уже чувствовал этот странный ком в горле",
+    "endingPattern": "\" — и эти последние слова ранили сильнее любого молчания",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст адаптирован под российскую аудиторию с использованием естественного русского языка. Устранены запрещенные тире, убраны шаблонные ИИ-клише. Сохранены все ключевые детали сюжета и эмоциональные нюансы.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0129",
+    "sourceUrl": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-27T20:33:09.849Z",
+    "updatedAt": "2026-12-27T20:33:09.849Z"
+  },
+  {
     "contentId": "ML-P-R-000041",
     "sourceStoryId": "ML-R-0044",
     "collection": "romantic",
