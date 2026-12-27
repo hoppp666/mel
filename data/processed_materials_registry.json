@@ -1540,13 +1540,14 @@
     "publishedAt": "Thu, 24 Dec 2026 22:02:10 +0000",
     "discoveredAt": "2026-12-25T05:45:36.836Z",
     "contentFingerprint": ":2347f85948e7ed05",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0058",
     "researchId": "RES-D-0114",
-    "updatedAt": "2026-12-25T05:50:06.727Z",
+    "updatedAt": "2026-12-27T02:45:01.931Z",
     "storyId": "ML-D-0049",
     "contentId": "ML-P-D-000047",
-    "publicationId": "PUB-D-000047"
+    "publicationId": "PUB-D-000047",
+    "telegramMessageId": 83
   },
   {
     "id": "REG-000438",
