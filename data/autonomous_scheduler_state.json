@@ -1454,6 +1454,23 @@
   "totalPublishedToTelegram": 83,
   "runHistory": [
     {
+      "runId": "RUN-MY633LTJ",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-27T16:50:13.687Z",
+      "finishedAt": "2026-12-27T16:50:13.687Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-27T17:34:35.342Z."
+    },
+    {
       "runId": "RUN-MY60EC0J",
       "kind": "publish",
       "mode": "github_actions",
@@ -2120,30 +2137,13 @@
       "publicationsCreated": 3,
       "publishedToTelegram": 0,
       "summary": "Обработано сюжетов: 3, создано публикаций: 3."
-    },
-    {
-      "runId": "RUN-MY2849G5",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-24T23:58:47.043Z",
-      "finishedAt": "2026-12-24T23:59:37.661Z",
-      "ok": true,
-      "discovered": 11,
-      "uniqueAdded": 4,
-      "duplicates": 7,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 1,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0057 (romantic): найдено 11, новых 4, дубликатов 7, проанализировано 4, в базу сюжетов 1."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-27T15:19:04.686Z",
   "lastProductionRunAt": "2026-12-27T15:34:33.996Z",
   "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (Rate limit reached for requests)",
-  "lastPublishRunAt": "2026-12-27T15:34:35.342Z",
+  "lastPublishRunAt": "2026-12-27T16:50:13.687Z",
   "nextScheduledPublishAt": "2026-12-27T17:34:35.342Z",
   "lastSuccessfulTelegramAt": "2026-12-27T15:34:35.342Z"
 }
