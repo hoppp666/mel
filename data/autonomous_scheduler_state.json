@@ -1467,6 +1467,23 @@
   "totalPublishedToTelegram": 84,
   "runHistory": [
     {
+      "runId": "RUN-MY6CMF38",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-27T21:16:47.971Z",
+      "finishedAt": "2026-12-27T21:16:47.972Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-27T22:34:59.461Z."
+    },
+    {
       "runId": "RUN-MY6B4NIH",
       "kind": "publish",
       "mode": "github_actions",
@@ -2133,29 +2150,12 @@
       "publicationsCreated": 3,
       "publishedToTelegram": 0,
       "summary": "Обработано сюжетов: 3, создано публикаций: 3."
-    },
-    {
-      "runId": "RUN-MY2KIAGC",
-      "kind": "research",
-      "mode": "github_actions",
-      "startedAt": "2026-12-25T05:43:58.275Z",
-      "finishedAt": "2026-12-25T05:46:27.550Z",
-      "ok": true,
-      "discovered": 12,
-      "uniqueAdded": 4,
-      "duplicates": 8,
-      "analyzed": 4,
-      "pendingAnalysis": 0,
-      "storiesApproved": 4,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 0,
-      "summary": "Партия RBATCH-0058 (debate): найдено 12, новых 4, дубликатов 8, проанализировано 4, в базу сюжетов 4."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-27T20:31:40.356Z",
   "lastProductionRunAt": "2026-12-27T20:34:57.863Z",
-  "lastPublishRunAt": "2026-12-27T20:34:59.461Z",
+  "lastPublishRunAt": "2026-12-27T21:16:47.972Z",
   "nextScheduledPublishAt": "2026-12-27T22:34:59.461Z",
   "lastSuccessfulTelegramAt": "2026-12-27T20:34:59.461Z"
 }
