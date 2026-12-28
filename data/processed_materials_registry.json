@@ -2134,13 +2134,14 @@
     "publishedAt": "Fri, 25 Dec 2026 17:00:00 +0000",
     "discoveredAt": "2026-12-25T21:15:54.228Z",
     "contentFingerprint": ":e353513df8c11af8",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0060",
     "researchId": "RES-D-0120",
-    "updatedAt": "2026-12-26T05:11:04.049Z",
+    "updatedAt": "2026-12-28T08:47:32.716Z",
     "storyId": "ML-D-0054",
     "contentId": "ML-P-D-000052",
-    "publicationId": "PUB-D-000052"
+    "publicationId": "PUB-D-000052",
+    "telegramMessageId": 90
   },
   {
     "id": "REG-000467",

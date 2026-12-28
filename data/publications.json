@@ -878,11 +878,14 @@
         "Обнаружена возможная опечатка со смешением латиницы и кириллицы в одном слове."
       ]
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000052-ML-D-0054",
     "revisionHistory": [],
     "createdAt": "2026-12-26T05:10:43.935Z",
-    "updatedAt": "2026-12-26T05:10:43.935Z"
+    "updatedAt": "2026-12-28T08:47:31.679Z",
+    "telegramMessageId": 90,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-28T08:47:31.679Z"
   },
   {
     "publicationId": "PUB-D-000051",
