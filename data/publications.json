@@ -827,11 +827,14 @@
         "Разбейте текст минимум на 2 содержательных абзаца (от 200 символов)."
       ]
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-R-000036-ML-R-0038",
     "revisionHistory": [],
     "createdAt": "2026-12-25T21:17:44.475Z",
-    "updatedAt": "2026-12-25T21:17:44.475Z"
+    "updatedAt": "2026-12-28T01:29:54.533Z",
+    "telegramMessageId": 88,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-28T01:29:54.533Z"
   },
   {
     "publicationId": "PUB-D-000050",

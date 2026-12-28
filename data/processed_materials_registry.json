@@ -3293,13 +3293,14 @@
     "publishedAt": "Wed, 23 Dec 2026 15:00:00 +0000",
     "discoveredAt": "2026-12-23T18:49:33.345Z",
     "contentFingerprint": ":cb4d7939b721e151",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0053",
     "researchId": "RES-R-0107",
-    "updatedAt": "2026-12-25T21:17:48.003Z",
+    "updatedAt": "2026-12-28T01:29:56.066Z",
     "storyId": "ML-R-0038",
     "contentId": "ML-P-R-000036",
-    "publicationId": "PUB-R-000036"
+    "publicationId": "PUB-R-000036",
+    "telegramMessageId": 88
   },
   {
     "id": "REG-000393",
