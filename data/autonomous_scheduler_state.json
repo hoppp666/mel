@@ -1479,6 +1479,23 @@
   "totalPublishedToTelegram": 88,
   "runHistory": [
     {
+      "runId": "RUN-MY7P0LC2",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-28T19:51:30.817Z",
+      "finishedAt": "2026-12-28T19:51:30.818Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-28T20:46:54.488Z."
+    },
+    {
       "runId": "RUN-MY7MPICC",
       "kind": "publish",
       "mode": "github_actions",
@@ -2145,29 +2162,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000031 (message_id=75). ВК: Дублировано на стену ВК (post_id=118). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MY3HSVC9",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-25T21:16:02.952Z",
-      "finishedAt": "2026-12-25T21:18:28.521Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 3,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-28T18:45:06.554Z",
   "lastProductionRunAt": "2026-12-28T18:46:52.923Z",
-  "lastPublishRunAt": "2026-12-28T18:46:54.488Z",
+  "lastPublishRunAt": "2026-12-28T19:51:30.818Z",
   "nextScheduledPublishAt": "2026-12-28T20:46:54.488Z",
   "lastSuccessfulTelegramAt": "2026-12-28T18:46:54.488Z"
 }
