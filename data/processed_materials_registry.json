@@ -1971,13 +1971,14 @@
     "publishedAt": "Sat, 26 Dec 2026 14:00:00 +0000",
     "discoveredAt": "2026-12-26T14:46:58.130Z",
     "contentFingerprint": ":2702c1943b22dd07",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0062",
     "researchId": "RES-D-0122",
-    "updatedAt": "2026-12-26T15:09:38.270Z",
+    "updatedAt": "2026-12-29T10:32:54.475Z",
     "storyId": "ML-D-0056",
     "contentId": "ML-P-D-000053",
-    "publicationId": "PUB-D-000053"
+    "publicationId": "PUB-D-000053",
+    "telegramMessageId": 93
   },
   {
     "id": "REG-000496",
