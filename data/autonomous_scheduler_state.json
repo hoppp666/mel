@@ -1477,12 +1477,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-29T16:08:30.743Z",
   "publishedTodayDate": "2026-12-29",
-  "publishedTodayCount": 2,
+  "publishedTodayCount": 3,
   "totalDiscoveredMaterials": 573,
   "totalUniqueStoriesSaved": 73,
   "totalPublicationsCreated": 111,
-  "totalPublishedToTelegram": 90,
+  "totalPublishedToTelegram": 91,
   "runHistory": [
+    {
+      "runId": "RUN-MY91S7HE",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-29T18:36:39.400Z",
+      "finishedAt": "2026-12-29T18:36:40.792Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000054 (message_id=94). ВК: Дублировано на стену ВК (post_id=137). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MY8O62GI",
       "kind": "publish",
@@ -2150,31 +2167,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000033 (message_id=79). ВК: Дублировано на стену ВК (post_id=122). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MY4K2E74",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-26T14:52:23.573Z",
-      "finishedAt": "2026-12-26T15:09:38.272Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 2,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
-      "error": "Таймаут запроса (40с)"
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-29T12:08:30.721Z",
   "lastProductionRunAt": "2026-12-29T12:15:32.819Z",
   "lastProductionError": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1584 (line 5 column 22)",
-  "lastPublishRunAt": "2026-12-29T12:15:32.850Z",
-  "nextScheduledPublishAt": "2026-12-29T12:32:54.475Z",
-  "lastSuccessfulTelegramAt": "2026-12-29T10:32:54.475Z"
+  "lastPublishRunAt": "2026-12-29T18:36:40.792Z",
+  "nextScheduledPublishAt": "2026-12-29T20:36:40.792Z",
+  "lastSuccessfulTelegramAt": "2026-12-29T18:36:40.792Z"
 }

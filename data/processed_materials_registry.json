@@ -2154,14 +2154,14 @@
     "publishedAt": "Sat, 26 Dec 2026 14:00:00 +0000",
     "discoveredAt": "2026-12-26T14:45:47.309Z",
     "contentFingerprint": ":80620b39ddf19a03",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0062",
     "researchId": "RES-D-0121",
-    "updatedAt": "2026-12-26T20:03:17.925Z",
+    "updatedAt": "2026-12-29T18:36:40.792Z",
     "storyId": "ML-D-0055",
-    "error": "Таймаут запроса (40с)",
     "contentId": "ML-P-D-000054",
-    "publicationId": "PUB-D-000054"
+    "publicationId": "PUB-D-000054",
+    "telegramMessageId": 94
   },
   {
     "id": "REG-000495",
