@@ -8,8 +8,8 @@
     "weight": 8,
     "maxFrequencyPer10": 2,
     "banned": false,
-    "recentUsageCount": 1,
-    "totalUsageCount": 18,
+    "recentUsageCount": 2,
+    "totalUsageCount": 19,
     "createdAt": "2026-11-15T10:00:00.000Z"
   },
   {
@@ -86,7 +86,7 @@
     "weight": 8,
     "maxFrequencyPer10": 1,
     "banned": false,
-    "recentUsageCount": 1,
+    "recentUsageCount": 0,
     "totalUsageCount": 8,
     "createdAt": "2026-11-15T10:00:00.000Z"
   },
@@ -125,8 +125,8 @@
     "weight": 6,
     "maxFrequencyPer10": 2,
     "banned": false,
-    "recentUsageCount": 1,
-    "totalUsageCount": 8,
+    "recentUsageCount": 2,
+    "totalUsageCount": 9,
     "createdAt": "2026-11-15T10:00:00.000Z"
   }
 ]
