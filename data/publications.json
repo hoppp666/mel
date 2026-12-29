@@ -930,11 +930,14 @@
         "Обнаружены повторяющиеся предложения или подряд идущие одинаковые слова."
       ]
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-R-000038-ML-R-0039",
     "revisionHistory": [],
     "createdAt": "2026-12-26T15:02:30.290Z",
-    "updatedAt": "2026-12-26T15:02:30.290Z"
+    "updatedAt": "2026-12-29T02:50:06.501Z",
+    "telegramMessageId": 92,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-29T02:50:06.501Z"
   },
   {
     "publicationId": "PUB-R-000037",
