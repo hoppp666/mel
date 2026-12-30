@@ -1480,6 +1480,23 @@
   "totalPublishedToTelegram": 94,
   "runHistory": [
     {
+      "runId": "RUN-MY9SCV45",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-30T07:00:34.564Z",
+      "finishedAt": "2026-12-30T07:00:34.565Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-30T07:42:50.059Z."
+    },
+    {
       "runId": "RUN-MY9PKVYQ",
       "kind": "publish",
       "mode": "github_actions",
@@ -2146,29 +2163,12 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-27T01:26:20.319Z."
-    },
-    {
-      "runId": "RUN-MY525D0X",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-26T23:33:07.903Z",
-      "finishedAt": "2026-12-26T23:35:49.809Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 3,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-30T05:37:18.332Z",
   "lastProductionRunAt": "2026-12-30T05:42:48.505Z",
-  "lastPublishRunAt": "2026-12-30T05:42:50.059Z",
+  "lastPublishRunAt": "2026-12-30T07:00:34.565Z",
   "nextScheduledPublishAt": "2026-12-30T07:42:50.059Z",
   "lastSuccessfulTelegramAt": "2026-12-30T05:42:50.059Z"
 }
