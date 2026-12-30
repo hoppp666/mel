@@ -1476,13 +1476,30 @@
     }
   ],
   "nextScheduledResearchAt": "2026-12-30T02:07:07.463Z",
-  "publishedTodayDate": "2026-12-29",
-  "publishedTodayCount": 4,
+  "publishedTodayDate": "2026-12-30",
+  "publishedTodayCount": 1,
   "totalDiscoveredMaterials": 577,
   "totalUniqueStoriesSaved": 76,
   "totalPublicationsCreated": 113,
-  "totalPublishedToTelegram": 92,
+  "totalPublishedToTelegram": 93,
   "runHistory": [
+    {
+      "runId": "RUN-MY9DSAB4",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-30T00:12:37.849Z",
+      "finishedAt": "2026-12-30T00:12:39.850Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000055 (message_id=96). ВК: Дублировано на стену ВК (post_id=139). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MY99FBUT",
       "kind": "publish",
@@ -2150,31 +2167,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-26T21:34:54.831Z."
-    },
-    {
-      "runId": "RUN-MY4UO6HN",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-26T20:00:52.388Z",
-      "finishedAt": "2026-12-26T20:06:30.875Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 2,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
-      "error": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1441 (line 5 column 22)"
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-29T22:07:07.443Z",
   "lastProductionRunAt": "2026-12-29T22:10:35.323Z",
   "lastProductionError": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1462 (line 5 column 22)",
-  "lastPublishRunAt": "2026-12-29T22:10:36.866Z",
-  "nextScheduledPublishAt": "2026-12-30T00:10:36.866Z",
-  "lastSuccessfulTelegramAt": "2026-12-29T22:10:36.866Z"
+  "lastPublishRunAt": "2026-12-30T00:12:39.850Z",
+  "nextScheduledPublishAt": "2026-12-30T02:12:39.850Z",
+  "lastSuccessfulTelegramAt": "2026-12-30T00:12:39.850Z"
 }
