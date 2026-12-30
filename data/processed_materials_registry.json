@@ -1904,13 +1904,14 @@
     "publishedAt": "Sat, 26 Dec 2026 18:00:00 +0000",
     "discoveredAt": "2026-12-26T23:33:02.436Z",
     "contentFingerprint": ":3854a145f087e2a0",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0064",
     "researchId": "RES-D-0128",
-    "updatedAt": "2026-12-27T05:01:41.535Z",
+    "updatedAt": "2026-12-30T21:37:18.723Z",
     "storyId": "ML-D-0059",
     "contentId": "ML-P-D-000057",
-    "publicationId": "PUB-D-000057"
+    "publicationId": "PUB-D-000057",
+    "telegramMessageId": 99
   },
   {
     "id": "REG-000526",

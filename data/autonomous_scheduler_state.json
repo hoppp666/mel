@@ -1468,12 +1468,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-30T19:59:04.912Z",
   "publishedTodayDate": "2026-12-30",
-  "publishedTodayCount": 3,
+  "publishedTodayCount": 4,
   "totalDiscoveredMaterials": 589,
   "totalUniqueStoriesSaved": 81,
   "totalPublicationsCreated": 116,
-  "totalPublishedToTelegram": 95,
+  "totalPublishedToTelegram": 96,
   "runHistory": [
+    {
+      "runId": "RUN-MYANOCR0",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-30T21:37:17.441Z",
+      "finishedAt": "2026-12-30T21:37:18.723Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000057 (message_id=99). ВК: Дублировано на стену ВК (post_id=142). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MYABSJCR",
       "kind": "publish",
@@ -2141,30 +2158,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000035 (message_id=85). ВК: Дублировано на стену ВК (post_id=128). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MY5DYBD2",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-12-27T05:06:15.312Z",
-      "finishedAt": "2026-12-27T05:06:16.448Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 1,
-      "summary": "Опубликовано в Telegram: PUB-D-000048 (message_id=84). ВК: Дублировано на стену ВК (post_id=127). Ожидает подтверждения Дзена."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2026-12-30T15:59:04.874Z",
   "lastProductionRunAt": "2026-12-30T16:04:38.489Z",
   "lastProductionError": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1542 (line 5 column 22)",
-  "lastPublishRunAt": "2026-12-30T16:04:38.523Z",
-  "nextScheduledPublishAt": "2026-12-30T17:28:09.292Z",
-  "lastSuccessfulTelegramAt": "2026-12-30T15:28:09.292Z"
+  "lastPublishRunAt": "2026-12-30T21:37:18.723Z",
+  "nextScheduledPublishAt": "2026-12-30T23:37:18.723Z",
+  "lastSuccessfulTelegramAt": "2026-12-30T21:37:18.723Z"
 }
