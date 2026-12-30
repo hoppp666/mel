@@ -1850,13 +1850,14 @@
     "publishedAt": "Sat, 26 Dec 2026 18:29:55 +0000",
     "discoveredAt": "2026-12-26T23:32:56.645Z",
     "contentFingerprint": ":6b6941a94bd2e9f4",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0064",
     "researchId": "RES-D-0127",
-    "updatedAt": "2026-12-26T23:35:49.808Z",
+    "updatedAt": "2026-12-30T15:28:09.292Z",
     "storyId": "ML-D-0058",
     "contentId": "ML-P-D-000056",
-    "publicationId": "PUB-D-000056"
+    "publicationId": "PUB-D-000056",
+    "telegramMessageId": 98
   },
   {
     "id": "REG-000525",
