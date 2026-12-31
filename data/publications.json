@@ -919,11 +919,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000060-ML-D-0062",
     "revisionHistory": [],
     "createdAt": "2026-12-28T05:26:47.612Z",
-    "updatedAt": "2026-12-28T05:26:47.612Z"
+    "updatedAt": "2026-12-31T23:14:57.441Z",
+    "telegramMessageId": 104,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-31T23:14:57.441Z"
   },
   {
     "publicationId": "PUB-D-000059",

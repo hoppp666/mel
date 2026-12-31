@@ -1469,12 +1469,29 @@
   ],
   "nextScheduledResearchAt": "2026-12-31T20:13:31.585Z",
   "publishedTodayDate": "2026-12-31",
-  "publishedTodayCount": 4,
+  "publishedTodayCount": 5,
   "totalDiscoveredMaterials": 613,
   "totalUniqueStoriesSaved": 90,
   "totalPublicationsCreated": 119,
-  "totalPublishedToTelegram": 100,
+  "totalPublishedToTelegram": 101,
   "runHistory": [
+    {
+      "runId": "RUN-MYC6LSSZ",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2026-12-31T23:14:56.844Z",
+      "finishedAt": "2026-12-31T23:14:58.439Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-D-000060 (message_id=104). ВК: Дублировано на стену ВК (post_id=147). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MYBUSSPN",
       "kind": "publish",
@@ -2144,30 +2161,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-D-000052 (message_id=90). ВК: Дублировано на стену ВК (post_id=133). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MY6U74TW",
-      "kind": "publish",
-      "mode": "github_actions",
-      "startedAt": "2026-12-28T05:28:45.601Z",
-      "finishedAt": "2026-12-28T05:28:47.920Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 0,
-      "publishedToTelegram": 1,
-      "summary": "Опубликовано в Telegram: PUB-D-000051 (message_id=89). ВК: Дублировано на стену ВК (post_id=132). Ожидает подтверждения Дзена."
     }
   ],
   "lastCollectionUsed": "romantic",
   "lastResearchRunAt": "2026-12-31T16:13:31.550Z",
   "lastProductionRunAt": "2026-12-31T16:26:45.107Z",
   "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (The service may be temporarily overloaded, please try again later)",
-  "lastPublishRunAt": "2026-12-31T17:44:29.531Z",
-  "nextScheduledPublishAt": "2026-12-31T18:26:46.803Z",
-  "lastSuccessfulTelegramAt": "2026-12-31T16:26:46.803Z"
+  "lastPublishRunAt": "2026-12-31T23:14:58.439Z",
+  "nextScheduledPublishAt": "2027-01-01T01:14:58.439Z",
+  "lastSuccessfulTelegramAt": "2026-12-31T23:14:58.439Z"
 }
