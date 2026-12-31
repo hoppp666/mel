@@ -1,5 +1,66 @@
 [
   {
+    "contentId": "ML-P-D-000071",
+    "sourceStoryId": "ML-D-0073",
+    "collection": "debate",
+    "category": "Люсия и Джейсон",
+    "subcategory": "Сюжет и главы",
+    "title": "Кто прав в споре о ГТА 6?",
+    "subtitle": "Когда виртуальные отношения мешают грабить банки",
+    "body": "«Ты опять тут часами будешь копаться в этих кейсах? Люсия уже три дня ждёт звонка от Джейсона!» — Денис откинулся на старом диване, глядя на экран ноутбука, где Артём методично изучал карту Леониде.\n\n«Это не кейсы, это подготовка к серьёзному ограблению! А чек-ины... — Артём оторвал взгляд от монитора. — Ты же сам говорил, что без отношений персонажи станут холодными».\n\n«Да ладно тебе! — Денис схватил со стола пачку чипсов. — Это же ерунда! Игра не должна превращаться в симулятор свиданий с таймером. Я хочу грабить банки, а не бегать на чек-ины».\n\nАртём замолчал, глядя на экран, где Люсия и Джейсон стояли на пирсе, глядя на закат. Внутри уже щёлкнула та самая усталость — от постоянного баланса между работой и виртуальными отношениями.\n\n«Просто... — тихо сказал Артём. — Мне не хочется, чтобы они разошлись. Мне нравится их история».\n\nДенис нахмурился. «Значит, игра работает? Ты же сам в этом сомневался».\n\nСамое неприятное началось потом, когда Артём понял: его страх потери был сильнее желания играть по-своему.",
+    "triggerQuestion": "А вы готовы пожертвовать виртуальными отношениями ради важного ограбления в игре?",
+    "wordCount": 164,
+    "lengthPreset": "standard",
+    "narrativeStyle": "dialogue_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0002"
+    ],
+    "usedPhrases": [
+      "внутри уже щёлкнула та самая усталость"
+    ],
+    "openingPattern": "«Ты опять тут часами будешь копаться в этих кейсах",
+    "endingPattern": "Самое неприятное началось потом, когда Артём понял: его страх потери был сильнее желания играть по-своему",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст переосмыслен с естественным русским языком, убраны клише и шаблонные обороты. Сохранены все ключевые детали сюжета и эмоциональные нюансы, включая неожиданный поворот о страхе Артёма.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0147",
+    "sourceUrl": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2026-12-31T05:41:44.964Z",
+    "updatedAt": "2026-12-31T05:41:44.964Z"
+  },
+  {
     "contentId": "ML-P-D-000070",
     "sourceStoryId": "ML-D-0072",
     "collection": "debate",
