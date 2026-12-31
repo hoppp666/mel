@@ -4371,14 +4371,14 @@
     "publishedAt": "Wed, 23 Dec 2026 18:17:30 +0000",
     "discoveredAt": "2026-12-24T11:16:47.840Z",
     "contentFingerprint": ":a14caf39c6055328",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0055",
     "researchId": "RES-R-0112",
-    "updatedAt": "2026-12-27T20:34:12.334Z",
+    "updatedAt": "2026-12-31T09:44:34.441Z",
     "storyId": "ML-R-0043",
-    "error": "Таймаут запроса (40с)",
     "contentId": "ML-P-R-000042",
-    "publicationId": "PUB-R-000042"
+    "publicationId": "PUB-R-000042",
+    "telegramMessageId": 102
   },
   {
     "id": "REG-000406",
