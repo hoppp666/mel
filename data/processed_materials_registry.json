@@ -3941,13 +3941,14 @@
     "publishedAt": "Thu, 24 Dec 2026 18:26:12 +0000",
     "discoveredAt": "2026-12-24T23:58:48.532Z",
     "contentFingerprint": ":7cfc588a593fc353",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0057",
     "researchId": "RES-R-0113",
-    "updatedAt": "2026-12-27T05:06:15.278Z",
+    "updatedAt": "2026-12-31T02:16:12.752Z",
     "storyId": "ML-R-0044",
     "contentId": "ML-P-R-000041",
-    "publicationId": "PUB-R-000041"
+    "publicationId": "PUB-R-000041",
+    "telegramMessageId": 100
   },
   {
     "id": "REG-000418",

@@ -1026,11 +1026,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-R-000041-ML-R-0044",
     "revisionHistory": [],
     "createdAt": "2026-12-27T05:06:10.399Z",
-    "updatedAt": "2026-12-27T05:06:10.399Z"
+    "updatedAt": "2026-12-31T02:16:11.988Z",
+    "telegramMessageId": 100,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2026-12-31T02:16:11.988Z"
   },
   {
     "publicationId": "PUB-D-000057",
