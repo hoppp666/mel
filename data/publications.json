@@ -970,11 +970,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000061-ML-D-0063",
     "revisionHistory": [],
     "createdAt": "2026-12-28T05:28:34.612Z",
-    "updatedAt": "2026-12-28T05:28:34.613Z"
+    "updatedAt": "2027-01-01T03:55:50.249Z",
+    "telegramMessageId": 106,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2027-01-01T03:55:50.249Z"
   },
   {
     "publicationId": "PUB-R-000043",
