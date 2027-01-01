@@ -8,7 +8,7 @@
     "weight": 8,
     "maxFrequencyPer10": 2,
     "banned": false,
-    "recentUsageCount": 2,
+    "recentUsageCount": 1,
     "totalUsageCount": 20,
     "createdAt": "2026-11-15T10:00:00.000Z"
   },
@@ -73,7 +73,7 @@
     "weight": 7,
     "maxFrequencyPer10": 2,
     "banned": false,
-    "recentUsageCount": 1,
+    "recentUsageCount": 0,
     "totalUsageCount": 11,
     "createdAt": "2026-11-15T10:00:00.000Z"
   },
@@ -112,7 +112,7 @@
     "weight": 7,
     "maxFrequencyPer10": 1,
     "banned": false,
-    "recentUsageCount": 1,
+    "recentUsageCount": 0,
     "totalUsageCount": 4,
     "createdAt": "2026-11-15T10:00:00.000Z"
   },
@@ -125,7 +125,7 @@
     "weight": 6,
     "maxFrequencyPer10": 2,
     "banned": false,
-    "recentUsageCount": 2,
+    "recentUsageCount": 0,
     "totalUsageCount": 9,
     "createdAt": "2026-11-15T10:00:00.000Z"
   }
