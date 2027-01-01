@@ -1,5 +1,68 @@
 [
   {
+    "contentId": "ML-P-D-000075",
+    "sourceStoryId": "ML-D-0078",
+    "collection": "debate",
+    "category": "Стримы и контент-мейкеры",
+    "subcategory": "Актеры и индустрия",
+    "title": "Голос для чека: кто прав в споре о ГТА 6?",
+    "subtitle": "Когда профессионализм сталкивается с фанатской страстью",
+    "body": "Я вообще не играю в эту дрянь, — небрежно бросил Сергей, известный актер озвучки, отхлебнув кофе. — Просто работа». Стример Дима замер с наушниками на шее. Его лицо, обычно такое живое во время эфиров, сейчас было похоже на маску. Три месяца он посвятил игре, изучал лор, проводил стримы по десять часов в сутки, а теперь выясняется, что голос его любимого героя — просто чек за съемки?\n\n«Но ты же вложил душу в роль, — упрямо повторил Дима, чувствуя, как горят щеки. — Твои интонации...» Сергей лишь пожал плечами: «Профессионализм не требует личной вовлеченности. Я получил деньги — отработал». Тут у каждого своя правда и свой счёт.\n\nСамое неприятное началось потом. Сергей признался, что озвучивал игру ради сына — тот мечтал о поступлении в престижный вуз. Дима почувствовал неловкость: его гнев вдруг показался глупым, детским. Он ведь сам чувствовал усталость от постоянных стримов, от необходимости «гореть» над проектом, который когда-то был просто хобби.\n\n«На словах всё звучало складно, — пробормотал Дима, глядя в камеру. — Но когда узнаешь, что человек просто отработал смену...»",
+    "triggerQuestion": "А вы как думаете: может ли профессионал создавать что-то душевное, сам в это не веря?",
+    "wordCount": 172,
+    "lengthPreset": "standard",
+    "narrativeStyle": "dialogue_start",
+    "voicePresetId": "melo-standard",
+    "usedPhraseIds": [
+      "PHR-0001",
+      "PHR-0004"
+    ],
+    "usedPhrases": [
+      "на словах всё звучало складно",
+      "тут у каждого своя правда и свой счёт"
+    ],
+    "openingPattern": "Я вообще не играю в эту дрянь, — небрежно бросил Сергей, известный актер озвучки, отхлебнув кофе",
+    "endingPattern": "»",
+    "status": "needs_revision",
+    "quality": {
+      "overall": 78,
+      "breakdown": {
+        "hookStrength": 12,
+        "languageNaturalness": 12,
+        "emotionalImpact": 12,
+        "plotDepth": 12,
+        "narrativeUniqueness": 12,
+        "voiceRecognition": 8,
+        "endingQuality": 8,
+        "sourceFidelity": 5
+      },
+      "penalties": {
+        "hasMeaninglessRepetition": false,
+        "soundsLikeAiTemplate": true,
+        "artificialColloquialism": false,
+        "phraseOveruse": false,
+        "contradictsSource": false,
+        "lostImportantDetail": false,
+        "artificialEnding": false,
+        "unsubstantiatedClaims": false,
+        "verbatimCopy": false,
+        "details": [
+          "Запрещённый маркер ИИ: длинное или среднее тире (—/–)"
+        ]
+      },
+      "editorialComment": "Текст сохраняет все ключевые элементы сюжета, убирает клише и перефразирует зачин. Диалог звучит естественно, конфликт между сторонами показан без морализаторства. Добавлены бытовые детали и эмоциональные нюансы.",
+      "passedThreshold": false
+    },
+    "autoRefined": true,
+    "completenessAuditNote": "Сюжетная основа полная: все детали, конфликт/поступок, нюанс и вопрос присутствуют.",
+    "researchId": "RES-D-0153",
+    "sourceUrl": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+    "originType": "external",
+    "revisionHistory": [],
+    "createdAt": "2027-01-01T22:10:13.970Z",
+    "updatedAt": "2027-01-01T22:10:13.970Z"
+  },
+  {
     "contentId": "ML-P-D-000074",
     "sourceStoryId": "ML-D-0076",
     "collection": "debate",

@@ -1,5 +1,13 @@
 [
   {
+    "id": "PLOG-MYDJQEHI-D31S",
+    "publicationId": "PUB-D-000075",
+    "action": "autonomous_created",
+    "status": "ready",
+    "detail": "Создана публикация по сюжету ML-D-0078 (1279/3800 симв., качество 78/100, статус=ready).",
+    "createdAt": "2027-01-01T22:10:14.358Z"
+  },
+  {
     "id": "PLOG-MYDFP0Y7-QEFC",
     "publicationId": "PUB-R-000044",
     "action": "vk_sent",
@@ -2390,13 +2398,5 @@
     "status": "ready",
     "detail": "Создана публикация по сюжету ML-R-0007 (1347/3800 симв., качество 72/100, статус=ready).",
     "createdAt": "2026-12-03T18:03:16.966Z"
-  },
-  {
-    "id": "PLOG-MX7V4ACB-KF7C",
-    "publicationId": "PUB-D-000012",
-    "action": "autonomous_created",
-    "status": "ready",
-    "detail": "Создана публикация по сюжету ML-D-0012 (1287/3800 симв., качество 78/100, статус=ready).",
-    "createdAt": "2026-12-03T18:02:38.555Z"
   }
 ]
