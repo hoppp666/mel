@@ -1521,6 +1521,23 @@
   "totalPublishedToTelegram": 109,
   "runHistory": [
     {
+      "runId": "RUN-MYEL7ZRR",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2027-01-02T15:39:40.886Z",
+      "finishedAt": "2027-01-02T15:39:40.887Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 0,
+      "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2027-01-02T17:31:12.339Z."
+    },
+    {
       "runId": "RUN-MYEKX3DK",
       "kind": "publish",
       "mode": "github_actions",
@@ -2190,30 +2207,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 1,
       "summary": "Опубликовано в Telegram: PUB-R-000040 (message_id=97). ВК: Дублировано на стену ВК (post_id=140). Ожидает подтверждения Дзена."
-    },
-    {
-      "runId": "RUN-MY9PKURD",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-30T05:37:18.361Z",
-      "finishedAt": "2026-12-30T05:42:48.505Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 3,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 3."
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2027-01-02T15:19:49.606Z",
   "lastProductionRunAt": "2027-01-02T15:31:10.398Z",
   "lastProductionError": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1342 (line 5 column 22)",
-  "lastPublishRunAt": "2027-01-02T15:31:12.339Z",
+  "lastPublishRunAt": "2027-01-02T15:39:40.887Z",
   "nextScheduledPublishAt": "2027-01-02T17:31:12.339Z",
   "lastSuccessfulTelegramAt": "2027-01-02T15:31:12.339Z"
 }
