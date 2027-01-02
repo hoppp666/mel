@@ -1489,13 +1489,30 @@
     }
   ],
   "nextScheduledResearchAt": "2027-01-02T02:07:40.584Z",
-  "publishedTodayDate": "2027-01-01",
-  "publishedTodayCount": 4,
+  "publishedTodayDate": "2027-01-02",
+  "publishedTodayCount": 1,
   "totalDiscoveredMaterials": 646,
   "totalUniqueStoriesSaved": 99,
   "totalPublicationsCreated": 123,
-  "totalPublishedToTelegram": 105,
+  "totalPublishedToTelegram": 106,
   "runHistory": [
+    {
+      "runId": "RUN-MYDQSO3N",
+      "kind": "publish",
+      "mode": "github_actions",
+      "startedAt": "2027-01-02T01:27:54.825Z",
+      "finishedAt": "2027-01-02T01:27:57.435Z",
+      "ok": true,
+      "discovered": 0,
+      "uniqueAdded": 0,
+      "duplicates": 0,
+      "analyzed": 0,
+      "pendingAnalysis": 0,
+      "storiesApproved": 0,
+      "publicationsCreated": 0,
+      "publishedToTelegram": 1,
+      "summary": "Опубликовано в Telegram: PUB-R-000045 (message_id=110). ВК: Дублировано на стену ВК (post_id=153). Ожидает подтверждения Дзена."
+    },
     {
       "runId": "RUN-MYDJQEIG",
       "kind": "publish",
@@ -2165,31 +2182,13 @@
       "publicationsCreated": 0,
       "publishedToTelegram": 0,
       "summary": "Интервал 2 ч. ещё не выдержан. Следующее окно: 2026-12-29T12:32:54.475Z."
-    },
-    {
-      "runId": "RUN-MY8O62FN",
-      "kind": "production",
-      "mode": "github_actions",
-      "startedAt": "2026-12-29T12:08:30.744Z",
-      "finishedAt": "2026-12-29T12:15:32.819Z",
-      "ok": true,
-      "discovered": 0,
-      "uniqueAdded": 0,
-      "duplicates": 0,
-      "analyzed": 0,
-      "pendingAnalysis": 0,
-      "storiesApproved": 0,
-      "publicationsCreated": 2,
-      "publishedToTelegram": 0,
-      "summary": "Обработано сюжетов: 3, создано публикаций: 2.",
-      "error": "Ошибка Gemini API: Expected ':' after property name in JSON at position 1584 (line 5 column 22)"
     }
   ],
   "lastCollectionUsed": "debate",
   "lastResearchRunAt": "2027-01-01T22:07:40.556Z",
   "lastProductionRunAt": "2027-01-01T22:10:14.363Z",
   "lastProductionError": "Превышена квота всех доступных ключей Gemini API (429 RESOURCE_EXHAUSTED). Дождитесь сброса лимита или добавьте дополнительные ключи GEMINI_API_KEY_2..10 в Secrets. Резервный провайдер Z.ai (GLM) также не ответил: HTTP 429: лимит запросов Z.ai исчерпан (The service may be temporarily overloaded, please try again later)",
-  "lastPublishRunAt": "2027-01-01T22:10:14.392Z",
-  "nextScheduledPublishAt": "2027-01-01T22:17:11.696Z",
-  "lastSuccessfulTelegramAt": "2027-01-01T20:17:11.696Z"
+  "lastPublishRunAt": "2027-01-02T01:27:57.435Z",
+  "nextScheduledPublishAt": "2027-01-02T03:27:57.435Z",
+  "lastSuccessfulTelegramAt": "2027-01-02T01:27:57.435Z"
 }
