@@ -1861,13 +1861,14 @@
     "publishedAt": "Mon, 28 Dec 2026 22:53:17 +0000",
     "discoveredAt": "2026-12-29T02:52:09.522Z",
     "contentFingerprint": ":6609125ecb115f04",
-    "status": "ready",
+    "status": "published_to_telegram",
     "batchId": "RBATCH-0070",
     "researchId": "RES-D-0138",
-    "updatedAt": "2026-12-29T03:06:27.285Z",
+    "updatedAt": "2027-01-02T08:20:40.697Z",
     "storyId": "ML-D-0066",
     "contentId": "ML-P-D-000064",
-    "publicationId": "PUB-D-000064"
+    "publicationId": "PUB-D-000064",
+    "telegramMessageId": 112
   },
   {
     "id": "REG-000602",
