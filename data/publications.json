@@ -814,11 +814,14 @@
       "sourceMatchOk": true,
       "notes": []
     },
-    "status": "ready",
+    "status": "zen_delivery_unconfirmed",
     "idempotencyKey": "PUB-D-000063-ML-D-0065",
     "revisionHistory": [],
     "createdAt": "2026-12-29T03:03:25.627Z",
-    "updatedAt": "2026-12-29T03:03:25.627Z"
+    "updatedAt": "2027-01-02T05:29:47.379Z",
+    "telegramMessageId": 111,
+    "telegramChatId": "-1005947580556",
+    "sentToTelegramAt": "2027-01-02T05:29:47.379Z"
   },
   {
     "publicationId": "PUB-R-000045",

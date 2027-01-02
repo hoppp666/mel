@@ -1,5 +1,21 @@
 [
   {
+    "id": "PLOG-MYDZFOQN-ZVNW",
+    "publicationId": "PUB-D-000063",
+    "action": "vk_sent",
+    "status": "vk_published",
+    "detail": "Дублировано на стену ВК (post_id=154).",
+    "createdAt": "2027-01-02T05:29:48.287Z"
+  },
+  {
+    "id": "PLOG-MYDZFO1N-RVYT",
+    "publicationId": "PUB-D-000063",
+    "action": "telegram_sent",
+    "status": "zen_delivery_unconfirmed",
+    "detail": "Отправлено в Telegram (message_id=111). Ожидает фактического подтверждения выхода в Дзене.",
+    "createdAt": "2027-01-02T05:29:47.387Z"
+  },
+  {
     "id": "PLOG-MYDQSO3E-FMNQ",
     "publicationId": "PUB-R-000045",
     "action": "vk_sent",
@@ -2382,21 +2398,5 @@
     "status": "zen_delivery_unconfirmed",
     "detail": "Отправлено в Telegram (message_id=12). Ожидает фактического подтверждения выхода в Дзене.",
     "createdAt": "2026-12-04T10:08:20.422Z"
-  },
-  {
-    "id": "PLOG-MX7V6DZH-LASJ",
-    "publicationId": "PUB-D-000006",
-    "action": "vk_sent",
-    "status": "vk_published",
-    "detail": "Дублировано на стену ВК (post_id=49).",
-    "createdAt": "2026-12-03T18:04:16.589Z"
-  },
-  {
-    "id": "PLOG-MX7V6CKR-OB32",
-    "publicationId": "PUB-D-000006",
-    "action": "telegram_sent",
-    "status": "zen_delivery_unconfirmed",
-    "detail": "Отправлено в Telegram (message_id=11). Ожидает фактического подтверждения выхода в Дзене.",
-    "createdAt": "2026-12-03T18:04:14.763Z"
   }
 ]
